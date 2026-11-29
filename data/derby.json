@@ -7,6 +7,19 @@
     "date": "2026-11-29",
     "status": "open",
     "entrants": [
+      "mgriffiths12031",
+      "kogul_sky",
+      "hedvig_ew",
+      "smetana_21",
+      "pialundg",
+      "stss.esztiii",
+      "aisling.gross",
+      "ejjvanprivata_",
+      "maryskitchenzambia",
+      "eddy.vally.jana",
+      "lufia_haflinger",
+      "gracie_ru1",
+      "miahofer163",
       "h.panna3",
       "palinkasjazminka",
       "bby_klarinkqq",
@@ -82548,6 +82561,111 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "miahofer163",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2451,
+      "badge": "silver"
+    },
+    {
+      "handle": "gracie_ru1",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2452,
+      "badge": "silver"
+    },
+    {
+      "handle": "lufia_haflinger",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2453,
+      "badge": "silver"
+    },
+    {
+      "handle": "eddy.vally.jana",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2454,
+      "badge": "silver"
+    },
+    {
+      "handle": "maryskitchenzambia",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2455,
+      "badge": "silver"
+    },
+    {
+      "handle": "ejjvanprivata_",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2456,
+      "badge": "silver"
+    },
+    {
+      "handle": "aisling.gross",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2457,
+      "badge": "silver"
+    },
+    {
+      "handle": "stss.esztiii",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2458,
+      "badge": "silver"
+    },
+    {
+      "handle": "pialundg",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2459,
+      "badge": "silver"
+    },
+    {
+      "handle": "smetana_21",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2460,
+      "badge": "silver"
+    },
+    {
+      "handle": "hedvig_ew",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2461,
+      "badge": "silver"
+    },
+    {
+      "handle": "kogul_sky",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2462,
+      "badge": "silver",
+      "name": "Sky"
+    },
+    {
+      "handle": "mgriffiths12031",
+      "joined": "2026-11-29",
+      "races": 0,
+      "medals": [],
+      "rank": 2463,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -82702,7 +82820,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-11-29T10:07:30Z",
+  "lastSync": "2026-11-29T13:11:16Z",
   "claims": [
     {
       "handle": "goose.8016973",
@@ -83649,7 +83767,8 @@
     "grynet14": "Gry",
     "silke_hastar": "Ulax",
     "eq.girl.astrid": "Pätkis",
-    "lmkeels": "Little Red"
+    "lmkeels": "Little Red",
+    "yaqeenwilliams_": "Minister Of Enjoym"
   },
   "founders": {
     "goldCount": 800,
@@ -87830,6 +87949,10 @@
     "morguexism": {
       "day": 9,
       "reel": "DgSQPvcpbBr"
+    },
+    "kogul_sky": {
+      "day": 9,
+      "reel": "DgRANACJ3AX"
     }
   },
   "sponsorInfo": {
