@@ -7,6 +7,9 @@
     "date": "2026-11-30",
     "status": "open",
     "entrants": [
+      "equestriandemi",
+      "braelynnonthecourt",
+      "jo132405",
       "maggiemae_equestrian",
       "02arianna",
       "mylayzchaps",
@@ -2878,7 +2881,9 @@
       "crimmys3n",
       "m_ouad7",
       "mariii_.lou",
-      "patt_trik"
+      "patt_trik",
+      "eren200588",
+      "supercreeking"
     ],
     "track": "To be announced in the Day 10 reel"
   },
@@ -95301,6 +95306,44 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "jo132405",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2511,
+      "badge": "silver"
+    },
+    {
+      "handle": "braelynnonthecourt",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2512,
+      "badge": "silver"
+    },
+    {
+      "handle": "equestriandemi",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2513,
+      "badge": "silver"
+    },
+    {
+      "handle": "eren200588",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "supercreeking",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
     }
   ],
   "sponsorSpots": [
@@ -95455,7 +95498,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-11-30T04:09:41Z",
+  "lastSync": "2026-11-30T09:08:49Z",
   "claims": [
     {
       "handle": "goose.8016973",
@@ -97548,8 +97591,8 @@
       "reel": "DgB079spXvZ"
     },
     "exizzz_rudy": {
-      "day": 9,
-      "reel": "DgPhj5QpEFy"
+      "day": 10,
+      "reel": "DgVEwvHJskl"
     },
     "everleighkoval": {
       "day": 4,
@@ -99792,8 +99835,8 @@
       "reel": "DgJexEsp3Ck"
     },
     "stebzz.z": {
-      "day": 7,
-      "reel": "DgJexEsp3Ck"
+      "day": 10,
+      "reel": "DgVEwvHJskl"
     },
     "shelbyann.xo16": {
       "day": 8,
@@ -100656,6 +100699,14 @@
       "reel": "DgVEwvHJskl"
     },
     "patt_trik": {
+      "day": 10,
+      "reel": "DgVEwvHJskl"
+    },
+    "eren200588": {
+      "day": 10,
+      "reel": "DgVEwvHJskl"
+    },
+    "supercreeking": {
       "day": 10,
       "reel": "DgVEwvHJskl"
     }
