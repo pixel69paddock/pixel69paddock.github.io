@@ -7,6 +7,14 @@
     "date": "2026-11-30",
     "status": "open",
     "entrants": [
+      "maggiemae_equestrian",
+      "02arianna",
+      "mylayzchaps",
+      "wyattdrew8",
+      "addyhatesyou26",
+      "julesand_ryder",
+      "b.l.wiesner",
+      "serenity_marie13",
       "alaisciastkowski",
       "black_out4637",
       "melis_cloud",
@@ -2869,7 +2877,8 @@
       "winvartion",
       "crimmys3n",
       "m_ouad7",
-      "mariii_.lou"
+      "mariii_.lou",
+      "patt_trik"
     ],
     "track": "To be announced in the Day 10 reel"
   },
@@ -95220,6 +95229,78 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "serenity_marie13",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2503,
+      "badge": "silver",
+      "name": "Sassy"
+    },
+    {
+      "handle": "b.l.wiesner",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2504,
+      "badge": "silver"
+    },
+    {
+      "handle": "julesand_ryder",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2505,
+      "badge": "silver"
+    },
+    {
+      "handle": "addyhatesyou26",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2506,
+      "badge": "silver"
+    },
+    {
+      "handle": "wyattdrew8",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2507,
+      "badge": "silver"
+    },
+    {
+      "handle": "mylayzchaps",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2508,
+      "badge": "silver"
+    },
+    {
+      "handle": "02arianna",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2509,
+      "badge": "silver"
+    },
+    {
+      "handle": "maggiemae_equestrian",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "rank": 2510,
+      "badge": "silver"
+    },
+    {
+      "handle": "patt_trik",
+      "joined": "2026-11-30",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
     }
   ],
   "sponsorSpots": [
@@ -95374,7 +95455,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-11-29T23:10:40Z",
+  "lastSync": "2026-11-30T04:09:41Z",
   "claims": [
     {
       "handle": "goose.8016973",
@@ -96323,7 +96404,8 @@
     "eq.girl.astrid": "Pätkis",
     "lmkeels": "Little Red",
     "yaqeenwilliams_": "Minister Of Enjoym",
-    "brodin_ella": "Lucky"
+    "brodin_ella": "Lucky",
+    "schermstina": "Taco Tuesday"
   },
   "founders": {
     "goldCount": 800,
@@ -100566,6 +100648,14 @@
       "reel": "DgVEwvHJskl"
     },
     "m_ouad7": {
+      "day": 10,
+      "reel": "DgVEwvHJskl"
+    },
+    "nx_s4mbody": {
+      "day": 10,
+      "reel": "DgVEwvHJskl"
+    },
+    "patt_trik": {
       "day": 10,
       "reel": "DgVEwvHJskl"
     }
