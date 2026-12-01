@@ -7,6 +7,9 @@
     "date": "2026-12-01",
     "status": "open",
     "entrants": [
+      "lerfs1200",
+      "nofie_nailart",
+      "nourieharbor",
       "lola._.guillot",
       "orgkrnj",
       "worsewifi",
@@ -2915,7 +2918,15 @@
       "instantkarma_4u",
       "just_an_olive7",
       "t.allman1606",
-      "yunajawhy"
+      "yunajawhy",
+      "dejanmatars4rr",
+      "dhmmhd7280",
+      "iwaspeer",
+      "lovelydayinit",
+      "mauricioloeras",
+      "nasril21134",
+      "the_real_pintobean2",
+      "vosonic01"
     ],
     "track": "To be announced in the Day 11 reel"
   },
@@ -107944,6 +107955,86 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "nourieharbor",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "rank": 2531,
+      "badge": "silver"
+    },
+    {
+      "handle": "nofie_nailart",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "rank": 2532,
+      "badge": "silver"
+    },
+    {
+      "handle": "lerfs1200",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "rank": 2533,
+      "badge": "silver"
+    },
+    {
+      "handle": "dejanmatars4rr",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "dhmmhd7280",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "iwaspeer",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "lovelydayinit",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "mauricioloeras",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "nasril21134",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "the_real_pintobean2",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "vosonic01",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
     }
   ],
   "sponsorSpots": [
@@ -108098,7 +108189,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-11-30T23:09:38Z",
+  "lastSync": "2026-12-01T04:08:59Z",
   "claims": [
     {
       "handle": "goose.8016973",
@@ -110543,8 +110634,8 @@
       "reel": "DgEj46qJi0L"
     },
     "bays.over.baes_": {
-      "day": 10,
-      "reel": "DgSQPvcpbBr"
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
     },
     "sandra_200230": {
       "day": 5,
@@ -112515,8 +112606,8 @@
       "reel": "DgM1MMUJOla"
     },
     "yvanillascentedd": {
-      "day": 8,
-      "reel": "DgM1MMUJOla"
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
     },
     "big_b_realest": {
       "day": 8,
@@ -113393,6 +113484,42 @@
     "sophia.lipari48": {
       "day": 11,
       "reel": "DgVEwvHJskl"
+    },
+    "iwaspeer": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "dejanmatars4rr": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "lovelydayinit": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "the_real_pintobean2": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "maruzensky.number1": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "vosonic01": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "mauricioloeras": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "nasril21134": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "dhmmhd7280": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
     }
   },
   "sponsorInfo": {
