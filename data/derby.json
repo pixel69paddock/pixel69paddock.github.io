@@ -7,6 +7,9 @@
     "date": "2026-12-01",
     "status": "open",
     "entrants": [
+      "vienajaeetu",
+      "gitterobbrecht",
+      "951___lino",
       "lerfs1200",
       "nofie_nailart",
       "nourieharbor",
@@ -2926,7 +2929,15 @@
       "mauricioloeras",
       "nasril21134",
       "the_real_pintobean2",
-      "vosonic01"
+      "vosonic01",
+      "ahmad_firgi",
+      "d_neflic",
+      "its_rylee.duh",
+      "jhhhbhhhcehveu",
+      "th0mas_nguyen1",
+      "the_guy_405",
+      "tkh_kairo",
+      "yuppers141"
     ],
     "track": "To be announced in the Day 11 reel"
   },
@@ -108035,6 +108046,86 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "951___lino",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "rank": 2534,
+      "badge": "silver"
+    },
+    {
+      "handle": "gitterobbrecht",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "rank": 2535,
+      "badge": "silver"
+    },
+    {
+      "handle": "vienajaeetu",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "rank": 2536,
+      "badge": "silver"
+    },
+    {
+      "handle": "ahmad_firgi",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "d_neflic",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "its_rylee.duh",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "jhhhbhhhcehveu",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "th0mas_nguyen1",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "the_guy_405",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "tkh_kairo",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "yuppers141",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
     }
   ],
   "sponsorSpots": [
@@ -108189,7 +108280,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-01T04:08:59Z",
+  "lastSync": "2026-12-01T09:08:09Z",
   "claims": [
     {
       "handle": "goose.8016973",
@@ -113102,8 +113193,8 @@
       "reel": "DgM1MMUJOla"
     },
     "a1d3_n0": {
-      "day": 9,
-      "reel": "DgPhj5QpEFy"
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
     },
     "erinsprettyponios": {
       "day": 9,
@@ -113518,6 +113609,38 @@
       "reel": "DgXXbVpJCYa"
     },
     "dhmmhd7280": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "d_neflic": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "th0mas_nguyen1": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "the_guy_405": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "jhhhbhhhcehveu": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "tkh_kairo": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "ahmad_firgi": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "yuppers141": {
+      "day": 11,
+      "reel": "DgXXbVpJCYa"
+    },
+    "its_rylee.duh": {
       "day": 11,
       "reel": "DgXXbVpJCYa"
     }
