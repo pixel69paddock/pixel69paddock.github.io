@@ -7,6 +7,10 @@
     "date": "2026-12-02",
     "status": "open",
     "entrants": [
+      "aura.scharf",
+      "totally.notskye",
+      "fearr.full",
+      "kileybelline",
       "yunajawhy",
       "fukutsuchiya_18",
       "desivypegas",
@@ -122513,6 +122517,38 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "kileybelline",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "rank": 2550,
+      "badge": "silver"
+    },
+    {
+      "handle": "fearr.full",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "rank": 2551,
+      "badge": "silver"
+    },
+    {
+      "handle": "totally.notskye",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "rank": 2552,
+      "badge": "silver"
+    },
+    {
+      "handle": "aura.scharf",
+      "joined": "2026-12-01",
+      "races": 0,
+      "medals": [],
+      "rank": 2553,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -122667,7 +122703,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-01T18:10:13Z",
+  "lastSync": "2026-12-01T23:08:14Z",
   "claims": [
     {
       "handle": "goose.8016973",
@@ -127044,8 +127080,8 @@
       "reel": "DgJexEsp3Ck"
     },
     "hugh_brady14": {
-      "day": 9,
-      "reel": "DgPhj5QpEFy"
+      "day": 12,
+      "reel": "DgZ7aG1JLyd"
     },
     "ellavincze": {
       "day": 7,
@@ -127268,8 +127304,8 @@
       "reel": "DgM1MMUJOla"
     },
     "ellaisntsmella": {
-      "day": 11,
-      "reel": "DgVEwvHJskl"
+      "day": 12,
+      "reel": "DgZ7aG1JLyd"
     },
     "aarron_thompson": {
       "day": 8,
@@ -127532,8 +127568,8 @@
       "reel": "DgPhj5QpEFy"
     },
     "r.u.b.y.11": {
-      "day": 9,
-      "reel": "DgPhj5QpEFy"
+      "day": 12,
+      "reel": "DgZ7aG1JLyd"
     },
     "defnotneenee": {
       "day": 9,
