@@ -7,6 +7,16 @@
     "date": "2026-12-03",
     "status": "open",
     "entrants": [
+      "synyanthrope",
+      "dewdaryl",
+      "trevorkissko_09",
+      "kingdarkghost",
+      "eduardoochoa124",
+      "theystayhatinonpeyton",
+      "mxzn13_13",
+      "billyjeanost",
+      "devin_ila12",
+      "umd_umamusume_subgroup",
       "sethyama330",
       "short_as_long",
       "nooksie13",
@@ -2988,7 +2998,17 @@
       "logan.sharp17",
       "magnus.w47",
       "nixvanstory",
-      "sorta_cool_maybe"
+      "sorta_cool_maybe",
+      "932.charlie",
+      "analuizanegrini",
+      "celi._.ca",
+      "ghostly_arrow",
+      "gibster_42",
+      "hunter_wool",
+      "meowtrescu",
+      "parnell_noah",
+      "starzf0rm3",
+      "ybri27"
     ],
     "track": "To be announced in the Day 13 reel"
   },
@@ -125219,6 +125239,156 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "umd_umamusume_subgroup",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2568,
+      "badge": "silver"
+    },
+    {
+      "handle": "devin_ila12",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2569,
+      "badge": "silver"
+    },
+    {
+      "handle": "billyjeanost",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2570,
+      "badge": "silver"
+    },
+    {
+      "handle": "mxzn13_13",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2571,
+      "badge": "silver"
+    },
+    {
+      "handle": "theystayhatinonpeyton",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2572,
+      "badge": "silver"
+    },
+    {
+      "handle": "eduardoochoa124",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2573,
+      "badge": "silver"
+    },
+    {
+      "handle": "kingdarkghost",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2574,
+      "badge": "silver"
+    },
+    {
+      "handle": "trevorkissko_09",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2575,
+      "badge": "silver"
+    },
+    {
+      "handle": "dewdaryl",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2576,
+      "badge": "silver"
+    },
+    {
+      "handle": "synyanthrope",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2577,
+      "badge": "silver"
+    },
+    {
+      "handle": "932.charlie",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "analuizanegrini",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "celi._.ca",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "ghostly_arrow",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "gibster_42",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "hunter_wool",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "meowtrescu",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "parnell_noah",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "starzf0rm3",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "ybri27",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
     }
   ],
   "sponsorSpots": [
@@ -125373,7 +125543,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-02T18:07:58Z",
+  "lastSync": "2026-12-02T23:08:34Z",
   "claims": [
     {
       "handle": "joseggutierrez8.jgg1",
@@ -129871,8 +130041,8 @@
       "reel": "DgM1MMUJOla"
     },
     "1wbyi": {
-      "day": 8,
-      "reel": "DgM1MMUJOla"
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
     },
     "jed10_08": {
       "day": 8,
@@ -130903,6 +131073,58 @@
       "reel": "Dgck-4bJeJ7"
     },
     "magnus.w47": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "gibster_42": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "theystayhatinonpeyton": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "synyanthrope": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "ghostly_arrow": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "parnell_noah": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "meowtrescu": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "analuizanegrini": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "hunter_wool": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "932.charlie": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "celi._.ca": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "ybri27": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "devin_ila12": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "starzf0rm3": {
       "day": 13,
       "reel": "Dgck-4bJeJ7"
     }
