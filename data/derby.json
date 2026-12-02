@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-02",
   "account": "dailyderby_horse",
-  "latestReel": "https://www.instagram.com/reel/DgZ7aG1JLyd/",
+  "latestReel": "https://www.instagram.com/reel/Dgck-4bJeJ7/",
   "nextRace": {
-    "day": 13,
-    "date": "2026-12-02",
+    "day": 14,
+    "date": "2026-12-03",
     "status": "open",
     "entrants": [
       "marleeskye16",
@@ -2981,7 +2981,7 @@
       "freakcigsaddict",
       "poni.unelmia013"
     ],
-    "track": "To be announced in the Day 12 reel"
+    "track": "To be announced in the Day 13 reel"
   },
   "races": [
     {
@@ -96715,13 +96715,2490 @@
           "dnf": true
         }
       ]
+    },
+    {
+      "day": 13,
+      "date": "2026-12-02",
+      "kind": "race",
+      "title": "No Mercy Course",
+      "track": "King's Warmup",
+      "layout": "No Mercy Course",
+      "runners": 615,
+      "laps": 1,
+      "obstacle": "obstacles",
+      "season": 1,
+      "reel": "https://www.instagram.com/reel/Dgck-4bJeJ7/",
+      "seed": "dailyderby-day13-2026-12-02-10",
+      "note": "Five knockout obstacles at sunset. 615 of 2,973 survived. @halelujah_2007 came from way back in the pack to win by a clear length.",
+      "results": [
+        {
+          "place": 1,
+          "handle": "halelujah_2007"
+        },
+        {
+          "place": 2,
+          "handle": "billie_404__"
+        },
+        {
+          "place": 3,
+          "handle": "stebzz.z"
+        },
+        {
+          "place": 4,
+          "handle": "exizzz_rudy"
+        },
+        {
+          "place": 5,
+          "handle": "josie_barrett1"
+        },
+        {
+          "place": 6,
+          "handle": "jamariparsons"
+        },
+        {
+          "place": 7,
+          "handle": "kaysodipdavis525"
+        },
+        {
+          "place": 8,
+          "handle": "noel_arellano2011"
+        },
+        {
+          "place": 9,
+          "handle": "rob73214"
+        },
+        {
+          "place": 10,
+          "handle": "mckaylaskyeblack"
+        },
+        {
+          "place": 11,
+          "handle": "jordanmccr4"
+        },
+        {
+          "place": 12,
+          "handle": "eauphoriic"
+        },
+        {
+          "place": 13,
+          "handle": "kireignjatovik"
+        },
+        {
+          "place": 14,
+          "handle": "her.bella_him.pascall_11"
+        },
+        {
+          "place": 15,
+          "handle": "baje_sm_lauci"
+        },
+        {
+          "place": 16,
+          "handle": "stupednoodle123"
+        },
+        {
+          "place": 17,
+          "handle": "emily208068"
+        },
+        {
+          "place": 18,
+          "handle": "defnotneenee"
+        },
+        {
+          "place": 19,
+          "handle": "faith_richards_s"
+        },
+        {
+          "place": 20,
+          "handle": "fennyy_slayy"
+        },
+        {
+          "place": 21,
+          "handle": "itscarolinekthx"
+        },
+        {
+          "place": 22,
+          "handle": "holly_eq_my_cob"
+        },
+        {
+          "place": 23,
+          "handle": "zanrie_1437"
+        },
+        {
+          "place": 24,
+          "handle": "illrc2026"
+        },
+        {
+          "place": 25,
+          "handle": "yk.donte28"
+        },
+        {
+          "place": 26,
+          "handle": "tmessa16"
+        },
+        {
+          "place": 27,
+          "handle": "kipwaymouth_"
+        },
+        {
+          "place": 28,
+          "handle": "aredheadnamedparis"
+        },
+        {
+          "place": 29,
+          "handle": "cc7x007"
+        },
+        {
+          "place": 30,
+          "handle": "gloria.heart.horses"
+        },
+        {
+          "place": 31,
+          "handle": "celeanasilvestr"
+        },
+        {
+          "place": 32,
+          "handle": "winvartion"
+        },
+        {
+          "place": 33,
+          "handle": "dylanfromm08"
+        },
+        {
+          "place": 34,
+          "handle": "abi_kennedy14"
+        },
+        {
+          "place": 35,
+          "handle": "thecarpetfarmer"
+        },
+        {
+          "place": 36,
+          "handle": "sto.r.m1212"
+        },
+        {
+          "place": 37,
+          "handle": "andysenpa1"
+        },
+        {
+          "place": 38,
+          "handle": "eelis_ov"
+        },
+        {
+          "place": 39,
+          "handle": "xoxo_lorelei_xoxo"
+        },
+        {
+          "place": 40,
+          "handle": "rie_thiessen"
+        },
+        {
+          "place": 41,
+          "handle": "xkit.barrancexx"
+        },
+        {
+          "place": 42,
+          "handle": "emiliamarmolejobarriga"
+        },
+        {
+          "place": 43,
+          "handle": "gabiii.esp"
+        },
+        {
+          "place": 44,
+          "handle": "klar_issaaa1"
+        },
+        {
+          "place": 45,
+          "handle": "nichols_kian"
+        },
+        {
+          "place": 46,
+          "handle": "dj_.eq"
+        },
+        {
+          "place": 47,
+          "handle": "maariina_jiimenezzz"
+        },
+        {
+          "place": 48,
+          "handle": "jennandiaye_"
+        },
+        {
+          "place": 49,
+          "handle": "dhiyanesh_viravan"
+        },
+        {
+          "place": 50,
+          "handle": "clairehoward8129"
+        },
+        {
+          "place": 51,
+          "handle": "maddiivvs"
+        },
+        {
+          "place": 52,
+          "handle": "justinw.2008"
+        },
+        {
+          "place": 53,
+          "handle": "jpaulson2031"
+        },
+        {
+          "place": 54,
+          "handle": "jordyn_2013_doviak"
+        },
+        {
+          "place": 55,
+          "handle": "nofie_nailart"
+        },
+        {
+          "place": 56,
+          "handle": "thefoodeatingspecialist"
+        },
+        {
+          "place": 57,
+          "handle": "rubendriver5"
+        },
+        {
+          "place": 58,
+          "handle": "equestrian.horsebackriding"
+        },
+        {
+          "place": 59,
+          "handle": "lucas554025"
+        },
+        {
+          "place": 60,
+          "handle": "starloverorcaheart"
+        },
+        {
+          "place": 61,
+          "handle": "rus87292"
+        },
+        {
+          "place": 62,
+          "handle": "ksb.blue.moon"
+        },
+        {
+          "place": 63,
+          "handle": "krystf_12"
+        },
+        {
+          "place": 64,
+          "handle": "tacosalad319"
+        },
+        {
+          "place": 65,
+          "handle": "jasmine611983"
+        },
+        {
+          "place": 66,
+          "handle": "basia.eq.pv"
+        },
+        {
+          "place": 67,
+          "handle": "themooostawesomeperson"
+        },
+        {
+          "place": 68,
+          "handle": "khianzas"
+        },
+        {
+          "place": 69,
+          "handle": "leila_nauman2011"
+        },
+        {
+          "place": 70,
+          "handle": "carsonisachud"
+        },
+        {
+          "place": 71,
+          "handle": "veri.zuidgeest"
+        },
+        {
+          "place": 72,
+          "handle": "captain_muncher_21319"
+        },
+        {
+          "place": 73,
+          "handle": "mvjxav"
+        },
+        {
+          "place": 74,
+          "handle": "heredi.liliana"
+        },
+        {
+          "place": 75,
+          "handle": "kristalewisbrown"
+        },
+        {
+          "place": 76,
+          "handle": "kasik_ja"
+        },
+        {
+          "place": 77,
+          "handle": "car0.42"
+        },
+        {
+          "place": 78,
+          "handle": "sunnycharms_braclets"
+        },
+        {
+          "place": 79,
+          "handle": "paegan_lovesong"
+        },
+        {
+          "place": 80,
+          "handle": "samy.bouacha2011"
+        },
+        {
+          "place": 81,
+          "handle": "imi_stewart"
+        },
+        {
+          "place": 82,
+          "handle": "libu_pony"
+        },
+        {
+          "place": 83,
+          "handle": "bradly_blair_nt"
+        },
+        {
+          "place": 84,
+          "handle": "jasimalzaabi1"
+        },
+        {
+          "place": 85,
+          "handle": "straykids_is_my_hero"
+        },
+        {
+          "place": 86,
+          "handle": "yanniss_wk"
+        },
+        {
+          "place": 87,
+          "handle": "venezia2013g"
+        },
+        {
+          "place": 88,
+          "handle": "faryal7273"
+        },
+        {
+          "place": 89,
+          "handle": "fienebrekelmans"
+        },
+        {
+          "place": 90,
+          "handle": "paul944029"
+        },
+        {
+          "place": 91,
+          "handle": "wesley012308"
+        },
+        {
+          "place": 92,
+          "handle": "chooch186"
+        },
+        {
+          "place": 93,
+          "handle": "the_secretlifeofkelso"
+        },
+        {
+          "place": 94,
+          "handle": "no_leafed_clover"
+        },
+        {
+          "place": 95,
+          "handle": "cam6rronn"
+        },
+        {
+          "place": 96,
+          "handle": "felice_hast_konto"
+        },
+        {
+          "place": 97,
+          "handle": "marian.b_23"
+        },
+        {
+          "place": 98,
+          "handle": "mcgillchance"
+        },
+        {
+          "place": 99,
+          "handle": "kristinaa._.v"
+        },
+        {
+          "place": 100,
+          "handle": "abbyarmstrong0909"
+        },
+        {
+          "place": 101,
+          "handle": "gottahave_moxie15"
+        },
+        {
+          "place": 102,
+          "handle": "quinnny.nh"
+        },
+        {
+          "place": 103,
+          "handle": "elite_hi1234"
+        },
+        {
+          "place": 104,
+          "handle": "bianca.tugulschi"
+        },
+        {
+          "place": 105,
+          "handle": "sienna_t15"
+        },
+        {
+          "place": 106,
+          "handle": "oliviamark_acc"
+        },
+        {
+          "place": 107,
+          "handle": "nx_s4mbody"
+        },
+        {
+          "place": 108,
+          "handle": "zw202011"
+        },
+        {
+          "place": 109,
+          "handle": "senor.chavez559"
+        },
+        {
+          "place": 110,
+          "handle": "georgemcnana0"
+        },
+        {
+          "place": 111,
+          "handle": "terinka395"
+        },
+        {
+          "place": 112,
+          "handle": "_faizan._.farid_"
+        },
+        {
+          "place": 113,
+          "handle": "archerjnelson13"
+        },
+        {
+          "place": 114,
+          "handle": "coreyy218"
+        },
+        {
+          "place": 115,
+          "handle": "eqemma_09"
+        },
+        {
+          "place": 116,
+          "handle": "xenchuuu"
+        },
+        {
+          "place": 117,
+          "handle": "luna_l7181"
+        },
+        {
+          "place": 118,
+          "handle": "charlotte.the.penguin"
+        },
+        {
+          "place": 119,
+          "handle": "flic.16"
+        },
+        {
+          "place": 120,
+          "handle": "02arianna"
+        },
+        {
+          "place": 121,
+          "handle": "kailey_anderson05"
+        },
+        {
+          "place": 122,
+          "handle": "nicolineeriksrod"
+        },
+        {
+          "place": 123,
+          "handle": "lanaatjee.xx"
+        },
+        {
+          "place": 124,
+          "handle": "derek2slix"
+        },
+        {
+          "place": 125,
+          "handle": "cowburrr"
+        },
+        {
+          "place": 126,
+          "handle": "sudipt_01l"
+        },
+        {
+          "place": 127,
+          "handle": "theotong_2k10"
+        },
+        {
+          "place": 128,
+          "handle": "emmika_pampika"
+        },
+        {
+          "place": 129,
+          "handle": "f3y_nman"
+        },
+        {
+          "place": 130,
+          "handle": "renee_vers"
+        },
+        {
+          "place": 131,
+          "handle": "riiii_bda"
+        },
+        {
+          "place": 132,
+          "handle": "alineesntoss_"
+        },
+        {
+          "place": 133,
+          "handle": "thehomeless_uma"
+        },
+        {
+          "place": 134,
+          "handle": "manaishome"
+        },
+        {
+          "place": 135,
+          "handle": "katalin.varga.9809"
+        },
+        {
+          "place": 136,
+          "handle": "roxie_____slijoring"
+        },
+        {
+          "place": 137,
+          "handle": "1wbyi"
+        },
+        {
+          "place": 138,
+          "handle": "zoz.olkaa"
+        },
+        {
+          "place": 139,
+          "handle": "kht_rosepony_"
+        },
+        {
+          "place": 140,
+          "handle": "addisonhewettt"
+        },
+        {
+          "place": 141,
+          "handle": "cade12023"
+        },
+        {
+          "place": 142,
+          "handle": "mathildehest123"
+        },
+        {
+          "place": 143,
+          "handle": "p3r1c99"
+        },
+        {
+          "place": 144,
+          "handle": "str3wb3riii"
+        },
+        {
+          "place": 145,
+          "handle": "etg.val"
+        },
+        {
+          "place": 146,
+          "handle": "fancsali_eszter"
+        },
+        {
+          "place": 147,
+          "handle": "itsjstsellers"
+        },
+        {
+          "place": 148,
+          "handle": "_whosmommysgoodboy_"
+        },
+        {
+          "place": 149,
+          "handle": "david_kapepe_"
+        },
+        {
+          "place": 150,
+          "handle": "mahmoudtarek6964"
+        },
+        {
+          "place": 151,
+          "handle": "tingeling.maincoon_ragdoll"
+        },
+        {
+          "place": 152,
+          "handle": "faely_2013_"
+        },
+        {
+          "place": 153,
+          "handle": "lipprebekaanna"
+        },
+        {
+          "place": 154,
+          "handle": "julbla29"
+        },
+        {
+          "place": 155,
+          "handle": "i_love_toesdude"
+        },
+        {
+          "place": 156,
+          "handle": "adam837277"
+        },
+        {
+          "place": 157,
+          "handle": "nqti_luk"
+        },
+        {
+          "place": 158,
+          "handle": "haejinarts_innie"
+        },
+        {
+          "place": 159,
+          "handle": "annalisemilligan18"
+        },
+        {
+          "place": 160,
+          "handle": "will_queers"
+        },
+        {
+          "place": 161,
+          "handle": "jst.tr1stxn._"
+        },
+        {
+          "place": 162,
+          "handle": "nichrw18z"
+        },
+        {
+          "place": 163,
+          "handle": "pumpkin_pie_lover_"
+        },
+        {
+          "place": 164,
+          "handle": "tjg.golf"
+        },
+        {
+          "place": 165,
+          "handle": "pv_trzaska"
+        },
+        {
+          "place": 166,
+          "handle": "ru._.pesh_"
+        },
+        {
+          "place": 167,
+          "handle": "thunderlocus3"
+        },
+        {
+          "place": 168,
+          "handle": "livka._._"
+        },
+        {
+          "place": 169,
+          "handle": "jack.knight711"
+        },
+        {
+          "place": 170,
+          "handle": "klara_gan"
+        },
+        {
+          "place": 171,
+          "handle": "iboutin7"
+        },
+        {
+          "place": 172,
+          "handle": "emilijapixizeka222"
+        },
+        {
+          "place": 173,
+          "handle": "khalooflila"
+        },
+        {
+          "place": 174,
+          "handle": "lilah_dixey"
+        },
+        {
+          "place": 175,
+          "handle": "veronika_cheer_acc89"
+        },
+        {
+          "place": 176,
+          "handle": "krivakovq.v"
+        },
+        {
+          "place": 177,
+          "handle": "_._eli_._4.11_love.who._"
+        },
+        {
+          "place": 178,
+          "handle": "dizzysingh"
+        },
+        {
+          "place": 179,
+          "handle": "lerfs1200"
+        },
+        {
+          "place": 180,
+          "handle": "_lmfotografie"
+        },
+        {
+          "place": 181,
+          "handle": "knszil"
+        },
+        {
+          "place": 182,
+          "handle": "e.superskyi"
+        },
+        {
+          "place": 183,
+          "handle": "dashielleweekes"
+        },
+        {
+          "place": 184,
+          "handle": "_silva_henrique12"
+        },
+        {
+          "place": 185,
+          "handle": "alessioangeii"
+        },
+        {
+          "place": 186,
+          "handle": "tildecramonx"
+        },
+        {
+          "place": 187,
+          "handle": "kleiner_onkel_und_der_braune27"
+        },
+        {
+          "place": 188,
+          "handle": "im_andrea_1869"
+        },
+        {
+          "place": 189,
+          "handle": "callierosemoran"
+        },
+        {
+          "place": 190,
+          "handle": "emilys_connemara_ponies"
+        },
+        {
+          "place": 191,
+          "handle": "oliwia_i_comity"
+        },
+        {
+          "place": 192,
+          "handle": "bove_142"
+        },
+        {
+          "place": 193,
+          "handle": "devsclone90"
+        },
+        {
+          "place": 194,
+          "handle": "erinsprettyponios"
+        },
+        {
+          "place": 195,
+          "handle": "evanharrison15"
+        },
+        {
+          "place": 196,
+          "handle": "jo.equestrianxx"
+        },
+        {
+          "place": 197,
+          "handle": "kiray_like_hey"
+        },
+        {
+          "place": 198,
+          "handle": "holly.adams04"
+        },
+        {
+          "place": 199,
+          "handle": "macadamiaykala"
+        },
+        {
+          "place": 200,
+          "handle": "isla.larkin"
+        },
+        {
+          "place": 201,
+          "handle": "el_pequeno_gatito"
+        },
+        {
+          "place": 202,
+          "handle": "jose_rubio211"
+        },
+        {
+          "place": 203,
+          "handle": "7uis.x7"
+        },
+        {
+          "place": 204,
+          "handle": "halo233445"
+        },
+        {
+          "place": 205,
+          "handle": "iamkaelmcdonald"
+        },
+        {
+          "place": 206,
+          "handle": "when.aubrey.burns.over"
+        },
+        {
+          "place": 207,
+          "handle": "erinleahy07"
+        },
+        {
+          "place": 208,
+          "handle": "_yuna_vn"
+        },
+        {
+          "place": 209,
+          "handle": "b.l.wiesner"
+        },
+        {
+          "place": 210,
+          "handle": "sonni.prv.ilws"
+        },
+        {
+          "place": 211,
+          "handle": "elenasbranaaa"
+        },
+        {
+          "place": 212,
+          "handle": "asrinsenkaya"
+        },
+        {
+          "place": 213,
+          "handle": "that_homeless2011"
+        },
+        {
+          "place": 214,
+          "handle": "car._.tof"
+        },
+        {
+          "place": 215,
+          "handle": "zdaniel_znolan"
+        },
+        {
+          "place": 216,
+          "handle": "_.celenas._"
+        },
+        {
+          "place": 217,
+          "handle": "jarredryan633_main_account"
+        },
+        {
+          "place": 218,
+          "handle": "why_do_you_need_a_name_"
+        },
+        {
+          "place": 219,
+          "handle": "deadoffxanx"
+        },
+        {
+          "place": 220,
+          "handle": "perezjimenez.hector"
+        },
+        {
+          "place": 221,
+          "handle": "idkanyuser_dagoat"
+        },
+        {
+          "place": 222,
+          "handle": "maya_the_papaya01"
+        },
+        {
+          "place": 223,
+          "handle": "zombam11"
+        },
+        {
+          "place": 224,
+          "handle": "eini_helena"
+        },
+        {
+          "place": 225,
+          "handle": "simply_just.dilara"
+        },
+        {
+          "place": 226,
+          "handle": "stackitcjj"
+        },
+        {
+          "place": 227,
+          "handle": "ari.fh24"
+        },
+        {
+          "place": 228,
+          "handle": "alexandria501911"
+        },
+        {
+          "place": 229,
+          "handle": "johnsnicklefuckthe3rd"
+        },
+        {
+          "place": 230,
+          "handle": "molly.pem"
+        },
+        {
+          "place": 231,
+          "handle": "og_goatroper"
+        },
+        {
+          "place": 232,
+          "handle": "danielle.m.allen1"
+        },
+        {
+          "place": 233,
+          "handle": "maryskitchenzambia"
+        },
+        {
+          "place": 234,
+          "handle": "blake._.hayes"
+        },
+        {
+          "place": 235,
+          "handle": "navrqtil_"
+        },
+        {
+          "place": 236,
+          "handle": "michafanaccx"
+        },
+        {
+          "place": 237,
+          "handle": "bella.is.bored13"
+        },
+        {
+          "place": 238,
+          "handle": "hastis_punie"
+        },
+        {
+          "place": 239,
+          "handle": "ellery.454"
+        },
+        {
+          "place": 240,
+          "handle": "laurak_eq"
+        },
+        {
+          "place": 241,
+          "handle": "joseggutierrez8.jgg1"
+        },
+        {
+          "place": 242,
+          "handle": "wyatt2goated"
+        },
+        {
+          "place": 243,
+          "handle": "hansson_elvira"
+        },
+        {
+          "place": 244,
+          "handle": "blnco925"
+        },
+        {
+          "place": 245,
+          "handle": "ethan155155"
+        },
+        {
+          "place": 246,
+          "handle": "gael18825"
+        },
+        {
+          "place": 247,
+          "handle": "joolslangford"
+        },
+        {
+          "place": 248,
+          "handle": "agata.eqqq"
+        },
+        {
+          "place": 249,
+          "handle": "hettiemariemann"
+        },
+        {
+          "place": 250,
+          "handle": "kileybelline"
+        },
+        {
+          "place": 251,
+          "handle": "whiteb0ys4life"
+        },
+        {
+          "place": 252,
+          "handle": "eqninatpc"
+        },
+        {
+          "place": 253,
+          "handle": "sienna_eq_143"
+        },
+        {
+          "place": 254,
+          "handle": "leo____chi2010"
+        },
+        {
+          "place": 255,
+          "handle": "jentryccannon"
+        },
+        {
+          "place": 256,
+          "handle": "annieleflour"
+        },
+        {
+          "place": 257,
+          "handle": "harriet_eqnz"
+        },
+        {
+          "place": 258,
+          "handle": "ab_equine23"
+        },
+        {
+          "place": 259,
+          "handle": "will_chadwick83"
+        },
+        {
+          "place": 260,
+          "handle": "lilly.nzl"
+        },
+        {
+          "place": 261,
+          "handle": "jimmmbober"
+        },
+        {
+          "place": 262,
+          "handle": "smetana_21"
+        },
+        {
+          "place": 263,
+          "handle": "hernameis.fiona"
+        },
+        {
+          "place": 264,
+          "handle": "aliffmaik"
+        },
+        {
+          "place": 265,
+          "handle": "crafterspaniel"
+        },
+        {
+          "place": 266,
+          "handle": "nyotafabian"
+        },
+        {
+          "place": 267,
+          "handle": "cam83685"
+        },
+        {
+          "place": 268,
+          "handle": "neotoad8"
+        },
+        {
+          "place": 269,
+          "handle": "fati_sen25"
+        },
+        {
+          "place": 270,
+          "handle": "flo_eventing_george"
+        },
+        {
+          "place": 271,
+          "handle": "ekramer28"
+        },
+        {
+          "place": 272,
+          "handle": "ott.win"
+        },
+        {
+          "place": 273,
+          "handle": "cats4coff33"
+        },
+        {
+          "place": 274,
+          "handle": "mugu1098675"
+        },
+        {
+          "place": 275,
+          "handle": "graham.o8"
+        },
+        {
+          "place": 276,
+          "handle": "olivia_bkhrs"
+        },
+        {
+          "place": 277,
+          "handle": "iblamerodrix"
+        },
+        {
+          "place": 278,
+          "handle": "cheyennelovescats10"
+        },
+        {
+          "place": 279,
+          "handle": "hesti_white_equestrian"
+        },
+        {
+          "place": 280,
+          "handle": "jacobfletcher342"
+        },
+        {
+          "place": 281,
+          "handle": "nody_alnajjar"
+        },
+        {
+          "place": 282,
+          "handle": "full_court_miss"
+        },
+        {
+          "place": 283,
+          "handle": "k._arink.qq"
+        },
+        {
+          "place": 284,
+          "handle": "lily.equestriannn"
+        },
+        {
+          "place": 285,
+          "handle": "fernando__tra_terrestial_being"
+        },
+        {
+          "place": 286,
+          "handle": "barunkaaaa._.heh"
+        },
+        {
+          "place": 287,
+          "handle": "x.ace_00"
+        },
+        {
+          "place": 288,
+          "handle": "railroadgeek33"
+        },
+        {
+          "place": 289,
+          "handle": "revivo.photography"
+        },
+        {
+          "place": 290,
+          "handle": "liezeschuddinck"
+        },
+        {
+          "place": 291,
+          "handle": "imsocykoflovesongs"
+        },
+        {
+          "place": 292,
+          "handle": "gmh_3hree1ne"
+        },
+        {
+          "place": 293,
+          "handle": "hanvolongho"
+        },
+        {
+          "place": 294,
+          "handle": "unknown_d3nny"
+        },
+        {
+          "place": 295,
+          "handle": "immrcbr250r"
+        },
+        {
+          "place": 296,
+          "handle": "tristankraulis"
+        },
+        {
+          "place": 297,
+          "handle": "alla.misin"
+        },
+        {
+          "place": 298,
+          "handle": "haisam_raouf"
+        },
+        {
+          "place": 299,
+          "handle": "eivorlammetje"
+        },
+        {
+          "place": 300,
+          "handle": "oscarobrien881"
+        },
+        {
+          "place": 301,
+          "handle": "143_lizzy"
+        },
+        {
+          "place": 302,
+          "handle": "horsekid13"
+        },
+        {
+          "place": 303,
+          "handle": "emily_the_elephant11"
+        },
+        {
+          "place": 304,
+          "handle": "lidzia_mp3"
+        },
+        {
+          "place": 305,
+          "handle": "myspys2015"
+        },
+        {
+          "place": 306,
+          "handle": "ava_aspen8"
+        },
+        {
+          "place": 307,
+          "handle": "sso_bluebird"
+        },
+        {
+          "place": 308,
+          "handle": "braelynnonthecourt"
+        },
+        {
+          "place": 309,
+          "handle": "haruuraraofficial"
+        },
+        {
+          "place": 310,
+          "handle": "kraft_univr"
+        },
+        {
+          "place": 311,
+          "handle": "lindanepokojova"
+        },
+        {
+          "place": 312,
+          "handle": "steviomcbeevio"
+        },
+        {
+          "place": 313,
+          "handle": "vargabogi15"
+        },
+        {
+          "place": 314,
+          "handle": "equestrian.xenekeyter15"
+        },
+        {
+          "place": 315,
+          "handle": "d.uhrovaa"
+        },
+        {
+          "place": 316,
+          "handle": "lufia_haflinger"
+        },
+        {
+          "place": 317,
+          "handle": "natalia.k.11"
+        },
+        {
+          "place": 318,
+          "handle": "kaidenishim31"
+        },
+        {
+          "place": 319,
+          "handle": "schleichhorsesonline"
+        },
+        {
+          "place": 320,
+          "handle": "pierceparkstx"
+        },
+        {
+          "place": 321,
+          "handle": "mclarke32"
+        },
+        {
+          "place": 322,
+          "handle": "ckukla1"
+        },
+        {
+          "place": 323,
+          "handle": "crimmys3n"
+        },
+        {
+          "place": 324,
+          "handle": "rjay2r3al"
+        },
+        {
+          "place": 325,
+          "handle": "hopeforrestguzman"
+        },
+        {
+          "place": 326,
+          "handle": "firetiger409"
+        },
+        {
+          "place": 327,
+          "handle": "tylerhawk634"
+        },
+        {
+          "place": 328,
+          "handle": "anthonyhojeij"
+        },
+        {
+          "place": 329,
+          "handle": "isabella8435852"
+        },
+        {
+          "place": 330,
+          "handle": "panchak404"
+        },
+        {
+          "place": 331,
+          "handle": "anya.verdin"
+        },
+        {
+          "place": 332,
+          "handle": "and.zxpv"
+        },
+        {
+          "place": 333,
+          "handle": "jerzeerich"
+        },
+        {
+          "place": 334,
+          "handle": "xo._.marianna"
+        },
+        {
+          "place": 335,
+          "handle": "mia.jumpp"
+        },
+        {
+          "place": 336,
+          "handle": "yuboighost._.0"
+        },
+        {
+          "place": 337,
+          "handle": "kara_geldenhuys"
+        },
+        {
+          "place": 338,
+          "handle": "nylerosser"
+        },
+        {
+          "place": 339,
+          "handle": "svanberghedda"
+        },
+        {
+          "place": 340,
+          "handle": "gaba_eq3"
+        },
+        {
+          "place": 341,
+          "handle": "della41457"
+        },
+        {
+          "place": 342,
+          "handle": "joey136013"
+        },
+        {
+          "place": 343,
+          "handle": "skylapop16"
+        },
+        {
+          "place": 344,
+          "handle": "the.hungry_hungry.caterpiller"
+        },
+        {
+          "place": 345,
+          "handle": "ranveigjohnsen"
+        },
+        {
+          "place": 346,
+          "handle": "evarooney36"
+        },
+        {
+          "place": 347,
+          "handle": "not._.emmap"
+        },
+        {
+          "place": 348,
+          "handle": "aria_phillip19"
+        },
+        {
+          "place": 349,
+          "handle": "tayla_equestrian15"
+        },
+        {
+          "place": 350,
+          "handle": "saar.wirken"
+        },
+        {
+          "place": 351,
+          "handle": "haidargibranpp"
+        },
+        {
+          "place": 352,
+          "handle": "whitneystime"
+        },
+        {
+          "place": 353,
+          "handle": "mylayzchaps"
+        },
+        {
+          "place": 354,
+          "handle": "diaz_monkey_3"
+        },
+        {
+          "place": 355,
+          "handle": "ricosmal"
+        },
+        {
+          "place": 356,
+          "handle": "eviedaltonnn"
+        },
+        {
+          "place": 357,
+          "handle": "lil936730"
+        },
+        {
+          "place": 358,
+          "handle": "tille8301"
+        },
+        {
+          "place": 359,
+          "handle": "_centr_osociale"
+        },
+        {
+          "place": 360,
+          "handle": "kiwxbxg"
+        },
+        {
+          "place": 361,
+          "handle": "hedvig_ew"
+        },
+        {
+          "place": 362,
+          "handle": "r3d.ki1lz"
+        },
+        {
+          "place": 363,
+          "handle": "laia29049"
+        },
+        {
+          "place": 364,
+          "handle": "fang1rl.gabus"
+        },
+        {
+          "place": 365,
+          "handle": "tylerwaite2011"
+        },
+        {
+          "place": 366,
+          "handle": "smxplyx2"
+        },
+        {
+          "place": 367,
+          "handle": "darcy.hy"
+        },
+        {
+          "place": 368,
+          "handle": "sir_simon_12"
+        },
+        {
+          "place": 369,
+          "handle": "avalivingstone0"
+        },
+        {
+          "place": 370,
+          "handle": "ophelia_bobbie111"
+        },
+        {
+          "place": 371,
+          "handle": "franiofraniooo"
+        },
+        {
+          "place": 372,
+          "handle": "ozesang_"
+        },
+        {
+          "place": 373,
+          "handle": "laner_sullivan"
+        },
+        {
+          "place": 374,
+          "handle": "mecha_m4niac"
+        },
+        {
+          "place": 375,
+          "handle": "_noodles147"
+        },
+        {
+          "place": 376,
+          "handle": "nanna_h_baunsgaard"
+        },
+        {
+          "place": 377,
+          "handle": "abigel_0902"
+        },
+        {
+          "place": 378,
+          "handle": "its_your_fav_iia"
+        },
+        {
+          "place": 379,
+          "handle": "goe_jul"
+        },
+        {
+          "place": 380,
+          "handle": "devonte.__"
+        },
+        {
+          "place": 381,
+          "handle": "stelabendeova"
+        },
+        {
+          "place": 382,
+          "handle": "sunnys.off"
+        },
+        {
+          "place": 383,
+          "handle": "713ruiz220"
+        },
+        {
+          "place": 384,
+          "handle": "nukajulianetangstad"
+        },
+        {
+          "place": 385,
+          "handle": "robertorrq701_"
+        },
+        {
+          "place": 386,
+          "handle": "secretlifeofgreta"
+        },
+        {
+          "place": 387,
+          "handle": "laziccc_e"
+        },
+        {
+          "place": 388,
+          "handle": "o_lkaaaaa"
+        },
+        {
+          "place": 389,
+          "handle": "luna_for_horses"
+        },
+        {
+          "place": 390,
+          "handle": "meda._.jok"
+        },
+        {
+          "place": 391,
+          "handle": "charlottescanlon.123"
+        },
+        {
+          "place": 392,
+          "handle": "francisco.castella"
+        },
+        {
+          "place": 393,
+          "handle": "leastfavoriteginger"
+        },
+        {
+          "place": 394,
+          "handle": "idkaa.kitka"
+        },
+        {
+          "place": 395,
+          "handle": "goose.8016973"
+        },
+        {
+          "place": 396,
+          "handle": "qqnniittaa_"
+        },
+        {
+          "place": 397,
+          "handle": "youssuf.rashed"
+        },
+        {
+          "place": 398,
+          "handle": "chloexjxeldridge"
+        },
+        {
+          "place": 399,
+          "handle": "the_shining_pony"
+        },
+        {
+          "place": 400,
+          "handle": "lalaarguinzoni"
+        },
+        {
+          "place": 401,
+          "handle": "ec.vibing_"
+        },
+        {
+          "place": 402,
+          "handle": "cafes.footrest"
+        },
+        {
+          "place": 403,
+          "handle": "lulajayne"
+        },
+        {
+          "place": 404,
+          "handle": "mariiibrnn"
+        },
+        {
+          "place": 405,
+          "handle": "ur_local_schziophrenic"
+        },
+        {
+          "place": 406,
+          "handle": "king_and_quincy"
+        },
+        {
+          "place": 407,
+          "handle": "fernando6928741"
+        },
+        {
+          "place": 408,
+          "handle": "jaydentucker20"
+        },
+        {
+          "place": 409,
+          "handle": "ianberv"
+        },
+        {
+          "place": 410,
+          "handle": "wilfred_2.0"
+        },
+        {
+          "place": 411,
+          "handle": "leona_hampf"
+        },
+        {
+          "place": 412,
+          "handle": "whoevenknows_001"
+        },
+        {
+          "place": 413,
+          "handle": "resible_aryan"
+        },
+        {
+          "place": 414,
+          "handle": "larlab18"
+        },
+        {
+          "place": 415,
+          "handle": "giggi.greta"
+        },
+        {
+          "place": 416,
+          "handle": "iwaspeer"
+        },
+        {
+          "place": 417,
+          "handle": "to__siaaaa"
+        },
+        {
+          "place": 418,
+          "handle": "pahingi_daw_pahid_500"
+        },
+        {
+          "place": 419,
+          "handle": "harman_saandhu"
+        },
+        {
+          "place": 420,
+          "handle": "agac123456q"
+        },
+        {
+          "place": 421,
+          "handle": "andresrod.horses"
+        },
+        {
+          "place": 422,
+          "handle": "quentino111"
+        },
+        {
+          "place": 423,
+          "handle": "zuki.zuki31"
+        },
+        {
+          "place": 424,
+          "handle": "idk50373"
+        },
+        {
+          "place": 425,
+          "handle": "isabella475876"
+        },
+        {
+          "place": 426,
+          "handle": "rebi._rebi"
+        },
+        {
+          "place": 427,
+          "handle": "andyiscool76"
+        },
+        {
+          "place": 428,
+          "handle": "bouchraalmaktoum"
+        },
+        {
+          "place": 429,
+          "handle": "nickyt006"
+        },
+        {
+          "place": 430,
+          "handle": "micro_facts_information"
+        },
+        {
+          "place": 431,
+          "handle": "not_allowed_on_here2004"
+        },
+        {
+          "place": 432,
+          "handle": "dominic_palmroth"
+        },
+        {
+          "place": 433,
+          "handle": "milly_rhino"
+        },
+        {
+          "place": 434,
+          "handle": "_vedant_mali_7"
+        },
+        {
+          "place": 435,
+          "handle": "equestrian.k.c"
+        },
+        {
+          "place": 436,
+          "handle": "lys.hartland"
+        },
+        {
+          "place": 437,
+          "handle": "langloiscarlie"
+        },
+        {
+          "place": 438,
+          "handle": "man_music3"
+        },
+        {
+          "place": 439,
+          "handle": "tery83294"
+        },
+        {
+          "place": 440,
+          "handle": "tr0y_da_unc"
+        },
+        {
+          "place": 441,
+          "handle": "kimlickova.n"
+        },
+        {
+          "place": 442,
+          "handle": "el_negro9276"
+        },
+        {
+          "place": 443,
+          "handle": "sophia._.watkins"
+        },
+        {
+          "place": 444,
+          "handle": "jamesroot458"
+        },
+        {
+          "place": 445,
+          "handle": "ehssanelnahas"
+        },
+        {
+          "place": 446,
+          "handle": "ryleeisinterlude"
+        },
+        {
+          "place": 447,
+          "handle": "private.account.hija"
+        },
+        {
+          "place": 448,
+          "handle": "itsramira14"
+        },
+        {
+          "place": 449,
+          "handle": "rowan_walters413"
+        },
+        {
+          "place": 450,
+          "handle": "vala.mijatovic"
+        },
+        {
+          "place": 451,
+          "handle": "ur_fave.emo"
+        },
+        {
+          "place": 452,
+          "handle": "cracker_crackers"
+        },
+        {
+          "place": 453,
+          "handle": "star.xjuls"
+        },
+        {
+          "place": 454,
+          "handle": "some.thing_massive"
+        },
+        {
+          "place": 455,
+          "handle": "maggz41203"
+        },
+        {
+          "place": 456,
+          "handle": "trappfarbe"
+        },
+        {
+          "place": 457,
+          "handle": "aaallli2026"
+        },
+        {
+          "place": 458,
+          "handle": "__asillyperson_"
+        },
+        {
+          "place": 459,
+          "handle": "mj.whitman"
+        },
+        {
+          "place": 460,
+          "handle": "official_arnav444"
+        },
+        {
+          "place": 461,
+          "handle": "nef.equestrian"
+        },
+        {
+          "place": 462,
+          "handle": "kornelkagaloperka"
+        },
+        {
+          "place": 463,
+          "handle": "emily_da545"
+        },
+        {
+          "place": 464,
+          "handle": "nbv_2_cool"
+        },
+        {
+          "place": 465,
+          "handle": "lucasislukas"
+        },
+        {
+          "place": 466,
+          "handle": "peyton.alberts2011"
+        },
+        {
+          "place": 467,
+          "handle": "veryverysillyperson2"
+        },
+        {
+          "place": 468,
+          "handle": "zelj_ko0"
+        },
+        {
+          "place": 469,
+          "handle": "chase_hansen226"
+        },
+        {
+          "place": 470,
+          "handle": "pony_pige1234"
+        },
+        {
+          "place": 471,
+          "handle": "ivybeanie_"
+        },
+        {
+          "place": 472,
+          "handle": "lovelydayinit"
+        },
+        {
+          "place": 473,
+          "handle": "tilde._.offnegordh"
+        },
+        {
+          "place": 474,
+          "handle": "fr3yaa_ann"
+        },
+        {
+          "place": 475,
+          "handle": "shelbyann.xo16"
+        },
+        {
+          "place": 476,
+          "handle": "kelbyandstripe"
+        },
+        {
+          "place": 477,
+          "handle": "harley_quinn.eq"
+        },
+        {
+          "place": 478,
+          "handle": "nele201055"
+        },
+        {
+          "place": 479,
+          "handle": "nova_ann_29"
+        },
+        {
+          "place": 480,
+          "handle": "seth_zwcc"
+        },
+        {
+          "place": 481,
+          "handle": "pialundg"
+        },
+        {
+          "place": 482,
+          "handle": "novakgrad"
+        },
+        {
+          "place": 483,
+          "handle": "missa.prive"
+        },
+        {
+          "place": 484,
+          "handle": "cam_steinwagner11"
+        },
+        {
+          "place": 485,
+          "handle": "aid.enbaxter"
+        },
+        {
+          "place": 486,
+          "handle": "luvleyolis"
+        },
+        {
+          "place": 487,
+          "handle": "_.aliickaa._"
+        },
+        {
+          "place": 488,
+          "handle": "pandugraphy"
+        },
+        {
+          "place": 489,
+          "handle": "roos_vanmil"
+        },
+        {
+          "place": 490,
+          "handle": "_anshika.k"
+        },
+        {
+          "place": 491,
+          "handle": "sweetpeatoocute"
+        },
+        {
+          "place": 492,
+          "handle": "totally.notskye"
+        },
+        {
+          "place": 493,
+          "handle": "vesperpronk"
+        },
+        {
+          "place": 494,
+          "handle": "justin_aotc"
+        },
+        {
+          "place": 495,
+          "handle": "ys_agn"
+        },
+        {
+          "place": 496,
+          "handle": "blake747747"
+        },
+        {
+          "place": 497,
+          "handle": "rileyleerill"
+        },
+        {
+          "place": 498,
+          "handle": "easton56086"
+        },
+        {
+          "place": 499,
+          "handle": "portikeszter"
+        },
+        {
+          "place": 500,
+          "handle": "pavkova.e"
+        },
+        {
+          "place": 501,
+          "handle": "ilsje2005"
+        },
+        {
+          "place": 502,
+          "handle": "milliebbeventing"
+        },
+        {
+          "place": 503,
+          "handle": "johanne_melf"
+        },
+        {
+          "place": 504,
+          "handle": "aubree.ruth225"
+        },
+        {
+          "place": 505,
+          "handle": "ryan.gmg_363"
+        },
+        {
+          "place": 506,
+          "handle": "ink4_choink4"
+        },
+        {
+          "place": 507,
+          "handle": "sophie181310"
+        },
+        {
+          "place": 508,
+          "handle": "charlie_jaz_roche_equestrian"
+        },
+        {
+          "place": 509,
+          "handle": "roxane.pm"
+        },
+        {
+          "place": 510,
+          "handle": "elise_goose"
+        },
+        {
+          "place": 511,
+          "handle": "d_neflic"
+        },
+        {
+          "place": 512,
+          "handle": "neemaznonsense"
+        },
+        {
+          "place": 513,
+          "handle": "team_ariell"
+        },
+        {
+          "place": 514,
+          "handle": "schultz.2005.schultz"
+        },
+        {
+          "place": 515,
+          "handle": "tkh_kairo"
+        },
+        {
+          "place": 516,
+          "handle": "iivarin_laukoissa"
+        },
+        {
+          "place": 517,
+          "handle": "ava88147"
+        },
+        {
+          "place": 518,
+          "handle": "vali_s12_rf"
+        },
+        {
+          "place": 519,
+          "handle": "brajankanani"
+        },
+        {
+          "place": 520,
+          "handle": "arthurham23"
+        },
+        {
+          "place": 521,
+          "handle": "charl.k2019"
+        },
+        {
+          "place": 522,
+          "handle": "th0mas_nguyen1"
+        },
+        {
+          "place": 523,
+          "handle": "caspians.journey"
+        },
+        {
+          "place": 524,
+          "handle": "kaatka2131400"
+        },
+        {
+          "place": 525,
+          "handle": "sadiebanich"
+        },
+        {
+          "place": 526,
+          "handle": "kbbabc"
+        },
+        {
+          "place": 527,
+          "handle": "taco_png"
+        },
+        {
+          "place": 528,
+          "handle": "lucy.and.bays"
+        },
+        {
+          "place": 529,
+          "handle": "lilly.kss20"
+        },
+        {
+          "place": 530,
+          "handle": "yako.artz.cos"
+        },
+        {
+          "place": 531,
+          "handle": "lola_wagner171"
+        },
+        {
+          "place": 532,
+          "handle": "i_eat_the_most_food"
+        },
+        {
+          "place": 533,
+          "handle": "kyrra.24_7"
+        },
+        {
+          "place": 534,
+          "handle": "equestriankaira1"
+        },
+        {
+          "place": 535,
+          "handle": "kohangroft"
+        },
+        {
+          "place": 536,
+          "handle": "evi_lexor2630"
+        },
+        {
+          "place": 537,
+          "handle": "mianloubser"
+        },
+        {
+          "place": 538,
+          "handle": "maggs.n.cheese"
+        },
+        {
+          "place": 539,
+          "handle": "johnnymcarthur3"
+        },
+        {
+          "place": 540,
+          "handle": "bramsalemans"
+        },
+        {
+          "place": 541,
+          "handle": "colton76690"
+        },
+        {
+          "place": 542,
+          "handle": "agnesw2011"
+        },
+        {
+          "place": 543,
+          "handle": "patriciahogan80"
+        },
+        {
+          "place": 544,
+          "handle": "katie._.fuller"
+        },
+        {
+          "place": 545,
+          "handle": "jacklin_12_32"
+        },
+        {
+          "place": 546,
+          "handle": "e_qcate"
+        },
+        {
+          "place": 547,
+          "handle": "golden_zozo_c"
+        },
+        {
+          "place": 548,
+          "handle": "mahier_adams"
+        },
+        {
+          "place": 549,
+          "handle": "2pawlliss_"
+        },
+        {
+          "place": 550,
+          "handle": "guesswatdisdick"
+        },
+        {
+          "place": 551,
+          "handle": "the_real_finn9"
+        },
+        {
+          "place": 552,
+          "handle": "dennistrankjaer"
+        },
+        {
+          "place": 553,
+          "handle": "milladtms"
+        },
+        {
+          "place": 554,
+          "handle": "areaderlol"
+        },
+        {
+          "place": 555,
+          "handle": "_alex_wsm_"
+        },
+        {
+          "place": 556,
+          "handle": "kielanhulse"
+        },
+        {
+          "place": 557,
+          "handle": "sansoedo.hr"
+        },
+        {
+          "place": 558,
+          "handle": "peter_bread9"
+        },
+        {
+          "place": 559,
+          "handle": "karma.xcs"
+        },
+        {
+          "place": 560,
+          "handle": "will.0brien"
+        },
+        {
+          "place": 561,
+          "handle": "skz_and_ponies_are_amazing"
+        },
+        {
+          "place": 562,
+          "handle": "scarlette0801"
+        },
+        {
+          "place": 563,
+          "handle": "marnupretoruis"
+        },
+        {
+          "place": 564,
+          "handle": "eq.pepsiii"
+        },
+        {
+          "place": 565,
+          "handle": "lumii_nis"
+        },
+        {
+          "place": 566,
+          "handle": "vishnupriyakosuri"
+        },
+        {
+          "place": 567,
+          "handle": "chardleybeneche"
+        },
+        {
+          "place": 568,
+          "handle": "ehuddleston2025"
+        },
+        {
+          "place": 569,
+          "handle": "bagamummz"
+        },
+        {
+          "place": 570,
+          "handle": "_.sonansh"
+        },
+        {
+          "place": 571,
+          "handle": "wh0is_marty"
+        },
+        {
+          "place": 572,
+          "handle": "itsurfav_kimber"
+        },
+        {
+          "place": 573,
+          "handle": "_isabellec_12"
+        },
+        {
+          "place": 574,
+          "handle": "amelia.wood13"
+        },
+        {
+          "place": 575,
+          "handle": "viviennepilkilton"
+        },
+        {
+          "place": 576,
+          "handle": "serenitydager"
+        },
+        {
+          "place": 577,
+          "handle": "chase11.23"
+        },
+        {
+          "place": 578,
+          "handle": "vandeveerlindsay"
+        },
+        {
+          "place": 579,
+          "handle": "goatedelisha"
+        },
+        {
+          "place": 580,
+          "handle": "charlie_smatchett"
+        },
+        {
+          "place": 581,
+          "handle": "kannontabor"
+        },
+        {
+          "place": 582,
+          "handle": "lahla_hag"
+        },
+        {
+          "place": 583,
+          "handle": "itzmeej0j0"
+        },
+        {
+          "place": 584,
+          "handle": "babyhottieeee"
+        },
+        {
+          "place": 585,
+          "handle": "danika_monaghan"
+        },
+        {
+          "place": 586,
+          "handle": "__choi_12"
+        },
+        {
+          "place": 587,
+          "handle": "marley_monkey3"
+        },
+        {
+          "place": 588,
+          "handle": "madiscool96"
+        },
+        {
+          "place": 589,
+          "handle": "wyattw87"
+        },
+        {
+          "place": 590,
+          "handle": "ola_megaa_priv"
+        },
+        {
+          "place": 591,
+          "handle": "jordanthemale"
+        },
+        {
+          "place": 592,
+          "handle": "o1zzu.7"
+        },
+        {
+          "place": 593,
+          "handle": "gracie37683"
+        },
+        {
+          "place": 594,
+          "handle": "heyitsmeadiksha"
+        },
+        {
+          "place": 595,
+          "handle": "parkerjopking"
+        },
+        {
+          "place": 596,
+          "handle": "grabber02"
+        },
+        {
+          "place": 597,
+          "handle": "fontelles.comz2"
+        },
+        {
+          "place": 598,
+          "handle": "mgriffiths12031"
+        },
+        {
+          "place": 599,
+          "handle": "lol_trash_keeper"
+        },
+        {
+          "place": 600,
+          "handle": "vivi.n0600"
+        },
+        {
+          "place": 601,
+          "handle": "rustib"
+        },
+        {
+          "place": 602,
+          "handle": "tree.climber45"
+        },
+        {
+          "place": 603,
+          "handle": "sofiasheikho123"
+        },
+        {
+          "place": 604,
+          "handle": "himc__"
+        },
+        {
+          "place": 605,
+          "handle": "alvin_aimol6"
+        },
+        {
+          "place": 606,
+          "handle": "cooller_than_biscuits"
+        },
+        {
+          "place": 607,
+          "handle": "jacoboaltaccagaain"
+        },
+        {
+          "place": 608,
+          "handle": "lpsoph"
+        },
+        {
+          "place": 609,
+          "handle": "alice_brindbergs"
+        },
+        {
+          "place": 610,
+          "handle": "_koniaram_"
+        },
+        {
+          "place": 611,
+          "handle": "jenthehen7"
+        },
+        {
+          "place": 612,
+          "handle": "wahc.aivilo"
+        },
+        {
+          "place": 613,
+          "handle": "thomasmuller1226"
+        },
+        {
+          "place": 614,
+          "handle": "ccharlieross"
+        },
+        {
+          "place": 615,
+          "handle": "fei._.ka"
+        }
+      ]
     }
   ],
   "horses": [
     {
       "handle": "johnsnicklefuckthe3rd",
       "joined": "2026-11-19",
-      "races": 12,
+      "races": 13,
       "medals": [],
       "badge": "gold",
       "rank": 6
@@ -96729,7 +99206,7 @@
     {
       "handle": "e.superskyi",
       "joined": "2026-11-19",
-      "races": 12,
+      "races": 13,
       "medals": [
         {
           "day": 1,
@@ -96744,7 +99221,7 @@
     {
       "handle": "why_do_you_need_a_name_",
       "joined": "2026-11-19",
-      "races": 12,
+      "races": 13,
       "medals": [],
       "badge": "gold",
       "rank": 4
@@ -96752,7 +99229,7 @@
     {
       "handle": "__choi_12",
       "joined": "2026-11-19",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 3,
@@ -96763,7 +99240,7 @@
     {
       "handle": "micro_facts_information",
       "joined": "2026-11-19",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 2
@@ -96771,7 +99248,7 @@
     {
       "handle": "himc__",
       "joined": "2026-11-19",
-      "races": 12,
+      "races": 13,
       "medals": [],
       "look": "3231",
       "badge": "gold",
@@ -96782,7 +99259,7 @@
     {
       "handle": "wilfred_2.0",
       "joined": "2026-11-19",
-      "races": 12,
+      "races": 13,
       "medals": [],
       "badge": "gold",
       "rank": 10
@@ -96790,7 +99267,7 @@
     {
       "handle": "fei._.ka",
       "joined": "2026-11-19",
-      "races": 12,
+      "races": 13,
       "medals": [
         {
           "day": 1,
@@ -96803,7 +99280,7 @@
     {
       "handle": "harman_saandhu",
       "joined": "2026-11-19",
-      "races": 12,
+      "races": 13,
       "medals": [],
       "badge": "gold",
       "rank": 8
@@ -96811,7 +99288,7 @@
     {
       "handle": "yanniss_wk",
       "joined": "2026-11-19",
-      "races": 12,
+      "races": 13,
       "medals": [
         {
           "day": 7,
@@ -96863,7 +99340,7 @@
     {
       "handle": "amelia.wood13",
       "joined": "2026-11-21",
-      "races": 11,
+      "races": 12,
       "medals": [
         {
           "day": 2,
@@ -97091,7 +99568,7 @@
     {
       "handle": "diaz_monkey_3",
       "joined": "2026-11-21",
-      "races": 10,
+      "races": 11,
       "medals": [],
       "badge": "gold",
       "rank": 23,
@@ -97101,7 +99578,7 @@
     {
       "handle": "ur_fave.emo",
       "joined": "2026-11-21",
-      "races": 10,
+      "races": 11,
       "medals": [],
       "via": "like"
     },
@@ -97116,7 +99593,7 @@
     {
       "handle": "iamkaelmcdonald",
       "joined": "2026-11-21",
-      "races": 10,
+      "races": 11,
       "medals": [],
       "badge": "gold",
       "rank": 24
@@ -97140,7 +99617,7 @@
     {
       "handle": "quentino111",
       "joined": "2026-11-21",
-      "races": 10,
+      "races": 11,
       "medals": [],
       "via": "like"
     },
@@ -97186,7 +99663,7 @@
     {
       "handle": "rus87292",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": []
     },
     {
@@ -97235,7 +99712,7 @@
     {
       "handle": "ys_agn",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 29
@@ -97321,7 +99798,7 @@
     {
       "handle": "idkanyuser_dagoat",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 70
@@ -97329,7 +99806,7 @@
     {
       "handle": "alessioangeii",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 69
@@ -97345,7 +99822,7 @@
     {
       "handle": "khalooflila",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 67
@@ -97412,7 +99889,7 @@
     {
       "handle": "franiofraniooo",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 59
@@ -97468,7 +99945,7 @@
     {
       "handle": "some.thing_massive",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 52
@@ -97561,7 +100038,7 @@
     {
       "handle": "neotoad8",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 42
@@ -97577,7 +100054,7 @@
     {
       "handle": "ru._.pesh_",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 40
@@ -97608,7 +100085,7 @@
     {
       "handle": "asrinsenkaya",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 37
@@ -97640,7 +100117,7 @@
     {
       "handle": "tayla_equestrian15",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 104
@@ -97704,7 +100181,7 @@
     {
       "handle": "eelis_ov",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 96
@@ -97712,7 +100189,7 @@
     {
       "handle": "anthonyhojeij",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 95
@@ -97720,7 +100197,7 @@
     {
       "handle": "krystf_12",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 94
@@ -97736,7 +100213,7 @@
     {
       "handle": "imsocykoflovesongs",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 92
@@ -97752,7 +100229,7 @@
     {
       "handle": "her.bella_him.pascall_11",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 90
@@ -97784,7 +100261,7 @@
     {
       "handle": "f3y_nman",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [
         {
           "day": 4,
@@ -97813,7 +100290,7 @@
     {
       "handle": "_faizan._.farid_",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 83
@@ -97821,7 +100298,7 @@
     {
       "handle": "mugu1098675",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 82
@@ -97837,7 +100314,7 @@
     {
       "handle": "aliffmaik",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 80
@@ -98074,7 +100551,7 @@
     {
       "handle": "evanharrison15",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 114
@@ -98082,7 +100559,7 @@
     {
       "handle": "mathildehest123",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 113
@@ -98137,7 +100614,7 @@
     {
       "handle": "_.sonansh",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "badge": "gold",
       "rank": 107
@@ -98191,7 +100668,7 @@
     {
       "handle": "resible_aryan",
       "joined": "2026-11-22",
-      "races": 9,
+      "races": 10,
       "medals": [],
       "rank": 1894,
       "badge": "silver"
@@ -98212,7 +100689,7 @@
     {
       "handle": "ethan155155",
       "joined": "2026-11-22",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 131
@@ -98220,7 +100697,7 @@
     {
       "handle": "faryal7273",
       "joined": "2026-11-22",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 130
@@ -98263,7 +100740,7 @@
     {
       "handle": "samy.bouacha2011",
       "joined": "2026-11-22",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 126
@@ -98312,7 +100789,7 @@
     {
       "handle": "kireignjatovik",
       "joined": "2026-11-22",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 120
@@ -98336,7 +100813,7 @@
     {
       "handle": "p3r1c99",
       "joined": "2026-11-22",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 117
@@ -98391,7 +100868,7 @@
     {
       "handle": "lucy.and.bays",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 455
@@ -98408,7 +100885,7 @@
     {
       "handle": "haisam_raouf",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 453
@@ -98529,7 +101006,7 @@
     {
       "handle": "harley_quinn.eq",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "name": "Rafael",
       "badge": "gold",
@@ -98546,7 +101023,7 @@
     {
       "handle": "archerjnelson13",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 436
@@ -98563,7 +101040,7 @@
     {
       "handle": "gael18825",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 434
@@ -98571,7 +101048,7 @@
     {
       "handle": "ckukla1",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 433
@@ -98595,7 +101072,7 @@
     {
       "handle": "jacobfletcher342",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 430
@@ -98644,7 +101121,7 @@
     {
       "handle": "hettiemariemann",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 424
@@ -98661,7 +101138,7 @@
     {
       "handle": "_alex_wsm_",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 422
@@ -98709,7 +101186,7 @@
     {
       "handle": "maya_the_papaya01",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 416
@@ -98717,7 +101194,7 @@
     {
       "handle": "ott.win",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 415
@@ -98741,7 +101218,7 @@
     {
       "handle": "maariina_jiimenezzz",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 412
@@ -98757,7 +101234,7 @@
     {
       "handle": "cam_steinwagner11",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 410
@@ -98863,7 +101340,7 @@
     {
       "handle": "easton56086",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 398
@@ -98982,7 +101459,7 @@
     {
       "handle": "str3wb3riii",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 385
@@ -99014,7 +101491,7 @@
     {
       "handle": "nyotafabian",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 381
@@ -99111,7 +101588,7 @@
     {
       "handle": "holly_eq_my_cob",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "name": "ALFIEEE",
       "badge": "gold",
@@ -99146,7 +101623,7 @@
     {
       "handle": "larlab18",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 366
@@ -99184,7 +101661,7 @@
     {
       "handle": "pony_pige1234",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 362
@@ -99232,7 +101709,7 @@
     {
       "handle": "_yuna_vn",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "name": "Gucci",
       "badge": "gold",
@@ -99290,7 +101767,7 @@
     {
       "handle": "charlie_jaz_roche_equestrian",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 349
@@ -99351,7 +101828,7 @@
     {
       "handle": "tery83294",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 342
@@ -99367,7 +101844,7 @@
     {
       "handle": "jamariparsons",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 340
@@ -99383,7 +101860,7 @@
     {
       "handle": "pumpkin_pie_lover_",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 338
@@ -99391,7 +101868,7 @@
     {
       "handle": "milly_rhino",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 337
@@ -99399,7 +101876,7 @@
     {
       "handle": "gottahave_moxie15",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 336
@@ -99431,7 +101908,7 @@
     {
       "handle": "ophelia_bobbie111",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 332
@@ -99480,7 +101957,7 @@
     {
       "handle": "evi_lexor2630",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 326
@@ -99567,7 +102044,7 @@
     {
       "handle": "ricosmal",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 316
@@ -99575,7 +102052,7 @@
     {
       "handle": "bella.is.bored13",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 315
@@ -99622,7 +102099,7 @@
     {
       "handle": "jerzeerich",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 309
@@ -99654,7 +102131,7 @@
     {
       "handle": "nicolineeriksrod",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 305
@@ -99670,7 +102147,7 @@
     {
       "handle": "wyatt2goated",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 303
@@ -99702,7 +102179,7 @@
     {
       "handle": "tylerwaite2011",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 299
@@ -99789,7 +102266,7 @@
     {
       "handle": "private.account.hija",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 289
@@ -99899,7 +102376,7 @@
     {
       "handle": "emilijapixizeka222",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 276
@@ -99907,7 +102384,7 @@
     {
       "handle": "oscarobrien881",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 275
@@ -99915,7 +102392,7 @@
     {
       "handle": "the_real_finn9",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 274
@@ -99923,7 +102400,7 @@
     {
       "handle": "dominic_palmroth",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 273
@@ -99947,7 +102424,7 @@
     {
       "handle": "devonte.__",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": []
     },
     {
@@ -100001,7 +102478,7 @@
     {
       "handle": "giggi.greta",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 263
@@ -100026,7 +102503,7 @@
     {
       "handle": "cam83685",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 260
@@ -100075,7 +102552,7 @@
     {
       "handle": "baje_sm_lauci",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 255
@@ -100099,7 +102576,7 @@
     {
       "handle": "johnnymcarthur3",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 252
@@ -100107,7 +102584,7 @@
     {
       "handle": "the_secretlifeofkelso",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 251,
@@ -100132,7 +102609,7 @@
     {
       "handle": "nody_alnajjar",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "name": "Raslan",
       "badge": "gold",
@@ -100190,7 +102667,7 @@
     {
       "handle": "agata.eqqq",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 241
@@ -100238,7 +102715,7 @@
     {
       "handle": "jasimalzaabi1",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 235
@@ -100278,7 +102755,7 @@
     {
       "handle": "knszil",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [
         {
           "day": 6,
@@ -100294,7 +102771,7 @@
     {
       "handle": "sophia._.watkins",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 229
@@ -100302,7 +102779,7 @@
     {
       "handle": "david_kapepe_",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "name": "Thumelo",
       "badge": "gold",
@@ -100319,7 +102796,7 @@
     {
       "handle": "marnupretoruis",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 226
@@ -100359,7 +102836,7 @@
     {
       "handle": "gracie37683",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 221
@@ -100422,7 +102899,7 @@
     {
       "handle": "della41457",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 214
@@ -100446,7 +102923,7 @@
     {
       "handle": "leo____chi2010",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 211,
@@ -100473,7 +102950,7 @@
     {
       "handle": "theotong_2k10",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 208
@@ -100514,7 +102991,7 @@
     {
       "handle": "halo233445",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 203
@@ -100554,7 +103031,7 @@
     {
       "handle": "rowan_walters413",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 198
@@ -100595,7 +103072,7 @@
     {
       "handle": "ava88147",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 193
@@ -100603,7 +103080,7 @@
     {
       "handle": "jentryccannon",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 192
@@ -100619,7 +103096,7 @@
     {
       "handle": "graham.o8",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 190
@@ -100635,7 +103112,7 @@
     {
       "handle": "rob73214",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 188
@@ -100659,7 +103136,7 @@
     {
       "handle": "kaidenishim31",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 185
@@ -100757,7 +103234,7 @@
     {
       "handle": "bradly_blair_nt",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 173
@@ -100765,7 +103242,7 @@
     {
       "handle": "areaderlol",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 172
@@ -100841,7 +103318,7 @@
     {
       "handle": "brajankanani",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 163
@@ -100914,7 +103391,7 @@
     {
       "handle": "sofiasheikho123",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 154
@@ -100970,7 +103447,7 @@
     {
       "handle": "kohangroft",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 147
@@ -100986,7 +103463,7 @@
     {
       "handle": "devsclone90",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 145
@@ -101002,7 +103479,7 @@
     {
       "handle": "aid.enbaxter",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 143
@@ -101034,7 +103511,7 @@
     {
       "handle": "trappfarbe",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "name": "Dumbledoor",
       "badge": "gold",
@@ -101086,7 +103563,7 @@
     {
       "handle": "paul944029",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 133
@@ -101221,7 +103698,7 @@
     {
       "handle": "taco_png",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -101452,7 +103929,7 @@
     {
       "handle": "carsonisachud",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -101487,7 +103964,7 @@
     {
       "handle": "unknown_d3nny",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -101501,7 +103978,7 @@
     {
       "handle": "chardleybeneche",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -101515,7 +103992,7 @@
     {
       "handle": "cade12023",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -101550,7 +104027,7 @@
     {
       "handle": "no_leafed_clover",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -101564,7 +104041,7 @@
     {
       "handle": "navrqtil_",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -101587,7 +104064,7 @@
     {
       "handle": "andyiscool76",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 572
@@ -101625,7 +104102,7 @@
     {
       "handle": "emily_da545",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 568
@@ -101633,7 +104110,7 @@
     {
       "handle": "isla.larkin",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 567
@@ -101673,7 +104150,7 @@
     {
       "handle": "gmh_3hree1ne",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 563
@@ -101746,7 +104223,7 @@
     {
       "handle": "x.ace_00",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 554
@@ -101923,7 +104400,7 @@
     {
       "handle": "eqemma_09",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 533
@@ -101931,7 +104408,7 @@
     {
       "handle": "horsekid13",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 532
@@ -102011,7 +104488,7 @@
     {
       "handle": "lol_trash_keeper",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 522
@@ -102140,7 +104617,7 @@
     {
       "handle": "mahier_adams",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "name": "Tollie",
       "badge": "gold",
@@ -102157,7 +104634,7 @@
     {
       "handle": "andresrod.horses",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 504
@@ -102215,7 +104692,7 @@
     {
       "handle": "leila_nauman2011",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 497
@@ -102299,7 +104776,7 @@
     {
       "handle": "marley_monkey3",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 488
@@ -102348,7 +104825,7 @@
     {
       "handle": "aubree.ruth225",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 482
@@ -102372,7 +104849,7 @@
     {
       "handle": "im_andrea_1869",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 479
@@ -102380,7 +104857,7 @@
     {
       "handle": "blake._.hayes",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 478
@@ -102524,7 +105001,7 @@
     {
       "handle": "_.celenas._",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "silver",
       "rank": 1699,
@@ -102557,7 +105034,7 @@
     {
       "handle": "deadoffxanx",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -102578,7 +105055,7 @@
     {
       "handle": "when.aubrey.burns.over",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -102613,7 +105090,7 @@
     {
       "handle": "schleichhorsesonline",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -102683,14 +105160,14 @@
     {
       "handle": "dashielleweekes",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
     {
       "handle": "babyhottieeee",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -102704,7 +105181,7 @@
     {
       "handle": "firetiger409",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -102745,7 +105222,7 @@
     {
       "handle": "haejinarts_innie",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 582
@@ -102781,7 +105258,7 @@
     {
       "handle": "ellery.454",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -102809,7 +105286,7 @@
     {
       "handle": "kiwxbxg",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -102858,7 +105335,7 @@
     {
       "handle": "cheyennelovescats10",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -102967,7 +105444,7 @@
     {
       "handle": "sweetpeatoocute",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 587
@@ -103008,7 +105485,7 @@
     {
       "handle": "avalivingstone0",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 592
@@ -103072,7 +105549,7 @@
     {
       "handle": "kailey_anderson05",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 599
@@ -103080,7 +105557,7 @@
     {
       "handle": "_isabellec_12",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 600
@@ -103203,7 +105680,7 @@
     {
       "handle": "ava_aspen8",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 615
@@ -103251,7 +105728,7 @@
     {
       "handle": "quinnny.nh",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 621
@@ -103381,7 +105858,7 @@
     {
       "handle": "jordyn_2013_doviak",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [
         {
           "day": 10,
@@ -103445,7 +105922,7 @@
     {
       "handle": "clairehoward8129",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 644
@@ -103616,7 +106093,7 @@
     {
       "handle": "lucas554025",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 665
@@ -103640,7 +106117,7 @@
     {
       "handle": "skz_and_ponies_are_amazing",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 668,
@@ -103649,7 +106126,7 @@
     {
       "handle": "laziccc_e",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 669
@@ -103697,7 +106174,7 @@
     {
       "handle": "thehomeless_uma",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 675
@@ -103763,7 +106240,7 @@
     {
       "handle": "harriet_eqnz",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 683
@@ -103795,7 +106272,7 @@
     {
       "handle": "ekramer28",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 687
@@ -103803,7 +106280,7 @@
     {
       "handle": "vandeveerlindsay",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 688
@@ -103819,7 +106296,7 @@
     {
       "handle": "stupednoodle123",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 690
@@ -104058,7 +106535,7 @@
     {
       "handle": "erinleahy07",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": []
     },
     {
@@ -104088,7 +106565,7 @@
     {
       "handle": "_whosmommysgoodboy_",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 721
@@ -104112,7 +106589,7 @@
     {
       "handle": "i_eat_the_most_food",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 724
@@ -104147,7 +106624,7 @@
     {
       "handle": "aredheadnamedparis",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 728
@@ -104155,7 +106632,7 @@
     {
       "handle": "chloexjxeldridge",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 729
@@ -104300,7 +106777,7 @@
     {
       "handle": "will_chadwick83",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 746
@@ -104324,7 +106801,7 @@
     {
       "handle": "steviomcbeevio",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 749
@@ -104332,7 +106809,7 @@
     {
       "handle": "viviennepilkilton",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 750
@@ -104364,7 +106841,7 @@
     {
       "handle": "maggz41203",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 754
@@ -104489,7 +106966,7 @@
     {
       "handle": "caspians.journey",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 769
@@ -104505,7 +106982,7 @@
     {
       "handle": "2pawlliss_",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 771,
@@ -104524,7 +107001,7 @@
     {
       "handle": "abi_kennedy14",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 773
@@ -104635,7 +107112,7 @@
     {
       "handle": "tmessa16",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 786
@@ -104681,7 +107158,7 @@
     {
       "handle": "ccharlieross",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 791
@@ -104733,7 +107210,7 @@
     {
       "handle": "og_goatroper",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "gold",
       "rank": 796
@@ -104868,7 +107345,7 @@
     {
       "handle": "nova_ann_29",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -104924,7 +107401,7 @@
     {
       "handle": "cats4coff33",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -104948,7 +107425,7 @@
     {
       "handle": "itscarolinekthx",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "silver",
       "rank": 804
@@ -104956,7 +107433,7 @@
     {
       "handle": "blake747747",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "silver",
       "rank": 805
@@ -105012,7 +107489,7 @@
     {
       "handle": "r3d.ki1lz",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "silver",
       "rank": 812
@@ -105036,7 +107513,7 @@
     {
       "handle": "jose_rubio211",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "silver",
       "rank": 815
@@ -105069,7 +107546,7 @@
     {
       "handle": "oliviamark_acc",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "silver",
       "rank": 819
@@ -105105,7 +107582,7 @@
     {
       "handle": "kannontabor",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "silver",
       "rank": 823
@@ -105121,7 +107598,7 @@
     {
       "handle": "josie_barrett1",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "badge": "silver",
       "rank": 825,
@@ -105172,7 +107649,7 @@
     {
       "handle": "kornelkagaloperka",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 831,
       "badge": "silver"
@@ -105288,7 +107765,7 @@
     {
       "handle": "golden_zozo_c",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 844,
       "badge": "silver",
@@ -105380,7 +107857,7 @@
     {
       "handle": "holly.adams04",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 855,
       "badge": "silver"
@@ -105442,7 +107919,7 @@
     {
       "handle": "ola_megaa_priv",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 862,
       "badge": "silver"
@@ -105450,7 +107927,7 @@
     {
       "handle": "tingeling.maincoon_ragdoll",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 863,
       "badge": "silver",
@@ -105465,7 +107942,7 @@
     {
       "handle": "krivakovq.v",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 864,
       "badge": "silver"
@@ -105499,7 +107976,7 @@
     {
       "handle": "eivorlammetje",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 868,
       "badge": "silver"
@@ -105523,7 +108000,7 @@
     {
       "handle": "kleiner_onkel_und_der_braune27",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 871,
       "badge": "silver"
@@ -105577,7 +108054,7 @@
     {
       "handle": "bouchraalmaktoum",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 877,
       "badge": "silver"
@@ -105593,7 +108070,7 @@
     {
       "handle": "charl.k2019",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 879,
       "badge": "silver"
@@ -105657,7 +108134,7 @@
     {
       "handle": "pv_trzaska",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 887,
       "badge": "silver"
@@ -105665,7 +108142,7 @@
     {
       "handle": "annieleflour",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 888,
       "badge": "silver"
@@ -105673,7 +108150,7 @@
     {
       "handle": "exizzz_rudy",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 889,
       "badge": "silver"
@@ -105697,7 +108174,7 @@
     {
       "handle": "heyitsmeadiksha",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 892,
       "badge": "silver"
@@ -105795,7 +108272,7 @@
     {
       "handle": "aria_phillip19",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 904,
       "badge": "silver",
@@ -105852,7 +108329,7 @@
     {
       "handle": "o1zzu.7",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -105937,7 +108414,7 @@
     {
       "handle": "luvleyolis",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -106105,14 +108582,14 @@
     {
       "handle": "molly.pem",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
     {
       "handle": "maddiivvs",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -106161,14 +108638,14 @@
     {
       "handle": "goe_jul",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
     {
       "handle": "lily.equestriannn",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -106189,7 +108666,7 @@
     {
       "handle": "bramsalemans",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 909,
       "badge": "silver"
@@ -106221,7 +108698,7 @@
     {
       "handle": "haidargibranpp",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 913,
       "badge": "silver"
@@ -106261,7 +108738,7 @@
     {
       "handle": "smxplyx2",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 918,
       "badge": "silver"
@@ -106293,7 +108770,7 @@
     {
       "handle": "sienna_eq_143",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 922,
       "badge": "silver"
@@ -106334,7 +108811,7 @@
     {
       "handle": "official_arnav444",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 927,
       "badge": "silver",
@@ -106397,7 +108874,7 @@
     {
       "handle": "cc7x007",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 934,
       "badge": "silver",
@@ -106415,7 +108892,7 @@
     {
       "handle": "wahc.aivilo",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 936,
       "badge": "silver"
@@ -106423,7 +108900,7 @@
     {
       "handle": "abigel_0902",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 937,
       "badge": "silver"
@@ -106504,7 +108981,7 @@
     {
       "handle": "vala.mijatovic",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "name": "Oprapookie"
     },
@@ -106584,7 +109061,7 @@
     {
       "handle": "jordanmccr4",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 956,
       "badge": "silver"
@@ -106647,7 +109124,7 @@
     {
       "handle": "illrc2026",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 964,
       "badge": "silver",
@@ -106755,7 +109232,7 @@
     {
       "handle": "rubendriver5",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 977,
       "badge": "silver"
@@ -106806,7 +109283,7 @@
     {
       "handle": "not._.emmap",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 983,
       "badge": "silver"
@@ -106846,7 +109323,7 @@
     {
       "handle": "renee_vers",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 988,
       "badge": "silver"
@@ -106887,7 +109364,7 @@
     {
       "handle": "iblamerodrix",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [
         {
           "day": 6,
@@ -106911,7 +109388,7 @@
     {
       "handle": "michafanaccx",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 995,
       "badge": "silver"
@@ -107008,7 +109485,7 @@
     {
       "handle": "hesti_white_equestrian",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 1007,
       "badge": "silver"
@@ -107184,7 +109661,7 @@
     {
       "handle": "e_qcate",
       "joined": "2026-11-24",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -107212,7 +109689,7 @@
     {
       "handle": "lanaatjee.xx",
       "joined": "2026-11-24",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -107226,7 +109703,7 @@
     {
       "handle": "tristankraulis",
       "joined": "2026-11-24",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "via": "like"
     },
@@ -107485,7 +109962,7 @@
     {
       "handle": "kimlickova.n",
       "joined": "2026-11-23",
-      "races": 8,
+      "races": 9,
       "medals": [],
       "rank": 1020,
       "badge": "silver"
@@ -107685,7 +110162,7 @@
     {
       "handle": "king_and_quincy",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1026,
       "badge": "silver"
@@ -107693,7 +110170,7 @@
     {
       "handle": "danika_monaghan",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1027,
       "badge": "silver"
@@ -107766,7 +110243,7 @@
     {
       "handle": "iboutin7",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1036,
       "badge": "silver"
@@ -107782,7 +110259,7 @@
     {
       "handle": "its_your_fav_iia",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1038,
       "badge": "silver"
@@ -107858,7 +110335,7 @@
     {
       "handle": "_silva_henrique12",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1047,
       "badge": "silver",
@@ -107889,7 +110366,7 @@
     {
       "handle": "nef.equestrian",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1051,
       "badge": "silver"
@@ -107905,7 +110382,7 @@
     {
       "handle": "ab_equine23",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1053,
       "badge": "silver"
@@ -107938,7 +110415,7 @@
     {
       "handle": "fang1rl.gabus",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1057,
       "badge": "silver"
@@ -107963,7 +110440,7 @@
     {
       "handle": "langloiscarlie",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1060,
       "badge": "silver",
@@ -107980,7 +110457,7 @@
     {
       "handle": "hastis_punie",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1062,
       "badge": "silver"
@@ -107988,7 +110465,7 @@
     {
       "handle": "straykids_is_my_hero",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1063,
       "badge": "silver",
@@ -108086,7 +110563,7 @@
     {
       "handle": "tille8301",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1075,
       "badge": "silver"
@@ -108170,7 +110647,7 @@
     {
       "handle": "emilys_connemara_ponies",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1085,
       "badge": "silver"
@@ -108186,7 +110663,7 @@
     {
       "handle": "bove_142",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1087,
       "badge": "silver"
@@ -108218,7 +110695,7 @@
     {
       "handle": "felice_hast_konto",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": []
     },
     {
@@ -108248,7 +110725,7 @@
     {
       "handle": "rustib",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1094,
       "badge": "silver"
@@ -108280,7 +110757,7 @@
     {
       "handle": "macadamiaykala",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1098,
       "badge": "silver"
@@ -108288,7 +110765,7 @@
     {
       "handle": "milladtms",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1099,
       "badge": "silver",
@@ -108305,7 +110782,7 @@
     {
       "handle": "svanberghedda",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1101,
       "badge": "silver"
@@ -108359,7 +110836,7 @@
     {
       "handle": "neemaznonsense",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1107,
       "badge": "silver"
@@ -108418,7 +110895,7 @@
     {
       "handle": "basia.eq.pv",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1115,
       "badge": "silver"
@@ -108434,7 +110911,7 @@
     {
       "handle": "lilly.kss20",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1117,
       "badge": "silver"
@@ -108501,7 +110978,7 @@
     {
       "handle": "lil936730",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1125,
       "badge": "silver"
@@ -108509,7 +110986,7 @@
     {
       "handle": "idk50373",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1126,
       "badge": "silver"
@@ -108627,7 +111104,7 @@
     {
       "handle": "elite_hi1234",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1140,
       "badge": "silver"
@@ -108660,7 +111137,7 @@
     {
       "handle": "gaba_eq3",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1144,
       "badge": "silver"
@@ -108709,7 +111186,7 @@
     {
       "handle": "mariiibrnn",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1150,
       "badge": "silver"
@@ -108741,7 +111218,7 @@
     {
       "handle": "xoxo_lorelei_xoxo",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1154,
       "badge": "silver"
@@ -108788,7 +111265,7 @@
     {
       "handle": "lilah_dixey",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1159,
       "badge": "silver"
@@ -108837,7 +111314,7 @@
     {
       "handle": "xkit.barrancexx",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1165,
       "badge": "silver",
@@ -108856,7 +111333,7 @@
     {
       "handle": "liezeschuddinck",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1167,
       "badge": "silver"
@@ -108913,7 +111390,7 @@
     {
       "handle": "veri.zuidgeest",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1174,
       "badge": "silver"
@@ -108921,7 +111398,7 @@
     {
       "handle": "__asillyperson_",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1175,
       "badge": "silver"
@@ -108937,7 +111414,7 @@
     {
       "handle": "idkaa.kitka",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1177,
       "badge": "silver"
@@ -108977,7 +111454,7 @@
     {
       "handle": "emiliamarmolejobarriga",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1182,
       "badge": "silver"
@@ -108985,7 +111462,7 @@
     {
       "handle": "roxane.pm",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1183,
       "badge": "silver"
@@ -109017,7 +111494,7 @@
     {
       "handle": "vesperpronk",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1187,
       "badge": "silver"
@@ -109064,7 +111541,7 @@
     {
       "handle": "olivia_bkhrs",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1192,
       "badge": "silver"
@@ -109080,7 +111557,7 @@
     {
       "handle": "ari.fh24",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1194,
       "badge": "silver"
@@ -109088,7 +111565,7 @@
     {
       "handle": "rie_thiessen",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1195,
       "badge": "silver"
@@ -109104,7 +111581,7 @@
     {
       "handle": "sienna_t15",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1197,
       "badge": "silver"
@@ -109120,7 +111597,7 @@
     {
       "handle": "car._.tof",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1199,
       "badge": "silver"
@@ -109136,7 +111613,7 @@
     {
       "handle": "fati_sen25",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1201,
       "badge": "silver"
@@ -109160,7 +111637,7 @@
     {
       "handle": "isabella475876",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1204,
       "badge": "silver"
@@ -109168,7 +111645,7 @@
     {
       "handle": "itsjstsellers",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1205,
       "badge": "silver"
@@ -109216,7 +111693,7 @@
     {
       "handle": "zw202011",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1211,
       "badge": "silver"
@@ -109248,7 +111725,7 @@
     {
       "handle": "agac123456q",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1215,
       "badge": "silver"
@@ -109264,7 +111741,7 @@
     {
       "handle": "kristinaa._.v",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": []
     },
     {
@@ -109276,7 +111753,7 @@
     {
       "handle": "mvjxav",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1217,
       "badge": "silver"
@@ -109300,7 +111777,7 @@
     {
       "handle": "vivi.n0600",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1220,
       "badge": "silver"
@@ -109332,7 +111809,7 @@
     {
       "handle": "darcy.hy",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1224,
       "badge": "silver"
@@ -109436,7 +111913,7 @@
     {
       "handle": "peyton.alberts2011",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1237,
       "badge": "silver"
@@ -109468,7 +111945,7 @@
     {
       "handle": "cowburrr",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1241,
       "badge": "silver"
@@ -109476,7 +111953,7 @@
     {
       "handle": "arthurham23",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1242,
       "badge": "silver"
@@ -109763,7 +112240,7 @@
     {
       "handle": "nylerosser",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1276,
       "badge": "silver"
@@ -109771,11 +112248,15 @@
     {
       "handle": "halelujah_2007",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [
         {
           "day": 10,
           "place": 2
+        },
+        {
+          "day": 13,
+          "place": 1
         }
       ],
       "rank": 1277,
@@ -109794,7 +112275,7 @@
     {
       "handle": "charlotte.the.penguin",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1279,
       "badge": "silver",
@@ -109838,7 +112319,7 @@
     {
       "handle": "thomasmuller1226",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1284,
       "badge": "silver"
@@ -109846,7 +112327,7 @@
     {
       "handle": "annalisemilligan18",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1285,
       "badge": "silver"
@@ -109888,7 +112369,7 @@
     {
       "handle": "emily_the_elephant11",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1290,
       "badge": "silver"
@@ -109936,7 +112417,7 @@
     {
       "handle": "dizzysingh",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1296,
       "badge": "silver"
@@ -109944,7 +112425,7 @@
     {
       "handle": "lipprebekaanna",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1297,
       "badge": "silver"
@@ -109952,7 +112433,7 @@
     {
       "handle": "lalaarguinzoni",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1298,
       "badge": "silver"
@@ -110014,7 +112495,7 @@
     {
       "handle": "celeanasilvestr",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1304,
       "badge": "silver"
@@ -110022,7 +112503,7 @@
     {
       "handle": "schultz.2005.schultz",
       "joined": "2026-11-23",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1305,
       "badge": "silver"
@@ -110493,7 +112974,7 @@
     {
       "handle": "full_court_miss",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1323,
       "badge": "silver",
@@ -110592,7 +113073,7 @@
     {
       "handle": "themooostawesomeperson",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1335,
       "badge": "silver"
@@ -110616,7 +113097,7 @@
     {
       "handle": "kaysodipdavis525",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1338,
       "badge": "silver"
@@ -110624,7 +113105,7 @@
     {
       "handle": "_noodles147",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1339,
       "badge": "silver"
@@ -110632,7 +113113,7 @@
     {
       "handle": "eini_helena",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1340,
       "badge": "silver"
@@ -110736,7 +113217,7 @@
     {
       "handle": "that_homeless2011",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1353,
       "badge": "silver"
@@ -110792,7 +113273,7 @@
     {
       "handle": "i_love_toesdude",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1360,
       "badge": "silver"
@@ -110824,7 +113305,7 @@
     {
       "handle": "xo._.marianna",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1364,
       "badge": "silver"
@@ -110832,7 +113313,7 @@
     {
       "handle": "whitneystime",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1365,
       "badge": "silver"
@@ -110840,7 +113321,7 @@
     {
       "handle": "justin_aotc",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1366,
       "badge": "silver"
@@ -110872,7 +113353,7 @@
     {
       "handle": "blnco925",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1370,
       "badge": "silver"
@@ -110968,7 +113449,7 @@
     {
       "handle": "perezjimenez.hector",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1382,
       "badge": "silver"
@@ -110987,7 +113468,7 @@
     {
       "handle": "derek2slix",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1384,
       "badge": "silver"
@@ -111027,7 +113508,7 @@
     {
       "handle": "ozesang_",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1389,
       "badge": "silver"
@@ -111122,7 +113603,7 @@
     {
       "handle": "venezia2013g",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1400,
       "badge": "silver"
@@ -111130,7 +113611,7 @@
     {
       "handle": "tree.climber45",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1401,
       "badge": "silver",
@@ -111155,7 +113636,7 @@
     {
       "handle": "goatedelisha",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1404,
       "badge": "silver"
@@ -111163,7 +113644,7 @@
     {
       "handle": "faith_richards_s",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1405,
       "badge": "silver"
@@ -111182,7 +113663,7 @@
     {
       "handle": "colton76690",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1407,
       "badge": "silver"
@@ -111230,7 +113711,7 @@
     {
       "handle": "1wbyi",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1413,
       "badge": "silver",
@@ -111241,7 +113722,7 @@
     {
       "handle": "yuboighost._.0",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1414,
       "badge": "silver"
@@ -111257,13 +113738,13 @@
     {
       "handle": "lpsoph",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": []
     },
     {
       "handle": "itzmeej0j0",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1416,
       "badge": "silver"
@@ -111327,7 +113808,7 @@
     {
       "handle": "lola_wagner171",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1424,
       "badge": "silver"
@@ -111376,7 +113857,7 @@
     {
       "handle": "jamesroot458",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1430,
       "badge": "silver"
@@ -111384,7 +113865,7 @@
     {
       "handle": "immrcbr250r",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1431,
       "badge": "silver"
@@ -111432,7 +113913,7 @@
     {
       "handle": "star.xjuls",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1437,
       "badge": "silver",
@@ -111442,7 +113923,7 @@
     {
       "handle": "grabber02",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1438,
       "badge": "silver"
@@ -111504,7 +113985,7 @@
     {
       "handle": "wesley012308",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1445,
       "badge": "silver"
@@ -111596,7 +114077,7 @@
     {
       "handle": "nichols_kian",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1446,
       "badge": "silver"
@@ -111620,7 +114101,7 @@
     {
       "handle": "ivybeanie_",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1449,
       "badge": "silver"
@@ -111676,7 +114157,7 @@
     {
       "handle": "eauphoriic",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1456,
       "badge": "silver"
@@ -111684,7 +114165,7 @@
     {
       "handle": "kasik_ja",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1457,
       "badge": "silver"
@@ -111692,7 +114173,7 @@
     {
       "handle": "tilde._.offnegordh",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1458,
       "badge": "silver"
@@ -111708,7 +114189,7 @@
     {
       "handle": "coreyy218",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1460,
       "badge": "silver"
@@ -111740,7 +114221,7 @@
     {
       "handle": "sir_simon_12",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1464,
       "badge": "silver"
@@ -111748,7 +114229,7 @@
     {
       "handle": "kaatka2131400",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1465,
       "badge": "silver"
@@ -111828,7 +114309,7 @@
     {
       "handle": "iivarin_laukoissa",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1475,
       "badge": "silver",
@@ -111846,7 +114327,7 @@
     {
       "handle": "eviedaltonnn",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1477,
       "badge": "silver"
@@ -111910,7 +114391,7 @@
     {
       "handle": "charlottescanlon.123",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1485,
       "badge": "silver"
@@ -111942,7 +114423,7 @@
     {
       "handle": "kht_rosepony_",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1489,
       "badge": "silver"
@@ -111950,7 +114431,7 @@
     {
       "handle": "ranveigjohnsen",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1490,
       "badge": "silver"
@@ -111958,7 +114439,7 @@
     {
       "handle": "ehssanelnahas",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1491,
       "badge": "silver"
@@ -111966,7 +114447,7 @@
     {
       "handle": "roos_vanmil",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1492,
       "badge": "silver"
@@ -111982,7 +114463,7 @@
     {
       "handle": "not_allowed_on_here2004",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1494,
       "badge": "silver"
@@ -111998,7 +114479,7 @@
     {
       "handle": "gloria.heart.horses",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1496,
       "badge": "silver"
@@ -112014,7 +114495,7 @@
     {
       "handle": "the.hungry_hungry.caterpiller",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1498,
       "badge": "silver",
@@ -112207,7 +114688,7 @@
     {
       "handle": "d.uhrovaa",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1520,
       "badge": "silver"
@@ -112223,7 +114704,7 @@
     {
       "handle": "_vedant_mali_7",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1522,
       "badge": "silver"
@@ -112231,7 +114712,7 @@
     {
       "handle": "_koniaram_",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1523,
       "badge": "silver"
@@ -112310,7 +114791,7 @@
     {
       "handle": "ur_local_schziophrenic",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1532,
       "badge": "silver"
@@ -112318,7 +114799,7 @@
     {
       "handle": "thunderlocus3",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1533,
       "badge": "silver"
@@ -112326,7 +114807,7 @@
     {
       "handle": "ehuddleston2025",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1534,
       "badge": "silver"
@@ -112334,7 +114815,7 @@
     {
       "handle": "jst.tr1stxn._",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1535,
       "badge": "silver"
@@ -112358,7 +114839,7 @@
     {
       "handle": "lulajayne",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1538,
       "badge": "silver"
@@ -112382,7 +114863,7 @@
     {
       "handle": "kipwaymouth_",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1541,
       "badge": "silver"
@@ -112482,7 +114963,7 @@
     {
       "handle": "kristalewisbrown",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1553,
       "badge": "silver"
@@ -112522,7 +115003,7 @@
     {
       "handle": "flo_eventing_george",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1558,
       "badge": "silver"
@@ -112554,7 +115035,7 @@
     {
       "handle": "patriciahogan80",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1562,
       "badge": "silver"
@@ -112562,7 +115043,7 @@
     {
       "handle": "charlie_smatchett",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1563,
       "badge": "silver"
@@ -112692,7 +115173,7 @@
     {
       "handle": "yk.donte28",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1575,
       "badge": "silver"
@@ -112732,7 +115213,7 @@
     {
       "handle": "serenitydager",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1580,
       "badge": "silver"
@@ -112799,7 +115280,7 @@
     {
       "handle": "vali_s12_rf",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1588,
       "badge": "silver"
@@ -112831,7 +115312,7 @@
     {
       "handle": "nele201055",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1592,
       "badge": "silver"
@@ -112903,7 +115384,7 @@
     {
       "handle": "equestrian.k.c",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1601,
       "badge": "silver"
@@ -112937,7 +115418,7 @@
     {
       "handle": "senor.chavez559",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1605,
       "badge": "silver"
@@ -112977,7 +115458,7 @@
     {
       "handle": "dylanfromm08",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [
         {
           "day": 10,
@@ -113018,7 +115499,7 @@
     {
       "handle": "chase11.23",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1614,
       "badge": "silver"
@@ -113026,7 +115507,7 @@
     {
       "handle": "ec.vibing_",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1615,
       "badge": "silver"
@@ -113034,7 +115515,7 @@
     {
       "handle": "alvin_aimol6",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1616,
       "badge": "silver"
@@ -113050,7 +115531,7 @@
     {
       "handle": "el_pequeno_gatito",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1618,
       "badge": "silver"
@@ -113107,7 +115588,7 @@
     {
       "handle": "equestrian.xenekeyter15",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1625,
       "badge": "silver"
@@ -113180,7 +115661,7 @@
     {
       "handle": "khianzas",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1634,
       "badge": "silver"
@@ -113260,7 +115741,7 @@
     {
       "handle": "parkerjopking",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1644,
       "badge": "silver"
@@ -113284,7 +115765,7 @@
     {
       "handle": "jack.knight711",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1647,
       "badge": "silver"
@@ -113380,7 +115861,7 @@
     {
       "handle": "peter_bread9",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1659,
       "badge": "silver"
@@ -113404,7 +115885,7 @@
     {
       "handle": "zuki.zuki31",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1662,
       "badge": "silver"
@@ -113412,7 +115893,7 @@
     {
       "handle": "pandugraphy",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1663,
       "badge": "silver"
@@ -113519,8 +116000,13 @@
     {
       "handle": "stebzz.z",
       "joined": "2026-11-24",
-      "races": 7,
-      "medals": [],
+      "races": 8,
+      "medals": [
+        {
+          "day": 13,
+          "place": 3
+        }
+      ],
       "rank": 1676,
       "badge": "silver"
     },
@@ -113619,7 +116105,7 @@
     {
       "handle": "yako.artz.cos",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1688,
       "badge": "silver"
@@ -113627,7 +116113,7 @@
     {
       "handle": "tr0y_da_unc",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1689,
       "badge": "silver"
@@ -113720,7 +116206,7 @@
     {
       "handle": "abbyarmstrong0909",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1701,
       "badge": "silver",
@@ -113729,7 +116215,7 @@
     {
       "handle": "faely_2013_",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1702,
       "badge": "silver"
@@ -113737,7 +116223,7 @@
     {
       "handle": "kraft_univr",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1703,
       "badge": "silver",
@@ -113765,7 +116251,7 @@
     {
       "handle": "vishnupriyakosuri",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1706,
       "badge": "silver"
@@ -114210,7 +116696,7 @@
     {
       "handle": "laurak_eq",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1713,
       "badge": "silver"
@@ -114235,7 +116721,7 @@
     {
       "handle": "robertorrq701_",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1716,
       "badge": "silver"
@@ -114251,7 +116737,7 @@
     {
       "handle": "barunkaaaa._.heh",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1718,
       "badge": "silver"
@@ -114259,7 +116745,7 @@
     {
       "handle": "livka._._",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1719,
       "badge": "silver"
@@ -114291,7 +116777,7 @@
     {
       "handle": "jo.equestrianxx",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1723,
       "badge": "silver"
@@ -114299,7 +116785,7 @@
     {
       "handle": "ilsje2005",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1724,
       "badge": "silver",
@@ -114326,7 +116812,7 @@
     {
       "handle": "_centr_osociale",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1727,
       "badge": "silver"
@@ -114342,7 +116828,7 @@
     {
       "handle": "sto.r.m1212",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1729,
       "badge": "silver"
@@ -114376,7 +116862,7 @@
     {
       "handle": "fienebrekelmans",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1733,
       "badge": "silver"
@@ -114400,7 +116886,7 @@
     {
       "handle": "pierceparkstx",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1736,
       "badge": "silver"
@@ -114416,7 +116902,7 @@
     {
       "handle": "dj_.eq",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1738,
       "badge": "silver"
@@ -114456,7 +116942,7 @@
     {
       "handle": "luna_for_horses",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1743,
       "badge": "silver",
@@ -114515,7 +117001,7 @@
     {
       "handle": "pahingi_daw_pahid_500",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1750,
       "badge": "silver"
@@ -114579,7 +117065,7 @@
     {
       "handle": "xenchuuu",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1758,
       "badge": "silver"
@@ -114635,7 +117121,7 @@
     {
       "handle": "team_ariell",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1765,
       "badge": "silver"
@@ -114643,7 +117129,7 @@
     {
       "handle": "terinka395",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1766,
       "badge": "silver"
@@ -114651,7 +117137,7 @@
     {
       "handle": "k._arink.qq",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1767,
       "badge": "silver"
@@ -114755,7 +117241,7 @@
     {
       "handle": "rebi._rebi",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1780,
       "badge": "silver"
@@ -114796,7 +117282,7 @@
     {
       "handle": "pavkova.e",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1785,
       "badge": "silver"
@@ -114812,7 +117298,7 @@
     {
       "handle": "luna_l7181",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1787,
       "badge": "silver"
@@ -114861,8 +117347,13 @@
     {
       "handle": "billie_404__",
       "joined": "2026-11-24",
-      "races": 7,
-      "medals": [],
+      "races": 8,
+      "medals": [
+        {
+          "day": 13,
+          "place": 2
+        }
+      ],
       "rank": 1793,
       "badge": "silver",
       "look": "4243",
@@ -114912,7 +117403,7 @@
     {
       "handle": "youssuf.rashed",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1799,
       "badge": "silver"
@@ -114944,7 +117435,7 @@
     {
       "handle": "leona_hampf",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1803,
       "badge": "silver"
@@ -114968,7 +117459,7 @@
     {
       "handle": "stelabendeova",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1806,
       "badge": "silver"
@@ -114976,7 +117467,7 @@
     {
       "handle": "zdaniel_znolan",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1807,
       "badge": "silver"
@@ -115010,7 +117501,7 @@
     {
       "handle": "aaallli2026",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1811,
       "badge": "silver"
@@ -115026,7 +117517,7 @@
     {
       "handle": "klara_gan",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1813,
       "badge": "silver"
@@ -115042,7 +117533,7 @@
     {
       "handle": "jordanthemale",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1815,
       "badge": "silver"
@@ -115074,7 +117565,7 @@
     {
       "handle": "emmika_pampika",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1819,
       "badge": "silver"
@@ -115082,7 +117573,7 @@
     {
       "handle": "madiscool96",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1820,
       "badge": "silver"
@@ -115214,7 +117705,7 @@
     {
       "handle": "portikeszter",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1836,
       "badge": "silver"
@@ -115230,7 +117721,7 @@
     {
       "handle": "jenthehen7",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1838,
       "badge": "silver"
@@ -115246,7 +117737,7 @@
     {
       "handle": "7uis.x7",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1840,
       "badge": "silver",
@@ -115271,7 +117762,7 @@
     {
       "handle": "lindanepokojova",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1843,
       "badge": "silver"
@@ -115303,7 +117794,7 @@
     {
       "handle": "tjg.golf",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1847,
       "badge": "silver"
@@ -115319,7 +117810,7 @@
     {
       "handle": "evarooney36",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1849,
       "badge": "silver"
@@ -115351,7 +117842,7 @@
     {
       "handle": "el_negro9276",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1853,
       "badge": "silver"
@@ -115367,7 +117858,7 @@
     {
       "handle": "laner_sullivan",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1855,
       "badge": "silver"
@@ -115391,7 +117882,7 @@
     {
       "handle": "paegan_lovesong",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1858,
       "badge": "silver"
@@ -115455,7 +117946,7 @@
     {
       "handle": "roxie_____slijoring",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1865,
       "badge": "silver"
@@ -115567,7 +118058,7 @@
     {
       "handle": "skylapop16",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1879,
       "badge": "silver"
@@ -115591,7 +118082,7 @@
     {
       "handle": "cooller_than_biscuits",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1882,
       "badge": "silver"
@@ -115615,7 +118106,7 @@
     {
       "handle": "hernameis.fiona",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1885,
       "badge": "silver"
@@ -115631,7 +118122,7 @@
     {
       "handle": "heredi.liliana",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1887,
       "badge": "silver"
@@ -115639,7 +118130,7 @@
     {
       "handle": "saar.wirken",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1888,
       "badge": "silver"
@@ -115671,7 +118162,7 @@
     {
       "handle": "sophie181310",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1892,
       "badge": "silver",
@@ -115689,7 +118180,7 @@
     {
       "handle": "_.aliickaa._",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1895,
       "badge": "silver"
@@ -115757,7 +118248,7 @@
     {
       "handle": "laia29049",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1900,
       "badge": "silver"
@@ -115765,7 +118256,7 @@
     {
       "handle": "simply_just.dilara",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1901,
       "badge": "silver"
@@ -115813,7 +118304,7 @@
     {
       "handle": "georgemcnana0",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1907,
       "badge": "silver"
@@ -115829,7 +118320,7 @@
     {
       "handle": "noel_arellano2011",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1909,
       "badge": "silver"
@@ -115877,7 +118368,7 @@
     {
       "handle": "fernando__tra_terrestial_being",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1915,
       "badge": "silver",
@@ -115903,7 +118394,7 @@
     {
       "handle": "equestriankaira1",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1918,
       "badge": "silver"
@@ -115936,7 +118427,7 @@
     {
       "handle": "hansson_elvira",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1922,
       "badge": "silver"
@@ -115944,7 +118435,7 @@
     {
       "handle": "stackitcjj",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1923,
       "badge": "silver"
@@ -115952,7 +118443,7 @@
     {
       "handle": "imi_stewart",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1924,
       "badge": "silver"
@@ -116022,7 +118513,7 @@
     {
       "handle": "gabiii.esp",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1932,
       "badge": "silver",
@@ -116041,7 +118532,7 @@
     {
       "handle": "o_lkaaaaa",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1934,
       "badge": "silver"
@@ -116106,7 +118597,7 @@
     {
       "handle": "jasmine611983",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1941,
       "badge": "silver"
@@ -116170,7 +118661,7 @@
     {
       "handle": "eqninatpc",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1949,
       "badge": "silver"
@@ -116186,7 +118677,7 @@
     {
       "handle": "jacklin_12_32",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1951,
       "badge": "silver"
@@ -116208,7 +118699,7 @@
     {
       "handle": "alineesntoss_",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1953,
       "badge": "silver"
@@ -116272,7 +118763,7 @@
     {
       "handle": "_._eli_._4.11_love.who._",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1961,
       "badge": "silver"
@@ -116320,7 +118811,7 @@
     {
       "handle": "callierosemoran",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1967,
       "badge": "silver"
@@ -116328,7 +118819,7 @@
     {
       "handle": "sadiebanich",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1968,
       "badge": "silver"
@@ -116436,7 +118927,7 @@
     {
       "handle": "oliwia_i_comity",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1981,
       "badge": "silver"
@@ -116444,7 +118935,7 @@
     {
       "handle": "chase_hansen226",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1982,
       "badge": "silver"
@@ -116468,7 +118959,7 @@
     {
       "handle": "mj.whitman",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1985,
       "badge": "silver"
@@ -116516,7 +119007,7 @@
     {
       "handle": "leastfavoriteginger",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1991,
       "badge": "silver"
@@ -116524,7 +119015,7 @@
     {
       "handle": "the_shining_pony",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1992,
       "badge": "silver"
@@ -116532,7 +119023,7 @@
     {
       "handle": "jaydentucker20",
       "joined": "2026-11-24",
-      "races": 7,
+      "races": 8,
       "medals": [],
       "rank": 1993,
       "badge": "silver"
@@ -116570,7 +119061,7 @@
     {
       "handle": "meda._.jok",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 1995,
       "badge": "silver"
@@ -116610,7 +119101,7 @@
     {
       "handle": "car0.42",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2001,
       "badge": "silver"
@@ -116650,7 +119141,7 @@
     {
       "handle": "fr3yaa_ann",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": []
     },
     {
@@ -116688,7 +119179,7 @@
     {
       "handle": "kyrra.24_7",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2010,
       "badge": "silver"
@@ -116736,7 +119227,7 @@
     {
       "handle": "itsurfav_kimber",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2016,
       "badge": "silver"
@@ -116777,7 +119268,7 @@
     {
       "handle": "emily208068",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2021,
       "badge": "silver"
@@ -116793,7 +119284,7 @@
     {
       "handle": "guesswatdisdick",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2023,
       "badge": "silver"
@@ -116810,7 +119301,7 @@
     {
       "handle": "mcgillchance",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2025,
       "badge": "silver",
@@ -116875,7 +119366,7 @@
     {
       "handle": "justinw.2008",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2033,
       "badge": "silver"
@@ -116999,7 +119490,7 @@
     {
       "handle": "713ruiz220",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2048,
       "badge": "silver"
@@ -117007,7 +119498,7 @@
     {
       "handle": "kielanhulse",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2049,
       "badge": "silver"
@@ -117023,7 +119514,7 @@
     {
       "handle": "ksb.blue.moon",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2051,
       "badge": "silver"
@@ -117039,7 +119530,7 @@
     {
       "handle": "will.0brien",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2053,
       "badge": "silver"
@@ -117063,7 +119554,7 @@
     {
       "handle": "tacosalad319",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2056,
       "badge": "silver"
@@ -117071,7 +119562,7 @@
     {
       "handle": "natalia.k.11",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2057,
       "badge": "silver"
@@ -117087,7 +119578,7 @@
     {
       "handle": "sudipt_01l",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2059,
       "badge": "silver"
@@ -117095,7 +119586,7 @@
     {
       "handle": "sonni.prv.ilws",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2060,
       "badge": "silver"
@@ -117128,7 +119619,7 @@
     {
       "handle": "milliebbeventing",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2064,
       "badge": "silver"
@@ -117152,7 +119643,7 @@
     {
       "handle": "mianloubser",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2067,
       "badge": "silver"
@@ -117208,7 +119699,7 @@
     {
       "handle": "lilly.nzl",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2074,
       "badge": "silver"
@@ -117272,7 +119763,7 @@
     {
       "handle": "alice_brindbergs",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2082,
       "badge": "silver"
@@ -117313,7 +119804,7 @@
     {
       "handle": "mia.jumpp",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2087,
       "badge": "silver"
@@ -117321,7 +119812,7 @@
     {
       "handle": "katalin.varga.9809",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2088,
       "badge": "silver"
@@ -117337,7 +119828,7 @@
     {
       "handle": "agnesw2011",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2090,
       "badge": "silver"
@@ -117386,7 +119877,7 @@
     {
       "handle": "joey136013",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2096,
       "badge": "silver"
@@ -117410,7 +119901,7 @@
     {
       "handle": "haruuraraofficial",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [
         {
           "day": 12,
@@ -117508,7 +119999,7 @@
     {
       "handle": "shelbyann.xo16",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2101,
       "badge": "silver"
@@ -117516,7 +120007,7 @@
     {
       "handle": "nanna_h_baunsgaard",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2102,
       "badge": "silver"
@@ -117532,7 +120023,7 @@
     {
       "handle": "kara_geldenhuys",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2104,
       "badge": "silver"
@@ -117540,7 +120031,7 @@
     {
       "handle": "mecha_m4niac",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2105,
       "badge": "silver"
@@ -117570,7 +120061,7 @@
     {
       "handle": "lidzia_mp3",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2108,
       "badge": "silver"
@@ -117610,7 +120101,7 @@
     {
       "handle": "karma.xcs",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2113,
       "badge": "silver"
@@ -117618,7 +120109,7 @@
     {
       "handle": "lys.hartland",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2114,
       "badge": "silver"
@@ -117626,7 +120117,7 @@
     {
       "handle": "starloverorcaheart",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2115,
       "badge": "silver"
@@ -117642,7 +120133,7 @@
     {
       "handle": "seth_zwcc",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2117,
       "badge": "silver"
@@ -117650,7 +120141,7 @@
     {
       "handle": "alla.misin",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2118,
       "badge": "silver"
@@ -117658,7 +120149,7 @@
     {
       "handle": "marian.b_23",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": []
     },
     {
@@ -117726,7 +120217,7 @@
     {
       "handle": "hanvolongho",
       "joined": "2026-11-25",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2514,
       "badge": "silver"
@@ -117785,7 +120276,7 @@
     {
       "handle": "143_lizzy",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2127,
       "badge": "silver"
@@ -117801,7 +120292,7 @@
     {
       "handle": "sso_bluebird",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2129,
       "badge": "silver"
@@ -117817,7 +120308,7 @@
     {
       "handle": "libu_pony",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2131,
       "badge": "silver"
@@ -117874,7 +120365,7 @@
     {
       "handle": "qqnniittaa_",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2138,
       "badge": "silver"
@@ -117882,7 +120373,7 @@
     {
       "handle": "to__siaaaa",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2139,
       "badge": "silver"
@@ -117906,7 +120397,7 @@
     {
       "handle": "zoz.olkaa",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2142,
       "badge": "silver"
@@ -117972,7 +120463,7 @@
     {
       "handle": "myspys2015",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2150,
       "badge": "silver"
@@ -117996,7 +120487,7 @@
     {
       "handle": "vargabogi15",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2153,
       "badge": "silver"
@@ -118028,7 +120519,7 @@
     {
       "handle": "ryleeisinterlude",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2157,
       "badge": "silver"
@@ -118036,7 +120527,7 @@
     {
       "handle": "isabella8435852",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2158,
       "badge": "silver"
@@ -118052,7 +120543,7 @@
     {
       "handle": "elenasbranaaa",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2160,
       "badge": "silver"
@@ -118192,7 +120683,7 @@
     {
       "handle": "lucasislukas",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2288,
       "badge": "silver"
@@ -118336,7 +120827,7 @@
     {
       "handle": "manaishome",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2175,
       "badge": "silver"
@@ -118352,7 +120843,7 @@
     {
       "handle": "equestrian.horsebackriding",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2177,
       "badge": "silver"
@@ -118368,7 +120859,7 @@
     {
       "handle": "captain_muncher_21319",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [
         {
           "day": 9,
@@ -118399,7 +120890,7 @@
     {
       "handle": "nx_s4mbody",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [
         {
           "day": 12,
@@ -118436,7 +120927,7 @@
     {
       "handle": "flic.16",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2186,
       "badge": "silver"
@@ -118444,7 +120935,7 @@
     {
       "handle": "katie._.fuller",
       "joined": "2026-11-25",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2187,
       "badge": "silver"
@@ -118548,7 +121039,7 @@
     {
       "handle": "julbla29",
       "joined": "2026-11-26",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2199,
       "badge": "silver"
@@ -118580,7 +121071,7 @@
     {
       "handle": "_anshika.k",
       "joined": "2026-11-26",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2203,
       "badge": "silver"
@@ -118588,7 +121079,7 @@
     {
       "handle": "hopeforrestguzman",
       "joined": "2026-11-26",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2204,
       "badge": "silver"
@@ -118620,7 +121111,7 @@
     {
       "handle": "jpaulson2031",
       "joined": "2026-11-26",
-      "races": 6,
+      "races": 7,
       "medals": [],
       "rank": 2208,
       "badge": "silver",
@@ -118684,7 +121175,7 @@
     {
       "handle": "rjay2r3al",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2211,
       "badge": "silver"
@@ -118748,7 +121239,7 @@
     {
       "handle": "ianberv",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2219,
       "badge": "silver"
@@ -118764,7 +121255,7 @@
     {
       "handle": "nickyt006",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2221,
       "badge": "silver"
@@ -118804,7 +121295,7 @@
     {
       "handle": "kelbyandstripe",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2226,
       "badge": "silver"
@@ -118812,7 +121303,7 @@
     {
       "handle": "zanrie_1437",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2227,
       "badge": "silver"
@@ -118863,7 +121354,7 @@
     {
       "handle": "cafes.footrest",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "via": "like"
     },
@@ -118877,14 +121368,14 @@
     {
       "handle": "chooch186",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "via": "like"
     },
     {
       "handle": "cracker_crackers",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "via": "like"
     },
@@ -118989,21 +121480,21 @@
     {
       "handle": "sunnys.off",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "via": "like"
     },
     {
       "handle": "thefoodeatingspecialist",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "via": "like"
     },
     {
       "handle": "veryverysillyperson2",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "via": "like"
     },
@@ -119046,7 +121537,7 @@
     {
       "handle": "fancsali_eszter",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2230,
       "badge": "silver"
@@ -119070,7 +121561,7 @@
     {
       "handle": "rileyleerill",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2233,
       "badge": "silver"
@@ -119095,7 +121586,7 @@
     {
       "handle": "and.zxpv",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2236,
       "badge": "silver"
@@ -119111,7 +121602,7 @@
     {
       "handle": "addisonhewettt",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2238,
       "badge": "silver"
@@ -119119,7 +121610,7 @@
     {
       "handle": "etg.val",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2239,
       "badge": "silver"
@@ -119247,7 +121738,7 @@
     {
       "handle": "tildecramonx",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2255,
       "badge": "silver"
@@ -119263,7 +121754,7 @@
     {
       "handle": "alexandria501911",
       "joined": "2026-11-26",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2257,
       "badge": "silver"
@@ -119348,7 +121839,7 @@
     {
       "handle": "kbbabc",
       "joined": "2026-11-27",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2265,
       "badge": "silver"
@@ -119356,7 +121847,7 @@
     {
       "handle": "nbv_2_cool",
       "joined": "2026-11-27",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2267,
       "badge": "silver"
@@ -119436,7 +121927,7 @@
     {
       "handle": "adam837277",
       "joined": "2026-11-27",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "rank": 2277,
       "badge": "silver"
@@ -119593,7 +122084,7 @@
     {
       "handle": "jacoboaltaccagaain",
       "joined": "2026-11-27",
-      "races": 5,
+      "races": 6,
       "medals": [],
       "via": "like"
     },
@@ -119689,7 +122180,7 @@
     {
       "handle": "kiray_like_hey",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2293,
       "badge": "silver"
@@ -119766,7 +122257,7 @@
     {
       "handle": "defnotneenee",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "via": "like"
     },
@@ -119808,7 +122299,7 @@
     {
       "handle": "jimmmbober",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "via": "like"
     },
@@ -119829,7 +122320,7 @@
     {
       "handle": "riiii_bda",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "via": "like"
     },
@@ -119843,7 +122334,7 @@
     {
       "handle": "secretlifeofgreta",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "via": "like"
     },
@@ -119901,7 +122392,7 @@
     {
       "handle": "bianca.tugulschi",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2302,
       "badge": "silver"
@@ -119957,7 +122448,7 @@
     {
       "handle": "elise_goose",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2309,
       "badge": "silver"
@@ -119973,7 +122464,7 @@
     {
       "handle": "fennyy_slayy",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2311,
       "badge": "silver"
@@ -119981,7 +122472,7 @@
     {
       "handle": "klar_issaaa1",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2312,
       "badge": "silver"
@@ -119989,7 +122480,7 @@
     {
       "handle": "eq.pepsiii",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2313,
       "badge": "silver"
@@ -119997,7 +122488,7 @@
     {
       "handle": "jarredryan633_main_account",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "via": "like"
     },
@@ -120020,7 +122511,7 @@
     {
       "handle": "thecarpetfarmer",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2316,
       "badge": "silver"
@@ -120036,7 +122527,7 @@
     {
       "handle": "sunnycharms_braclets",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2319,
       "badge": "silver"
@@ -120057,7 +122548,7 @@
     {
       "handle": "erinsprettyponios",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2321,
       "badge": "silver"
@@ -120097,7 +122588,7 @@
     {
       "handle": "cam6rronn",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "via": "like"
     },
@@ -120128,7 +122619,7 @@
     {
       "handle": "jennandiaye_",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2329,
       "badge": "silver"
@@ -120192,7 +122683,7 @@
     {
       "handle": "nichrw18z",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2337,
       "badge": "silver"
@@ -120200,7 +122691,7 @@
     {
       "handle": "anya.verdin",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "via": "like"
     },
@@ -120214,7 +122705,7 @@
     {
       "handle": "maggs.n.cheese",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2338,
       "badge": "silver"
@@ -120238,7 +122729,7 @@
     {
       "handle": "lahla_hag",
       "joined": "2026-11-28",
-      "races": 4,
+      "races": 5,
       "medals": [],
       "rank": 2341,
       "badge": "silver"
@@ -120415,7 +122906,7 @@
     {
       "handle": "novakgrad",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2363,
       "badge": "silver"
@@ -120439,7 +122930,7 @@
     {
       "handle": "johanne_melf",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2366,
       "badge": "silver"
@@ -120527,7 +123018,7 @@
     {
       "handle": "nqti_luk",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2377,
       "badge": "silver"
@@ -120543,7 +123034,7 @@
     {
       "handle": "railroadgeek33",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2379,
       "badge": "silver"
@@ -120655,7 +123146,7 @@
     {
       "handle": "veronika_cheer_acc89",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2393,
       "badge": "silver"
@@ -120719,7 +123210,7 @@
     {
       "handle": "mahmoudtarek6964",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2401,
       "badge": "silver"
@@ -120735,7 +123226,7 @@
     {
       "handle": "mckaylaskyeblack",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2403,
       "badge": "silver"
@@ -120775,7 +123266,7 @@
     {
       "handle": "whoevenknows_001",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2408,
       "badge": "silver"
@@ -120800,7 +123291,7 @@
     {
       "handle": "sansoedo.hr",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2411,
       "badge": "silver"
@@ -120816,7 +123307,7 @@
     {
       "handle": "joolslangford",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2413,
       "badge": "silver"
@@ -120856,7 +123347,7 @@
     {
       "handle": "goose.8016973",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2418,
       "badge": "silver",
@@ -120882,7 +123373,7 @@
     {
       "handle": "francisco.castella",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2421,
       "badge": "silver"
@@ -120898,7 +123389,7 @@
     {
       "handle": "fernando6928741",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2423,
       "badge": "silver",
@@ -120955,7 +123446,7 @@
     {
       "handle": "scarlette0801",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2430,
       "badge": "silver"
@@ -120971,7 +123462,7 @@
     {
       "handle": "whiteb0ys4life",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2432,
       "badge": "silver"
@@ -121068,7 +123559,7 @@
     {
       "handle": "dhiyanesh_viravan",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "rank": 2444,
       "badge": "silver"
@@ -121153,7 +123644,7 @@
     {
       "handle": "crafterspaniel",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "via": "like"
     },
@@ -121188,7 +123679,7 @@
     {
       "handle": "fontelles.comz2",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "via": "like"
     },
@@ -121237,7 +123728,7 @@
     {
       "handle": "lumii_nis",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "via": "like"
     },
@@ -121272,7 +123763,7 @@
     {
       "handle": "ryan.gmg_363",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "via": "like"
     },
@@ -121314,7 +123805,7 @@
     {
       "handle": "zelj_ko0",
       "joined": "2026-11-29",
-      "races": 3,
+      "races": 4,
       "medals": [],
       "via": "like"
     },
@@ -121337,7 +123828,7 @@
     {
       "handle": "lufia_haflinger",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2453,
       "badge": "silver"
@@ -121353,7 +123844,7 @@
     {
       "handle": "maryskitchenzambia",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2455,
       "badge": "silver"
@@ -121385,7 +123876,7 @@
     {
       "handle": "pialundg",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2459,
       "badge": "silver"
@@ -121393,7 +123884,7 @@
     {
       "handle": "smetana_21",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2460,
       "badge": "silver"
@@ -121401,7 +123892,7 @@
     {
       "handle": "hedvig_ew",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2461,
       "badge": "silver"
@@ -121418,7 +123909,7 @@
     {
       "handle": "mgriffiths12031",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2463,
       "badge": "silver"
@@ -121426,7 +123917,7 @@
     {
       "handle": "_lmfotografie",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2464,
       "badge": "silver"
@@ -121538,7 +124029,7 @@
     {
       "handle": "mclarke32",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2478,
       "badge": "silver"
@@ -121594,7 +124085,7 @@
     {
       "handle": "tylerhawk634",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2485,
       "badge": "silver"
@@ -121634,7 +124125,7 @@
     {
       "handle": "joseggutierrez8.jgg1",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2490,
       "badge": "silver"
@@ -121649,7 +124140,7 @@
     {
       "handle": "winvartion",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "via": "comment"
     },
@@ -121664,7 +124155,7 @@
     {
       "handle": "wh0is_marty",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2492,
       "badge": "silver"
@@ -121688,7 +124179,7 @@
     {
       "handle": "will_queers",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2495,
       "badge": "silver"
@@ -121753,7 +124244,7 @@
     {
       "handle": "crimmys3n",
       "joined": "2026-11-29",
-      "races": 2,
+      "races": 3,
       "medals": [
         {
           "day": 11,
@@ -121788,7 +124279,7 @@
     {
       "handle": "b.l.wiesner",
       "joined": "2026-11-30",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2504,
       "badge": "silver"
@@ -121820,7 +124311,7 @@
     {
       "handle": "mylayzchaps",
       "joined": "2026-11-30",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2508,
       "badge": "silver"
@@ -121828,7 +124319,7 @@
     {
       "handle": "02arianna",
       "joined": "2026-11-30",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2509,
       "badge": "silver"
@@ -121859,7 +124350,7 @@
     {
       "handle": "braelynnonthecourt",
       "joined": "2026-11-30",
-      "races": 2,
+      "races": 3,
       "medals": [],
       "rank": 2512,
       "badge": "silver"
@@ -121927,7 +124418,7 @@
     {
       "handle": "panchak404",
       "joined": "2026-11-30",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "rank": 2518,
       "badge": "silver"
@@ -121951,7 +124442,7 @@
     {
       "handle": "itsramira14",
       "joined": "2026-11-30",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "rank": 2521,
       "badge": "silver"
@@ -121959,7 +124450,7 @@
     {
       "handle": "bagamummz",
       "joined": "2026-11-30",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "via": "comment"
     },
@@ -122002,7 +124493,7 @@
     {
       "handle": "ink4_choink4",
       "joined": "2026-11-30",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "rank": 2523,
       "badge": "silver",
@@ -122027,7 +124518,7 @@
     {
       "handle": "nukajulianetangstad",
       "joined": "2026-11-30",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "rank": 2526,
       "badge": "silver"
@@ -122067,7 +124558,7 @@
     {
       "handle": "andysenpa1",
       "joined": "2026-11-30",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "via": "comment"
     },
@@ -122132,7 +124623,7 @@
     {
       "handle": "nofie_nailart",
       "joined": "2026-12-01",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "rank": 2532,
       "badge": "silver"
@@ -122140,7 +124631,7 @@
     {
       "handle": "lerfs1200",
       "joined": "2026-12-01",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "rank": 2533,
       "badge": "silver"
@@ -122162,14 +124653,14 @@
     {
       "handle": "iwaspeer",
       "joined": "2026-12-01",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "via": "comment"
     },
     {
       "handle": "lovelydayinit",
       "joined": "2026-12-01",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "via": "comment"
     },
@@ -122235,7 +124726,7 @@
     {
       "handle": "d_neflic",
       "joined": "2026-12-01",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "via": "comment"
     },
@@ -122256,7 +124747,7 @@
     {
       "handle": "th0mas_nguyen1",
       "joined": "2026-12-01",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "via": "comment"
     },
@@ -122270,7 +124761,7 @@
     {
       "handle": "tkh_kairo",
       "joined": "2026-12-01",
-      "races": 1,
+      "races": 2,
       "medals": [],
       "via": "comment"
     },
@@ -122365,7 +124856,7 @@
     {
       "handle": "man_music3",
       "joined": "2026-12-01",
-      "races": 0,
+      "races": 1,
       "medals": [],
       "via": "comment"
     },
@@ -122379,14 +124870,14 @@
     {
       "handle": "wyattw87",
       "joined": "2026-12-01",
-      "races": 0,
+      "races": 1,
       "medals": [],
       "via": "comment"
     },
     {
       "handle": "zombam11",
       "joined": "2026-12-01",
-      "races": 0,
+      "races": 1,
       "medals": [],
       "via": "comment"
     },
@@ -122478,7 +124969,7 @@
     {
       "handle": "dennistrankjaer",
       "joined": "2026-12-01",
-      "races": 0,
+      "races": 1,
       "medals": [],
       "via": "like"
     },
@@ -122499,7 +124990,7 @@
     {
       "handle": "missa.prive",
       "joined": "2026-12-01",
-      "races": 0,
+      "races": 1,
       "medals": [],
       "via": "like"
     },
@@ -122513,7 +125004,7 @@
     {
       "handle": "revivo.photography",
       "joined": "2026-12-01",
-      "races": 0,
+      "races": 1,
       "medals": [],
       "via": "like"
     },
@@ -122527,7 +125018,7 @@
     {
       "handle": "kileybelline",
       "joined": "2026-12-01",
-      "races": 0,
+      "races": 1,
       "medals": [],
       "rank": 2550,
       "badge": "silver"
@@ -122543,7 +125034,7 @@
     {
       "handle": "totally.notskye",
       "joined": "2026-12-01",
-      "races": 0,
+      "races": 1,
       "medals": [],
       "rank": 2552,
       "badge": "silver"
@@ -122567,7 +125058,7 @@
     {
       "handle": "danielle.m.allen1",
       "joined": "2026-12-02",
-      "races": 0,
+      "races": 1,
       "medals": [],
       "rank": 2555,
       "badge": "silver"
