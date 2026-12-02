@@ -7,6 +7,8 @@
     "date": "2026-12-02",
     "status": "open",
     "entrants": [
+      "marleeskye16",
+      "batakolang",
       "danielle.m.allen1",
       "farmboyland",
       "aura.scharf",
@@ -2976,7 +2978,8 @@
       "reagan_daniel__59949",
       "revivo.photography",
       "selena_ki14",
-      "freakcigsaddict"
+      "freakcigsaddict",
+      "poni.unelmia013"
     ],
     "track": "To be announced in the Day 12 reel"
   },
@@ -122575,6 +122578,22 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "batakolang",
+      "joined": "2026-12-02",
+      "races": 0,
+      "medals": [],
+      "rank": 2556,
+      "badge": "silver"
+    },
+    {
+      "handle": "marleeskye16",
+      "joined": "2026-12-02",
+      "races": 0,
+      "medals": [],
+      "rank": 2557,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -122729,7 +122748,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-02T04:09:29Z",
+  "lastSync": "2026-12-02T09:08:18Z",
   "claims": [
     {
       "handle": "goose.8016973",
@@ -123794,8 +123813,8 @@
       "reel": "DgOhtAep6Bn"
     },
     "just_a_grl_who_loves_horses": {
-      "day": 7,
-      "reel": "DgJexEsp3Ck"
+      "day": 12,
+      "reel": "DgZ7aG1JLyd"
     },
     "arnav_equine": {
       "day": 5,
@@ -126854,8 +126873,8 @@
       "reel": "DgHvMispbq5"
     },
     "poni.unelmia013": {
-      "day": 7,
-      "reel": "DgHvMispbq5"
+      "day": 12,
+      "reel": "DgZ7aG1JLyd"
     },
     "clodaghdoyle2013": {
       "day": 7,
@@ -128210,6 +128229,10 @@
       "reel": "DgZ7aG1JLyd"
     },
     "freakcigsaddict": {
+      "day": 12,
+      "reel": "DgZ7aG1JLyd"
+    },
+    "aura.scharf": {
       "day": 12,
       "reel": "DgZ7aG1JLyd"
     }
