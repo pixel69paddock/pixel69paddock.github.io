@@ -7,6 +7,14 @@
     "date": "2026-12-03",
     "status": "open",
     "entrants": [
+      "sethyama330",
+      "short_as_long",
+      "nooksie13",
+      "l0lar0cknr0lla",
+      "teilzeitentdeckerin",
+      "eviewright532",
+      "ohbaby._.thehorse",
+      "abbeycurrell10",
       "valfaradaysso",
       "copanorickeylover",
       "marleeskye16",
@@ -2974,7 +2982,13 @@
       "revivo.photography",
       "selena_ki14",
       "freakcigsaddict",
-      "poni.unelmia013"
+      "poni.unelmia013",
+      "big_man_daedalus",
+      "disintegrationer",
+      "logan.sharp17",
+      "magnus.w47",
+      "nixvanstory",
+      "sorta_cool_maybe"
     ],
     "track": "To be announced in the Day 13 reel"
   },
@@ -124123,7 +124137,10 @@
       "races": 3,
       "medals": [],
       "rank": 2490,
-      "badge": "silver"
+      "badge": "silver",
+      "look": "4423",
+      "original": true,
+      "shed": "0001"
     },
     {
       "handle": "screen.names.suck",
@@ -125096,6 +125113,112 @@
       "medals": [],
       "rank": 2559,
       "badge": "silver"
+    },
+    {
+      "handle": "abbeycurrell10",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2560,
+      "badge": "silver"
+    },
+    {
+      "handle": "ohbaby._.thehorse",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2561,
+      "badge": "silver"
+    },
+    {
+      "handle": "eviewright532",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2562,
+      "badge": "silver"
+    },
+    {
+      "handle": "teilzeitentdeckerin",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2563,
+      "badge": "silver"
+    },
+    {
+      "handle": "l0lar0cknr0lla",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2564,
+      "badge": "silver"
+    },
+    {
+      "handle": "nooksie13",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2565,
+      "badge": "silver"
+    },
+    {
+      "handle": "short_as_long",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2566,
+      "badge": "silver"
+    },
+    {
+      "handle": "sethyama330",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2567,
+      "badge": "silver"
+    },
+    {
+      "handle": "big_man_daedalus",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "disintegrationer",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "logan.sharp17",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "magnus.w47",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "nixvanstory",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "sorta_cool_maybe",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
     }
   ],
   "sponsorSpots": [
@@ -125250,8 +125373,16 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-02T13:09:35Z",
+  "lastSync": "2026-12-02T18:07:58Z",
   "claims": [
+    {
+      "handle": "joseggutierrez8.jgg1",
+      "look": "4423",
+      "at": "2026-12-02T15:19:06Z",
+      "reel": "https://www.instagram.com/p/Dgck-4bJeJ7/",
+      "status": "locked",
+      "original": true
+    },
     {
       "handle": "goose.8016973",
       "look": "2244",
@@ -126288,6 +126419,7 @@
     "4434": "jordyn_2013_doviak",
     "3322": "emalynbriggs",
     "1324": "sophia_9112001",
+    "4423": "joseggutierrez8.jgg1",
     "2433": "idk1863eg",
     "2423": "leo____chi2010",
     "2214": "everleighkoval",
@@ -128087,8 +128219,8 @@
       "reel": "DgB079spXvZ"
     },
     "aliyaemiller": {
-      "day": 9,
-      "reel": "DgPhj5QpEFy"
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
     },
     "amaliemalosova": {
       "day": 5,
@@ -128219,8 +128351,8 @@
       "reel": "DgB079spXvZ"
     },
     "halelujah_2007": {
-      "day": 11,
-      "reel": "DgVEwvHJskl"
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
     },
     "roxane.pm": {
       "day": 4,
@@ -128467,8 +128599,8 @@
       "reel": "DgEj46qJi0L"
     },
     "sixtine_loves_ginto": {
-      "day": 12,
-      "reel": "DgXXbVpJCYa"
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
     },
     "idk1863eg": {
       "day": 5,
@@ -129083,8 +129215,8 @@
       "reel": "DgJexEsp3Ck"
     },
     "sarahvanloo12": {
-      "day": 7,
-      "reel": "DgHvMispbq5"
+      "day": 13,
+      "reel": "DgZ7aG1JLyd"
     },
     "sana948282": {
       "day": 7,
@@ -130267,8 +130399,8 @@
       "reel": "DgSQPvcpbBr"
     },
     "reece_avery_": {
-      "day": 12,
-      "reel": "DgXXbVpJCYa"
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
     },
     "lucyjantz": {
       "day": 10,
@@ -130343,8 +130475,8 @@
       "reel": "DgSQPvcpbBr"
     },
     "rednightshade_": {
-      "day": 10,
-      "reel": "DgSQPvcpbBr"
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
     },
     "pierantoninicolo": {
       "day": 10,
@@ -130519,8 +130651,8 @@
       "reel": "DgXXbVpJCYa"
     },
     "short_ro": {
-      "day": 12,
-      "reel": "DgXXbVpJCYa"
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
     },
     "instantkarma_4u": {
       "day": 12,
@@ -130739,6 +130871,38 @@
       "reel": "DgZ7aG1JLyd"
     },
     "0llyj0nes": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "coreyy218": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "sethyama330": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "disintegrationer": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "nixvanstory": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "logan.sharp17": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "sorta_cool_maybe": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "big_man_daedalus": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "magnus.w47": {
       "day": 13,
       "reel": "Dgck-4bJeJ7"
     }
