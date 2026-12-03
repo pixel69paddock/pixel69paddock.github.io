@@ -7,6 +7,7 @@
     "date": "2026-12-04",
     "status": "open",
     "entrants": [
+      "x.aid_kay.x",
       "ice15464",
       "izzy_ponys",
       "meadeluke4",
@@ -3021,7 +3022,8 @@
       "yzfz.mp4",
       "anang__loves__friedchicken_",
       "liam_groen17",
-      "nikk.fill"
+      "nikk.fill",
+      "newblackflowey"
     ],
     "track": "To be announced in the Day 14 reel"
   },
@@ -129140,6 +129142,21 @@
       "medals": [],
       "rank": 2609,
       "badge": "silver"
+    },
+    {
+      "handle": "x.aid_kay.x",
+      "joined": "2026-12-04",
+      "races": 0,
+      "medals": [],
+      "rank": 2610,
+      "badge": "silver"
+    },
+    {
+      "handle": "newblackflowey",
+      "joined": "2026-12-04",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -129294,7 +129311,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-03T18:06:32Z",
+  "lastSync": "2026-12-03T23:07:32Z",
   "claims": [
     {
       "handle": "joseggutierrez8.jgg1",
@@ -134208,8 +134225,8 @@
       "reel": "DgM1MMUJOla"
     },
     "and.zxpv": {
-      "day": 8,
-      "reel": "DgM1MMUJOla"
+      "day": 14,
+      "reel": "DgfBFGuJvW5"
     },
     "lilah_dixey": {
       "day": 8,
@@ -134500,8 +134517,8 @@
       "reel": "DgfBFGuJvW5"
     },
     "nx_s4mbody": {
-      "day": 13,
-      "reel": "DgZ7aG1JLyd"
+      "day": 14,
+      "reel": "DgfBFGuJvW5"
     },
     "patt_trik": {
       "day": 12,
@@ -134960,6 +134977,18 @@
       "reel": "DgfBFGuJvW5"
     },
     "brother_idk_": {
+      "day": 14,
+      "reel": "DgfBFGuJvW5"
+    },
+    "averyhorses8": {
+      "day": 14,
+      "reel": "DgfBFGuJvW5"
+    },
+    "newblackflowey": {
+      "day": 14,
+      "reel": "DgfBFGuJvW5"
+    },
+    "harmonybunny_hope": {
       "day": 14,
       "reel": "DgfBFGuJvW5"
     }
