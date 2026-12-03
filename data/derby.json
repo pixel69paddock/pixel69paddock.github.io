@@ -7,6 +7,11 @@
     "date": "2026-12-03",
     "status": "open",
     "entrants": [
+      "vinyett.viuree_",
+      "nara.amaya",
+      "averyhorses8",
+      "official_tavian",
+      "evilwafflecat",
       "sleepy.head_ed",
       "saint.dodie",
       "shi.1u",
@@ -3030,7 +3035,13 @@
       "lisa_simpson0240",
       "master.creature",
       "nowuckkers",
-      "yoshclcs"
+      "yoshclcs",
+      "caid.enlee",
+      "gearsfan1",
+      "molteng3ar",
+      "nickangel602_",
+      "samsonkingdom8",
+      "yzfz.mp4"
     ],
     "track": "To be announced in the Day 13 reel"
   },
@@ -125579,6 +125590,88 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "evilwafflecat",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2592,
+      "badge": "silver"
+    },
+    {
+      "handle": "official_tavian",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2593,
+      "badge": "silver"
+    },
+    {
+      "handle": "averyhorses8",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2594,
+      "badge": "silver"
+    },
+    {
+      "handle": "nara.amaya",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2595,
+      "badge": "silver"
+    },
+    {
+      "handle": "vinyett.viuree_",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2596,
+      "badge": "silver"
+    },
+    {
+      "handle": "caid.enlee",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "gearsfan1",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "molteng3ar",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "nickangel602_",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "samsonkingdom8",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "yzfz.mp4",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -125733,7 +125826,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-03T04:08:14Z",
+  "lastSync": "2026-12-03T09:09:01Z",
   "claims": [
     {
       "handle": "joseggutierrez8.jgg1",
@@ -131347,6 +131440,34 @@
       "reel": "Dgck-4bJeJ7"
     },
     "blue_mordecai": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "yzfz.mp4": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "evilwafflecat": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "caid.enlee": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "samsonkingdom8": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "nickangel602_": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "gearsfan1": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "molteng3ar": {
       "day": 13,
       "reel": "Dgck-4bJeJ7"
     }
