@@ -461,7 +461,7 @@
       <span><b>DAILY DERBY</b><small>@dailyderby_horse</small></span>
     </a>
     <nav class="links" aria-label="Sections">
-      <a href="#stable">Stable</a>
+      <a href="#history">Results</a>
       <a href="shed.html">Shed</a>
       <a href="#shop">Shop</a>
       <a href="#picks">Play</a>
@@ -1016,7 +1016,7 @@
     const TOTAL = ST.stalls || 10000, filled = STALLS.length;
     $("#sStable").textContent = filled.toLocaleString();
     $("#barnFilled").textContent = filled.toLocaleString();
-    $("#barnLeft").textContent = `· ${(TOTAL - filled).toLocaleString()} still empty`;
+    $("#barnLeft").textContent = `· ${(TOTAL - filled).toLocaleString()} still empty · ${horses.filter(h => h.status !== "removed").length.toLocaleString()} horses racing`;
     $("#barnBar").style.width = Math.max(0.3, 100 * filled / TOTAL) + "%";
     if (ST.name) { const nm = String(ST.name).toUpperCase().replace(/^THE\s+/, "").replace(/\s+STABLES?$/, ""); $("#barnSign").textContent = `THE ${nm} STABLE`; }
     const IGP = "https://www.instagram.com/" + IG + "/";
@@ -1134,6 +1134,7 @@
         const lab = (t, y, c) => { const w = cx.measureText(t).width; cx.fillStyle = "rgba(18,11,7,.85)"; cx.fillRect(12, y, w + 16, 30); cx.fillStyle = c; cx.fillText(t, 20, y + 4); };
         if (gy > 40) lab(`★ GOLD FOUNDERS · 1–${GOLD_N}`, Math.max(8, fy0 + 10), "#f5c242");
         if (sy > 60 && gy < W0 - 40) lab(`★ SILVER · ${GOLD_N + 1}–${SILVER_TO.toLocaleString()}`, Math.max(8, gy + 14), "#cfd6e3");
+        if (sy < W0 - 40) lab(`BRONZE · ${(SILVER_TO + 1).toLocaleString()}–${TOTAL.toLocaleString()}`, Math.max(8, sy + 14), "#d08a4e");
       }
       $("#barnZoomLbl").textContent = V.s <= 10 ? "Whole stable" : (Math.round(V.s) / 10) + "×";
     }
