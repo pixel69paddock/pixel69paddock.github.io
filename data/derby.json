@@ -7,6 +7,20 @@
     "date": "2026-12-03",
     "status": "open",
     "entrants": [
+      "sleepy.head_ed",
+      "saint.dodie",
+      "shi.1u",
+      "harmonybunny_hope",
+      "nrb2145",
+      "megandutton528",
+      "ridgestones_",
+      "cheeseman5001",
+      "not_hamish_butler",
+      "ralphalving",
+      "sherodgriff05",
+      "def_kouhei",
+      "ichbinvam",
+      "moathu77",
       "synyanthrope",
       "dewdaryl",
       "trevorkissko_09",
@@ -3008,7 +3022,15 @@
       "meowtrescu",
       "parnell_noah",
       "starzf0rm3",
-      "ybri27"
+      "ybri27",
+      "augusto_mitre",
+      "blue_mordecai",
+      "colubridenjoyer",
+      "cres_end",
+      "lisa_simpson0240",
+      "master.creature",
+      "nowuckkers",
+      "yoshclcs"
     ],
     "track": "To be announced in the Day 13 reel"
   },
@@ -125389,6 +125411,174 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "moathu77",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2578,
+      "badge": "silver"
+    },
+    {
+      "handle": "ichbinvam",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2579,
+      "badge": "silver"
+    },
+    {
+      "handle": "def_kouhei",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2580,
+      "badge": "silver"
+    },
+    {
+      "handle": "sherodgriff05",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2581,
+      "badge": "silver"
+    },
+    {
+      "handle": "ralphalving",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2582,
+      "badge": "silver"
+    },
+    {
+      "handle": "not_hamish_butler",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2583,
+      "badge": "silver"
+    },
+    {
+      "handle": "cheeseman5001",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2584,
+      "badge": "silver"
+    },
+    {
+      "handle": "ridgestones_",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2585,
+      "badge": "silver"
+    },
+    {
+      "handle": "megandutton528",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2586,
+      "badge": "silver"
+    },
+    {
+      "handle": "nrb2145",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2587,
+      "badge": "silver"
+    },
+    {
+      "handle": "harmonybunny_hope",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2588,
+      "badge": "silver"
+    },
+    {
+      "handle": "shi.1u",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2589,
+      "badge": "silver"
+    },
+    {
+      "handle": "saint.dodie",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2590,
+      "badge": "silver"
+    },
+    {
+      "handle": "sleepy.head_ed",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "rank": 2591,
+      "badge": "silver"
+    },
+    {
+      "handle": "augusto_mitre",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "blue_mordecai",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "colubridenjoyer",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "cres_end",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "lisa_simpson0240",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "master.creature",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "nowuckkers",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "yoshclcs",
+      "joined": "2026-12-03",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
     }
   ],
   "sponsorSpots": [
@@ -125543,7 +125733,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-02T23:08:34Z",
+  "lastSync": "2026-12-03T04:08:14Z",
   "claims": [
     {
       "handle": "joseggutierrez8.jgg1",
@@ -127121,8 +127311,8 @@
       "reel": "DgB079spXvZ"
     },
     "himc__": {
-      "day": 12,
-      "reel": "DgXXbVpJCYa"
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
     },
     "austlexian_coolio20": {
       "day": 4,
@@ -130181,8 +130371,8 @@
       "reel": "DgM6N2MpfMm"
     },
     "cabobcabom": {
-      "day": 12,
-      "reel": "DgXXbVpJCYa"
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
     },
     "clare48095": {
       "day": 8,
@@ -131125,6 +131315,38 @@
       "reel": "Dgck-4bJeJ7"
     },
     "starzf0rm3": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "yoshclcs": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "master.creature": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "cres_end": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "nowuckkers": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "colubridenjoyer": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "lisa_simpson0240": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "augusto_mitre": {
+      "day": 13,
+      "reel": "Dgck-4bJeJ7"
+    },
+    "blue_mordecai": {
       "day": 13,
       "reel": "Dgck-4bJeJ7"
     }
