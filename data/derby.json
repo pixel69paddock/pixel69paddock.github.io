@@ -7,6 +7,7 @@
     "date": "2026-12-04",
     "status": "open",
     "entrants": [
+      "mitchb_33",
       "ijustwannadresscute",
       "eden.0330",
       "friesian06",
@@ -3051,7 +3052,8 @@
       "anang__loves__friedchicken_",
       "liam_groen17",
       "nikk.fill",
-      "newblackflowey"
+      "newblackflowey",
+      "admire_vega_starry_nocturne"
     ],
     "track": "To be announced in the Day 14 reel"
   },
@@ -129409,6 +129411,21 @@
       "medals": [],
       "rank": 2638,
       "badge": "silver"
+    },
+    {
+      "handle": "mitchb_33",
+      "joined": "2026-12-04",
+      "races": 0,
+      "medals": [],
+      "rank": 2639,
+      "badge": "silver"
+    },
+    {
+      "handle": "admire_vega_starry_nocturne",
+      "joined": "2026-12-04",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -129563,7 +129580,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-04T04:06:55Z",
+  "lastSync": "2026-12-04T09:06:40Z",
   "claims": [
     {
       "handle": "joseggutierrez8.jgg1",
@@ -131217,8 +131234,8 @@
       "reel": "DgB079spXvZ"
     },
     "bobbylobby143": {
-      "day": 7,
-      "reel": "DgJexEsp3Ck"
+      "day": 14,
+      "reel": "DgfBFGuJvW5"
     },
     "z.chr0sciel": {
       "day": 4,
@@ -135245,6 +135262,18 @@
       "reel": "DgfBFGuJvW5"
     },
     "absentialogos": {
+      "day": 14,
+      "reel": "DgfBFGuJvW5"
+    },
+    "admire_vega_starry_nocturne": {
+      "day": 14,
+      "reel": "DgfBFGuJvW5"
+    },
+    "cheeseman5001": {
+      "day": 14,
+      "reel": "DgfBFGuJvW5"
+    },
+    "urdoordasher": {
       "day": 14,
       "reel": "DgfBFGuJvW5"
     }
