@@ -7,6 +7,7 @@
     "date": "2026-12-05",
     "status": "open",
     "entrants": [
+      "robynthabank",
       "al.exora",
       "camithebest2003",
       "julie_eqqqq",
@@ -3064,7 +3065,8 @@
       "kiwivien",
       "rclyzl",
       "twignado",
-      "kingisnumb1"
+      "kingisnumb1",
+      "crimmys3n"
     ],
     "track": "To be announced in the Day 15 reel"
   },
@@ -133679,6 +133681,14 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "robynthabank",
+      "joined": "2026-12-05",
+      "races": 0,
+      "medals": [],
+      "rank": 2653,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -133833,7 +133843,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-04T23:07:04Z",
+  "lastSync": "2026-12-05T04:10:59Z",
   "claims": [
     {
       "handle": "joseggutierrez8.jgg1",
@@ -139019,8 +139029,8 @@
       "reel": "DgRANACJ3AX"
     },
     "crimmys3n": {
-      "day": 12,
-      "reel": "DgXXbVpJCYa"
+      "day": 15,
+      "reel": "DghkboqpfLK"
     },
     "jenthehen7": {
       "day": 12,
@@ -139571,6 +139581,10 @@
       "reel": "DghkboqpfLK"
     },
     "kingisnumb1": {
+      "day": 15,
+      "reel": "DghkboqpfLK"
+    },
+    "amboybtww": {
       "day": 15,
       "reel": "DghkboqpfLK"
     }
