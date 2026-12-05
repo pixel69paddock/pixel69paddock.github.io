@@ -7,6 +7,10 @@
     "date": "2026-12-06",
     "status": "open",
     "entrants": [
+      "olav.goa",
+      "mtz_albuasidi",
+      "rt_watson18",
+      "kjstrong10",
       "althwx_",
       "azureeye.exe",
       "___22.privv",
@@ -3033,30 +3037,6 @@
       "revivo.photography",
       "selena_ki14",
       "freakcigsaddict",
-      "big_man_daedalus",
-      "disintegrationer",
-      "logan.sharp17",
-      "magnus.w47",
-      "nixvanstory",
-      "sorta_cool_maybe",
-      "932.charlie",
-      "analuizanegrini",
-      "celi._.ca",
-      "ghostly_arrow",
-      "gibster_42",
-      "hunter_wool",
-      "meowtrescu",
-      "parnell_noah",
-      "starzf0rm3",
-      "ybri27",
-      "augusto_mitre",
-      "blue_mordecai",
-      "colubridenjoyer",
-      "cres_end",
-      "lisa_simpson0240",
-      "master.creature",
-      "nowuckkers",
-      "yoshclcs",
       "caid.enlee",
       "gearsfan1",
       "molteng3ar",
@@ -3076,7 +3056,10 @@
       "crimmys3n",
       "d_body18",
       "ice_creamtaxbuyer69",
-      "larisaaa.apt"
+      "larisaaa.apt",
+      "idk_tbh123_",
+      "leonsveticic",
+      "plabogil"
     ],
     "track": "To be announced in the Day 16 reel"
   },
@@ -137699,6 +137682,59 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "kjstrong10",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2661,
+      "badge": "silver"
+    },
+    {
+      "handle": "rt_watson18",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2662,
+      "badge": "silver"
+    },
+    {
+      "handle": "mtz_albuasidi",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2663,
+      "badge": "silver"
+    },
+    {
+      "handle": "olav.goa",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2664,
+      "badge": "silver"
+    },
+    {
+      "handle": "idk_tbh123_",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "leonsveticic",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "plabogil",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -137853,7 +137889,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-05T13:12:47Z",
+  "lastSync": "2026-12-05T18:13:48Z",
   "claims": [
     {
       "handle": "joseggutierrez8.jgg1",
@@ -138939,12 +138975,12 @@
       "reel": "DgEj46qJi0L"
     },
     "iblamerodrix": {
-      "day": 15,
-      "reel": "DghkboqpfLK"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "yanniss_wk": {
-      "day": 15,
-      "reel": "DghkboqpfLK"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "official_arnav444": {
       "day": 5,
@@ -139431,8 +139467,8 @@
       "reel": "DgB079spXvZ"
     },
     "himc__": {
-      "day": 15,
-      "reel": "DgfBFGuJvW5"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "austlexian_coolio20": {
       "day": 4,
@@ -139527,8 +139563,8 @@
       "reel": "DgB079spXvZ"
     },
     "knszil": {
-      "day": 11,
-      "reel": "DgVEwvHJskl"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "aitaneta_con_botasss": {
       "day": 4,
@@ -139955,7 +139991,7 @@
       "reel": "DgB079spXvZ"
     },
     "exizzz_rudy": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "everleighkoval": {
@@ -140079,8 +140115,8 @@
       "reel": "DgB079spXvZ"
     },
     "e.superskyi": {
-      "day": 15,
-      "reel": "DghkboqpfLK"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "imsoawesome4321": {
       "day": 6,
@@ -140171,8 +140207,8 @@
       "reel": "DgCpWRkJ0J5"
     },
     "prilotte_": {
-      "day": 15,
-      "reel": "DghkboqpfLK"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "logpackersfan2710": {
       "day": 13,
@@ -140699,8 +140735,8 @@
       "reel": "DgB079spXvZ"
     },
     "aliyaemiller": {
-      "day": 15,
-      "reel": "DgfBFGuJvW5"
+      "day": 16,
+      "reel": "DghkboqpfLK"
     },
     "amaliemalosova": {
       "day": 5,
@@ -140831,7 +140867,7 @@
       "reel": "DgB079spXvZ"
     },
     "halelujah_2007": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "roxane.pm": {
@@ -140939,8 +140975,8 @@
       "reel": "DgM1MMUJOla"
     },
     "star.xjuls": {
-      "day": 10,
-      "reel": "DgSQPvcpbBr"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "whiteleyjordyn": {
       "day": 6,
@@ -141091,7 +141127,7 @@
       "reel": "DgEj46qJi0L"
     },
     "glaceonz18": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "the.hungry_hungry.caterpiller": {
@@ -141147,7 +141183,7 @@
       "reel": "DgHvMispbq5"
     },
     "keiraa.white_7": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "6luehr": {
@@ -141311,8 +141347,8 @@
       "reel": "DgHvMispbq5"
     },
     "dylanfromm08": {
-      "day": 15,
-      "reel": "DghkboqpfLK"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "elo.barnabas": {
       "day": 7,
@@ -141863,12 +141899,12 @@
       "reel": "DgJexEsp3Ck"
     },
     "roman.a12.1": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "full_court_miss": {
-      "day": 15,
-      "reel": "DgfBFGuJvW5"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "rei.oldsong": {
       "day": 7,
@@ -141879,8 +141915,8 @@
       "reel": "DgVEwvHJskl"
     },
     "kraft_univr": {
-      "day": 15,
-      "reel": "DgfBFGuJvW5"
+      "day": 16,
+      "reel": "DghkboqpfLK"
     },
     "haruuraraofficial": {
       "day": 9,
@@ -142199,7 +142235,7 @@
       "reel": "DgJexEsp3Ck"
     },
     "stebzz.z": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "shelbyann.xo16": {
@@ -142339,8 +142375,8 @@
       "reel": "DgM1MMUJOla"
     },
     "marchelorrainedaily": {
-      "day": 15,
-      "reel": "DghkboqpfLK"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "x0.bloop_doop.0x": {
       "day": 8,
@@ -142419,8 +142455,8 @@
       "reel": "DgJexEsp3Ck"
     },
     "lillyr__prvst": {
-      "day": 13,
-      "reel": "DgZ7aG1JLyd"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "_equestrian_emilia": {
       "day": 8,
@@ -142751,8 +142787,8 @@
       "reel": "DgPhj5QpEFy"
     },
     "tilde._.offnegordh": {
-      "day": 15,
-      "reel": "DgfBFGuJvW5"
+      "day": 16,
+      "reel": "DghkboqpfLK"
     },
     "whiteaudi_sq7": {
       "day": 9,
@@ -142863,7 +142899,7 @@
       "reel": "DgSQPvcpbBr"
     },
     "halbychovat_01": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "elijah_clark89": {
@@ -142895,8 +142931,8 @@
       "reel": "DgSQPvcpbBr"
     },
     "mckaylaskyeblack": {
-      "day": 15,
-      "reel": "DgfBFGuJvW5"
+      "day": 16,
+      "reel": "DghkboqpfLK"
     },
     "emily_cad25": {
       "day": 10,
@@ -142923,7 +142959,7 @@
       "reel": "DgSQPvcpbBr"
     },
     "sofy.s190": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "jtkev.insta": {
@@ -142963,7 +142999,7 @@
       "reel": "DgSQPvcpbBr"
     },
     "mudar_san": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "filiamybeloved": {
@@ -143011,8 +143047,8 @@
       "reel": "DgVEwvHJskl"
     },
     "joseggutierrez8.jgg1": {
-      "day": 15,
-      "reel": "DgfBFGuJvW5"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "screen.names.suck": {
       "day": 11,
@@ -143039,7 +143075,7 @@
       "reel": "DgRANACJ3AX"
     },
     "crimmys3n": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "jenthehen7": {
@@ -143055,12 +143091,12 @@
       "reel": "DgVEwvHJskl"
     },
     "m_ouad7": {
-      "day": 15,
-      "reel": "DgfBFGuJvW5"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "nx_s4mbody": {
-      "day": 15,
-      "reel": "DghkboqpfLK"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "patt_trik": {
       "day": 12,
@@ -143287,8 +143323,8 @@
       "reel": "DgfBFGuJvW5"
     },
     "distant.sky0730": {
-      "day": 14,
-      "reel": "Dgck-4bJeJ7"
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     },
     "revivo.photography": {
       "day": 13,
@@ -143515,8 +143551,8 @@
       "reel": "Dgck-4bJeJ7"
     },
     "just_._amber_._": {
-      "day": 15,
-      "reel": "DgfBFGuJvW5"
+      "day": 16,
+      "reel": "DghkboqpfLK"
     },
     "brother_idk_": {
       "day": 15,
@@ -143551,7 +143587,7 @@
       "reel": "DgfBFGuJvW5"
     },
     "yall_need_peace_": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "emmiarce29": {
@@ -143559,60 +143595,76 @@
       "reel": "DgfBFGuJvW5"
     },
     "ruz_yesayan14": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "acel_2307": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "ohbaby._.thehorse": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "hellohello6542": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "twignado": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "kiwivien": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "rclyzl": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "choruskidforlife": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "kingisnumb1": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "amboybtww": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "d_body18": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "ice_creamtaxbuyer69": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "larisaaa.apt": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
     },
     "lola_wagner171": {
-      "day": 15,
+      "day": 16,
       "reel": "DghkboqpfLK"
+    },
+    "olav.goa": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
+    },
+    "plabogil": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
+    },
+    "leonsveticic": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
+    },
+    "idk_tbh123_": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
     }
   },
   "sponsorInfo": {
