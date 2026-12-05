@@ -7,6 +7,12 @@
     "date": "2026-12-05",
     "status": "open",
     "entrants": [
+      "azureeye.exe",
+      "___22.privv",
+      "maja_xx985",
+      "goldowarrp",
+      "bethany_mulcahy",
+      "heartscollide09",
       "robynthabank",
       "al.exora",
       "camithebest2003",
@@ -3066,7 +3072,9 @@
       "rclyzl",
       "twignado",
       "kingisnumb1",
-      "crimmys3n"
+      "crimmys3n",
+      "d_body18",
+      "ice_creamtaxbuyer69"
     ],
     "track": "To be announced in the Day 15 reel"
   },
@@ -133689,6 +133697,68 @@
       "medals": [],
       "rank": 2653,
       "badge": "silver"
+    },
+    {
+      "handle": "heartscollide09",
+      "joined": "2026-12-05",
+      "races": 0,
+      "medals": [],
+      "rank": 2654,
+      "badge": "silver"
+    },
+    {
+      "handle": "bethany_mulcahy",
+      "joined": "2026-12-05",
+      "races": 0,
+      "medals": [],
+      "rank": 2655,
+      "badge": "silver"
+    },
+    {
+      "handle": "goldowarrp",
+      "joined": "2026-12-05",
+      "races": 0,
+      "medals": [],
+      "rank": 2656,
+      "badge": "silver"
+    },
+    {
+      "handle": "maja_xx985",
+      "joined": "2026-12-05",
+      "races": 0,
+      "medals": [],
+      "rank": 2657,
+      "badge": "silver"
+    },
+    {
+      "handle": "___22.privv",
+      "joined": "2026-12-05",
+      "races": 0,
+      "medals": [],
+      "rank": 2658,
+      "badge": "silver"
+    },
+    {
+      "handle": "azureeye.exe",
+      "joined": "2026-12-05",
+      "races": 0,
+      "medals": [],
+      "rank": 2659,
+      "badge": "silver"
+    },
+    {
+      "handle": "d_body18",
+      "joined": "2026-12-05",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "ice_creamtaxbuyer69",
+      "joined": "2026-12-05",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -133843,7 +133913,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-05T04:10:59Z",
+  "lastSync": "2026-12-05T09:09:58Z",
   "claims": [
     {
       "handle": "joseggutierrez8.jgg1",
@@ -139585,6 +139655,14 @@
       "reel": "DghkboqpfLK"
     },
     "amboybtww": {
+      "day": 15,
+      "reel": "DghkboqpfLK"
+    },
+    "d_body18": {
+      "day": 15,
+      "reel": "DghkboqpfLK"
+    },
+    "ice_creamtaxbuyer69": {
       "day": 15,
       "reel": "DghkboqpfLK"
     }
