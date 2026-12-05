@@ -7,6 +7,10 @@
     "date": "2026-12-06",
     "status": "open",
     "entrants": [
+      "highlighter_550",
+      "amsmelouu",
+      "xx.polly.xx20353",
+      "ma.fariass_",
       "olav.goa",
       "mtz_albuasidi",
       "rt_watson18",
@@ -3059,7 +3063,10 @@
       "larisaaa.apt",
       "idk_tbh123_",
       "leonsveticic",
-      "plabogil"
+      "plabogil",
+      "dexterangutan_",
+      "ghost_fourthe_streets",
+      "nates.s197"
     ],
     "track": "To be announced in the Day 16 reel"
   },
@@ -137713,7 +137720,10 @@
       "races": 0,
       "medals": [],
       "rank": 2664,
-      "badge": "silver"
+      "badge": "silver",
+      "look": "2443",
+      "original": true,
+      "shed": "0001"
     },
     {
       "handle": "idk_tbh123_",
@@ -137731,6 +137741,59 @@
     },
     {
       "handle": "plabogil",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "ma.fariass_",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2665,
+      "badge": "silver"
+    },
+    {
+      "handle": "xx.polly.xx20353",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2666,
+      "badge": "silver"
+    },
+    {
+      "handle": "amsmelouu",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2667,
+      "badge": "silver"
+    },
+    {
+      "handle": "highlighter_550",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2668,
+      "badge": "silver"
+    },
+    {
+      "handle": "dexterangutan_",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
+    },
+    {
+      "handle": "ghost_fourthe_streets",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "nates.s197",
       "joined": "2026-12-06",
       "races": 0,
       "medals": [],
@@ -137889,8 +137952,16 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-05T18:13:48Z",
+  "lastSync": "2026-12-05T23:12:32Z",
   "claims": [
+    {
+      "handle": "olav.goa",
+      "look": "2443",
+      "at": "2026-12-05T18:33:16Z",
+      "reel": "https://www.instagram.com/p/DgkYMM7pRZk/",
+      "status": "locked",
+      "original": true
+    },
     {
       "handle": "joseggutierrez8.jgg1",
       "look": "4423",
@@ -138936,6 +139007,7 @@
     "3322": "emalynbriggs",
     "1324": "sophia_9112001",
     "4423": "joseggutierrez8.jgg1",
+    "2443": "olav.goa",
     "2433": "idk1863eg",
     "2423": "leo____chi2010",
     "2214": "everleighkoval",
@@ -143663,6 +143735,26 @@
       "reel": "DgkYMM7pRZk"
     },
     "idk_tbh123_": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
+    },
+    "dexterangutan_": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
+    },
+    "booksofnothin": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
+    },
+    "sherodgriff05": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
+    },
+    "nates.s197": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
+    },
+    "ghost_fourthe_streets": {
       "day": 16,
       "reel": "DgkYMM7pRZk"
     }
