@@ -7,6 +7,9 @@
     "date": "2026-12-06",
     "status": "open",
     "entrants": [
+      "fierygreatsword",
+      "lalagarca13",
+      "coyote_walk_5",
       "highlighter_550",
       "amsmelouu",
       "xx.polly.xx20353",
@@ -137798,6 +137801,30 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "coyote_walk_5",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2669,
+      "badge": "silver"
+    },
+    {
+      "handle": "lalagarca13",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2670,
+      "badge": "silver"
+    },
+    {
+      "handle": "fierygreatsword",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2671,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -137952,7 +137979,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-05T23:12:32Z",
+  "lastSync": "2026-12-06T04:12:02Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -143755,6 +143782,10 @@
       "reel": "DgkYMM7pRZk"
     },
     "ghost_fourthe_streets": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
+    },
+    "fierygreatsword": {
       "day": 16,
       "reel": "DgkYMM7pRZk"
     }
