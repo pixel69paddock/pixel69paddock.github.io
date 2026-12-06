@@ -7,6 +7,13 @@
     "date": "2026-12-06",
     "status": "open",
     "entrants": [
+      "luisaa_privatt_",
+      "viola.nick08",
+      "l00na0_0",
+      "yamika.om",
+      "newmeyo21",
+      "xyrenthol",
+      "bwess2010",
       "fierygreatsword",
       "lalagarca13",
       "coyote_walk_5",
@@ -137825,6 +137832,62 @@
       "medals": [],
       "rank": 2671,
       "badge": "silver"
+    },
+    {
+      "handle": "bwess2010",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2672,
+      "badge": "silver"
+    },
+    {
+      "handle": "xyrenthol",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2673,
+      "badge": "silver"
+    },
+    {
+      "handle": "newmeyo21",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2674,
+      "badge": "silver"
+    },
+    {
+      "handle": "yamika.om",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2675,
+      "badge": "silver"
+    },
+    {
+      "handle": "l00na0_0",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2676,
+      "badge": "silver"
+    },
+    {
+      "handle": "viola.nick08",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2677,
+      "badge": "silver"
+    },
+    {
+      "handle": "luisaa_privatt_",
+      "joined": "2026-12-06",
+      "races": 0,
+      "medals": [],
+      "rank": 2678,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -137979,7 +138042,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-06T04:12:02Z",
+  "lastSync": "2026-12-06T09:12:18Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -143786,6 +143849,10 @@
       "reel": "DgkYMM7pRZk"
     },
     "fierygreatsword": {
+      "day": 16,
+      "reel": "DgkYMM7pRZk"
+    },
+    "oliv_iahorsegirl": {
       "day": 16,
       "reel": "DgkYMM7pRZk"
     }
