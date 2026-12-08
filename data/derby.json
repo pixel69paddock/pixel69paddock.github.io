@@ -7,6 +7,7 @@
     "date": "2026-12-08",
     "status": "open",
     "entrants": [
+      "naraku_04",
       "xphoebe26",
       "lydiascharlau",
       "emmet_otter_",
@@ -3143,7 +3144,8 @@
       "topielecs",
       "usxr_mk",
       "ygor_samuel_16",
-      "zeavahoney"
+      "zeavahoney",
+      "n0xgi"
     ],
     "track": "To be announced in the Day 18 reel"
   },
@@ -146129,6 +146131,21 @@
       "medals": [],
       "rank": 2709,
       "badge": "silver"
+    },
+    {
+      "handle": "naraku_04",
+      "joined": "2026-12-08",
+      "races": 0,
+      "medals": [],
+      "rank": 2710,
+      "badge": "silver"
+    },
+    {
+      "handle": "n0xgi",
+      "joined": "2026-12-08",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -146283,7 +146300,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-08T04:11:35Z",
+  "lastSync": "2026-12-08T09:12:34Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -152308,6 +152325,18 @@
     "kitkat00706": {
       "day": 18,
       "reel": "DgpcdeUpXQN"
+    },
+    "naraku_04": {
+      "day": 18,
+      "reel": "DgpcdeUpXQN"
+    },
+    "n0xgi": {
+      "day": 18,
+      "reel": "DgpcdeUpXQN"
+    },
+    "smugpugbug": {
+      "day": 18,
+      "reel": "Dgm6Zq_poy6"
     }
   },
   "sponsorInfo": {
