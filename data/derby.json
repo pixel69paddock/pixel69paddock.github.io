@@ -7,6 +7,13 @@
     "date": "2026-12-09",
     "status": "open",
     "entrants": [
+      "ellietresselt",
+      "admire_vega_starry_nocturne",
+      "lyra.luvsss",
+      "farmtimefunnies",
+      "equi.anca17",
+      "isa_pinargote77790",
+      "dax_drag",
       "lizzy.97629",
       "maxwellkaminsa",
       "lexietucci.eq",
@@ -3101,7 +3108,6 @@
       "liam_groen17",
       "nikk.fill",
       "newblackflowey",
-      "admire_vega_starry_nocturne",
       "acel_2307",
       "kiwivien",
       "rclyzl",
@@ -3158,7 +3164,8 @@
       "joe227534",
       "kfir_gershbein1017",
       "schreks_sukulent_swamp",
-      "zzz.van1ty"
+      "zzz.van1ty",
+      "johann_seyffert0528"
     ],
     "track": "To be announced in the Day 19 reel"
   },
@@ -149053,7 +149060,8 @@
       "joined": "2026-12-04",
       "races": 2,
       "medals": [],
-      "via": "like"
+      "rank": 2725,
+      "badge": "silver"
     },
     {
       "handle": "ruz_yesayan14",
@@ -150094,6 +150102,61 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "dax_drag",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2720,
+      "badge": "silver"
+    },
+    {
+      "handle": "isa_pinargote77790",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2721,
+      "badge": "silver"
+    },
+    {
+      "handle": "equi.anca17",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2722,
+      "badge": "silver"
+    },
+    {
+      "handle": "farmtimefunnies",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2723,
+      "badge": "silver"
+    },
+    {
+      "handle": "lyra.luvsss",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2724,
+      "badge": "silver"
+    },
+    {
+      "handle": "ellietresselt",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2726,
+      "badge": "silver"
+    },
+    {
+      "handle": "johann_seyffert0528",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -150248,7 +150311,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-08T13:11:36Z",
+  "lastSync": "2026-12-08T18:11:10Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -151964,8 +152027,8 @@
       "reel": "DgB079spXvZ"
     },
     "commenthopia": {
-      "day": 4,
-      "reel": "DgB079spXvZ"
+      "day": 19,
+      "reel": "DgrzZptJ4j2"
     },
     "lillyrose22935": {
       "day": 4,
@@ -152720,8 +152783,8 @@
       "reel": "DgEj46qJi0L"
     },
     "0htood_les": {
-      "day": 8,
-      "reel": "DgM1MMUJOla"
+      "day": 19,
+      "reel": "DgrzZptJ4j2"
     },
     "shannon264240": {
       "day": 5,
@@ -156330,6 +156393,14 @@
     "sleepy.shoe": {
       "day": 19,
       "reel": "DgrzZptJ4j2"
+    },
+    "johann_seyffert0528": {
+      "day": 19,
+      "reel": "DgrzZptJ4j2"
+    },
+    "equi.anca17": {
+      "day": 19,
+      "reel": "DgpcdeUpXQN"
     }
   },
   "sponsorInfo": {
