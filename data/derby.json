@@ -7,6 +7,9 @@
     "date": "2026-12-09",
     "status": "open",
     "entrants": [
+      "hazalates554",
+      "315.kaylee",
+      "rawr_kylo",
       "ellietresselt",
       "admire_vega_starry_nocturne",
       "lyra.luvsss",
@@ -150157,6 +150160,30 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "rawr_kylo",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2727,
+      "badge": "silver"
+    },
+    {
+      "handle": "315.kaylee",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2728,
+      "badge": "silver"
+    },
+    {
+      "handle": "hazalates554",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2729,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -150311,7 +150338,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-08T18:11:10Z",
+  "lastSync": "2026-12-08T23:14:05Z",
   "claims": [
     {
       "handle": "olav.goa",
