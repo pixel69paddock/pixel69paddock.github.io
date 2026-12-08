@@ -1020,3 +1020,6 @@ export function mount(el, opts = {}) {
     dispose() { cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); renderer.dispose(); }
   };
 }
+
+// used by jump3d.html (Jump Course 3D)
+export { makeHorse, animateHorse };

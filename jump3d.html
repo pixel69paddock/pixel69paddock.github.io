@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Jump Course 3D · Daily Derby</title>
+<meta name="description" content="Ride your own Daily Derby horse over fences, hay bales and water in 3D. One tap to jump.">
+<meta property="og:title" content="Jump Course 3D · Daily Derby">
+<meta property="og:description" content="Your horse. One tap to jump. How many metres can you go?">
+<meta property="og:image" content="https://pixel69paddock.github.io/assets/og-card.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<style>
+  :root{--bg:#160f22;--panel:#241a36;--line:#3a2d52;--ink:#fff6e0;--muted:#b7a9c9;--neon:#ff3d6e;--gold:#f5c242;--px:"Press Start 2P",monospace}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.5}
+  a{color:var(--gold)}
+  .wrap{max-width:640px;margin:0 auto;padding:12px 16px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+  header a.home{font-family:var(--px);font-size:11px;color:var(--ink);text-decoration:none}
+  h1{font-family:var(--px);font-size:18px;line-height:1.4;margin:12px 0 4px}
+  .lede{color:var(--muted);margin:0 0 12px}
+  .find{display:flex;gap:8px;margin-bottom:10px}
+  .find input{flex:1;min-width:0;background:#120b1c;border:2px solid var(--line);border-radius:8px;color:var(--ink);font:inherit;font-size:16px;padding:10px 12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:2px solid #000;border-radius:8px;padding:11px 16px;font:700 15px "Space Grotesk",sans-serif;cursor:pointer;box-shadow:3px 3px 0 #000;text-decoration:none}
+  .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
+  .gold{background:var(--gold);color:#2a1d05}.neon{background:var(--neon);color:#fff}
+  #stage{position:relative;width:100%;aspect-ratio:3/4;max-height:72vh;border:3px solid #000;border-radius:10px;overflow:hidden;background:#8fd0f2;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+  #stage canvas{display:block;width:100%;height:100%}
+  .hud{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;padding:10px 12px;font-family:var(--px);font-size:11px;color:#fff;text-shadow:2px 2px 0 #000;pointer-events:none}
+  #big{position:absolute;left:0;right:0;top:34px;text-align:center;font-family:var(--px);font-size:26px;color:#fff;text-shadow:3px 3px 0 #000;pointer-events:none}
+  #over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(18,11,28,.72);text-align:center;padding:16px}
+  #over[hidden]{display:none}
+  #over p{font-family:var(--px);font-size:13px;line-height:1.8;margin:0}
+  .note{color:var(--muted);font-size:14px;margin:10px 0 0}
+</style>
+</head>
+<body>
+<header><a class="home" href="./">← DAILY DERBY</a><a class="btn neon" style="padding:7px 12px;font-size:13px" href="https://www.instagram.com/dailyderby_horse/" target="_blank" rel="noopener">Follow</a></header>
+<main class="wrap">
+  <h1>JUMP COURSE 3D 🏇</h1>
+  <p class="lede">Your horse gallops. You tap to jump. Fences, hay bales, water. One knock and you're off.</p>
+  <form class="find" id="findF"><input id="q" placeholder="@yourhandle" autocapitalize="none" spellcheck="false" aria-label="Your Instagram handle"><button class="btn gold" type="submit">Ride</button></form>
+  <div id="findMsg" class="note" style="margin:0 0 10px">No horse yet? Ride a guest horse.</div>
+  <div id="stage">
+    <div class="hud"><span id="who">GUEST</span><span>BEST <b id="best">0</b>m</span></div>
+    <div id="big">0m</div>
+    <div id="over"><p id="ovTxt">TAP TO JUMP<br><small style="font-size:9px;color:#b7a9c9">hold for a bigger jump</small></p><button class="btn gold" id="go" type="button">Ride</button></div>
+  </div>
+  <p class="note">Tap the course or press space. Reach 1,000m to earn the gold rosette 🏵️ (just for looks, no race boost). Slow phone? <a href="jump.html">Play the classic 2D course</a>.</p>
+</main>
+<script type="module">
+import * as THREE from "three";
+import { makeHorse, animateHorse } from "./assets/shed3d.js?v=jump1";
+const $ = s => document.querySelector(s);
+const norm = h => String(h || "").trim().replace(/^@+/, "").toLowerCase();
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const lookFor = h => { let x = 0; for (const c of norm(h)) x = (x * 31 + c.charCodeAt(0)) >>> 0; let o = ""; for (let i = 0; i < 4; i++) { o += (x % 4) + 1; x = Math.floor(x / 4); } return o; };
+
+// ---- scene
+const stage = $("#stage");
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias: false, powerPreference: "low-power" }); }
+catch { location.replace("jump.html" + location.search); throw 0; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+stage.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color("#8fd0f2");
+scene.fog = new THREE.Fog("#8fd0f2", 45, 110);
+scene.add(new THREE.HemisphereLight("#ffffff", "#5c8a3a", 1.6));
+const sun = new THREE.DirectionalLight("#fff4dc", 1.6); sun.position.set(-4, 10, 6); scene.add(sun);
+const cam = new THREE.PerspectiveCamera(55, 3 / 4, 0.1, 200);
+function resize() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
+new ResizeObserver(resize).observe(stage); resize();
+
+function pixTex(w, h, draw, rx, ry) {
+  const c = document.createElement("canvas"); c.width = w; c.height = h; draw(c.getContext("2d"));
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.NearestFilter;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); return t;
+}
+const lam = o => new THREE.MeshLambertMaterial(o);
+// grass track + side fields (scrolled by texture offset)
+const grassT = pixTex(16, 16, x => { x.fillStyle = "#5fae4a"; x.fillRect(0, 0, 16, 16); x.fillStyle = "#6cbd55"; x.fillRect(0, 0, 16, 8); x.fillStyle = "#4f9a3f"; for (let i = 0; i < 10; i++) x.fillRect((i * 7) % 16, (i * 5) % 16, 1, 2); }, 4, 60);
+const track = new THREE.Mesh(new THREE.PlaneGeometry(10, 240), lam({ map: grassT }));
+track.rotation.x = -Math.PI / 2; track.rotation.z = Math.PI / 2; track.position.set(80, 0, 0); scene.add(track);
+const fieldT = pixTex(16, 16, x => { x.fillStyle = "#4f9a3f"; x.fillRect(0, 0, 16, 16); x.fillStyle = "#468a37"; for (let i = 0; i < 12; i++) x.fillRect((i * 5) % 16, (i * 11) % 16, 2, 1); }, 30, 60);
+const field = new THREE.Mesh(new THREE.PlaneGeometry(160, 240), lam({ map: fieldT }));
+field.rotation.x = -Math.PI / 2; field.rotation.z = Math.PI / 2; field.position.set(80, -0.02, 0); scene.add(field);
+// rails, trees, clouds: pooled props that wrap around
+const props = [];
+const white = lam({ color: "#fff6e0" }), red = lam({ color: "#ff3d6e" }), hayM = lam({ color: "#e8c25a" }), hayD = lam({ color: "#c99a32" });
+const waterM = new THREE.MeshLambertMaterial({ color: "#2f7fd6", emissive: "#0a2a55" });
+const box = (w, h, d, m) => new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+for (let i = 0; i < 24; i++) for (const z of [-5.5, 5.5]) {
+  const g = new THREE.Group(); g.add(box(0.25, 1.5, 0.25, white)); const r = box(5, 0.22, 0.18, white); r.position.set(2.5, 0.55, 0); g.add(r);
+  g.position.set(i * 5 - 20, 0.75, z); g.userData.span = 120; props.push(g); scene.add(g);
+}
+const trunk = lam({ color: "#6b4426" }), leaf = lam({ color: "#3f8a3a" }), leaf2 = lam({ color: "#5aa84a" });
+for (let i = 0; i < 16; i++) {
+  const g = new THREE.Group(), s = 1 + (i * 7 % 5) * 0.25;
+  const t = box(0.6, 2.5, 0.6, trunk); t.position.y = 1.25; g.add(t);
+  const l = box(3, 3, 3, i % 2 ? leaf : leaf2); l.position.y = 3.6; g.add(l);
+  g.scale.setScalar(s); g.position.set(i * 8 - 20, 0, (i % 2 ? 1 : -1) * (12 + (i * 13 % 9))); g.userData.span = 128; props.push(g); scene.add(g);
+}
+const cloudM = new THREE.MeshBasicMaterial({ color: "#ffffff" });
+for (let i = 0; i < 7; i++) { const c = box(8, 1.6, 4, cloudM); c.position.set(i * 18, 18 + i % 3 * 3, -20 + (i * 17 % 40)); c.userData.span = 126; c.userData.par = 0.3; props.push(c); scene.add(c); }
+
+// ---- horse
+const H = makeHorse(); scene.add(H.root);
+H.root.position.set(0, 0, 0);
+let LOOKS = null, D = null, ME = { handle: "", look: "1111" };
+const bestKey = () => "dd-jump-best-" + (ME.handle ? norm(ME.handle) : "guest");
+const rosKey = () => "dd-jump-rosette-" + (ME.handle ? norm(ME.handle) : "guest");
+function dress() { H.setLook({ look: ME.look, saddle: 1, acc: store.get(rosKey(), false) ? ["rosette"] : [] }, LOOKS); }
+function hud() { $("#best").textContent = store.get(bestKey(), 0); $("#who").textContent = ME.handle ? "@" + ME.handle.slice(0, 14).toUpperCase() : "GUEST"; }
+dress(); hud();
+
+// ---- obstacles (x = distance along the course; the horse stays at x 0 and the world slides past)
+const KINDS = {
+  fence: { w: 0.4, h: 2.0, make() { const g = new THREE.Group(); for (const z of [-2.2, 2.2]) { const p = box(0.3, 2.6, 0.3, white); p.position.set(0, 1.3, z); g.add(p); } for (const [y, m] of [[1.9, red], [1.25, white], [0.6, red]]) { const r = box(0.2, 0.25, 4.4, m); r.position.y = y; g.add(r); } return g; } },
+  hay:   { w: 1.6, h: 1.5, make() { const g = new THREE.Group(); const b = box(1.6, 1.5, 4.2, hayM); b.position.y = 0.75; g.add(b); for (const z of [-1, 1]) { const s = box(1.62, 1.52, 0.2, hayD); s.position.set(0, 0.75, z); g.add(s); } return g; } },
+  water: { w: 5.0, h: 0.3, make() { const g = new THREE.Group(); const w = box(5, 0.08, 4.6, waterM); w.position.set(2.5, 0.02, 0); g.add(w); const l = box(0.3, 0.7, 4.6, hayD); l.position.set(-0.2, 0.35, 0); g.add(l); return g; } },
+  double:{ w: 3.0, h: 2.0, make() { const g = new THREE.Group(); const a = KINDS.fence.make(), b = KINDS.fence.make(); b.position.x = 2.6; g.add(a, b); return g; } },
+};
+// "w" counts from the obstacle's front edge; fences are centred so shift by half
+let G = null, obs = [];
+const HX0 = -1.9, HX1 = 2.1;            // horse body along x
+function spawn(at) {
+  const m = G.dist, r = Math.random();
+  const k = m > 300 && r < 0.22 ? "double" : r < 0.45 ? "fence" : r < 0.75 ? "hay" : "water";
+  const mesh = KINDS[k].make(); scene.add(mesh); obs.push({ k, x: at, mesh });
+}
+function clearObs() { obs.forEach(o => scene.remove(o.mesh)); obs = []; }
+function start() {
+  clearObs(); dress();
+  G = { dist: 0, speed: 12, y: 0, vy: 0, hold: false, fall: 0, next: 34, t: 0 };
+  H.root.rotation.set(0, 0, 0); H.root.position.set(0, 0, 0);
+  $("#over").hidden = true;
+}
+function jump() { if (G && !G.fall && G.y <= 0.001) { G.vy = 14; } if (G) G.hold = true; }
+const release = () => { if (G) G.hold = false; };
+stage.addEventListener("pointerdown", e => { if (e.target.closest("#over")) return; e.preventDefault(); jump(); });
+addEventListener("pointerup", release); addEventListener("pointercancel", release);
+addEventListener("keydown", e => { if (e.key === " " || e.key === "ArrowUp") { e.preventDefault(); if (e.repeat) return; if (!G && !$("#over").hidden && $("#go").textContent) start(); else jump(); } });
+addEventListener("keyup", e => { if (e.key === " " || e.key === "ArrowUp") release(); });
+$("#go").onclick = start;
+
+function end() {
+  const m = Math.floor(G.dist), best = store.get(bestKey(), 0), isBest = m > best;
+  if (isBest) store.set(bestKey(), m);
+  const newRos = m >= 1000 && !store.get(rosKey(), false); if (m >= 1000) store.set(rosKey(), true);
+  hud();
+  $("#ovTxt").innerHTML = `KNOCKED IT!<br>${m}m${isBest ? "<br><span style='color:#f5c242'>NEW BEST</span>" : ""}${newRos ? "<br>🏵️ GOLD ROSETTE!" : ""}`;
+  $("#go").textContent = "Ride again"; $("#over").hidden = false; G = null;
+}
+
+// ---- loop
+let last = performance.now(), clock = 0, scroll = 0;
+function frame(now) {
+  requestAnimationFrame(frame);
+  const dt = Math.max(0, Math.min(0.05, (now - last) / 1000)); last = now; clock += dt;
+  let v = 0;
+  if (G && !G.fall) {
+    G.speed = Math.min(26, 12 + G.dist / 70);
+    v = G.speed; G.dist += v * dt;
+    G.vy -= (G.hold && G.vy > 0 ? 17 : 30) * dt; G.y = Math.max(0, G.y + G.vy * dt); if (G.y === 0) G.vy = Math.max(0, G.vy);
+    obs.forEach(o => o.x -= v * dt);
+    if (obs.length === 0 || obs[obs.length - 1].x < 60) spawn((obs.length ? obs[obs.length - 1].x : 30) + 18 + Math.random() * 16 + G.speed * 0.7);
+    obs = obs.filter(o => { if (o.x < -15) { scene.remove(o.mesh); return false; } return true; });
+    for (const o of obs) {
+      const K = KINDS[o.k], x0 = o.x - (o.k === "hay" ? 0.8 : 0.2), x1 = o.x + ({ fence: 0.2, hay: 0.8, water: 5, double: 2.8 })[o.k];
+      if (x0 < HX1 && x1 > HX0 && G.y < K.h - 0.05) { G.fall = 0.001; G.vy = 0; break; }
+    }
+    $("#big").textContent = Math.floor(G.dist) + "m";
+    // gallop on the ground, tuck in the air
+    if (G.y > 0) { H.legs[0].rotation.z = H.legs[1].rotation.z = 0.9; H.legs[2].rotation.z = H.legs[3].rotation.z = -0.7; H.body.rotation.z = G.vy > 0 ? 0.15 : -0.12; }
+    else { H.body.rotation.z = 0; animateHorse(H, clock, dt * (1.6 + G.speed / 14), true); H.legs.forEach(l => l.rotation.z *= 1.6); }
+    H.root.position.y = G.y;
+  } else if (G && G.fall) {
+    G.fall += dt;                                                // tumble forward, then the result card
+    H.root.rotation.z = -Math.min(1.4, G.fall * 3.2); H.root.position.y = Math.max(0, 0.6 - G.fall);
+    if (G.fall > 0.9) end();
+  } else animateHorse(H, clock, dt, false);
+  // world scroll
+  scroll += v * dt;
+  grassT.offset.x = (scroll / 240 * 60) % 1; fieldT.offset.x = (scroll / 240 * 60) % 1;
+  for (const p of props) { p.position.x -= v * dt * (p.userData.par || 1); if (p.position.x < -24) p.position.x += p.userData.span; }
+  obs.forEach(o => o.mesh.position.x = o.x);
+  // chase camera, behind and a bit to the side
+  const hy = H.root.position.y;
+  cam.position.set(-9.5, 5.2 + hy * 0.4, 4.2); cam.lookAt(6, 2 + hy * 0.5, 0);
+  renderer.render(scene, cam);
+}
+requestAnimationFrame(frame);
+
+// ---- data
+function pick(handle) {
+  const h = norm(handle); if (!h) return;
+  const found = (D?.horses || []).find(x => norm(x.handle) === h && x.status !== "removed");
+  if (!found) { $("#findMsg").innerHTML = `No horse for @${h.replace(/[<>&"]/g, "")} yet. <a href="https://www.instagram.com/dailyderby_horse/" target="_blank" rel="noopener">Follow @dailyderby_horse</a> to get one. Riding a guest horse for now.`; return; }
+  ME = { handle: found.handle, look: /^[1-4]{4}$/.test(found.look || "") ? found.look : lookFor(found.handle) };
+  store.set("dd-stall", h); $("#findMsg").textContent = "Riding @" + found.handle + (found.name ? " · " + found.name : "");
+  dress(); hud();
+}
+$("#findF").onsubmit = e => { e.preventDefault(); pick($("#q").value); };
+const j = u => fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(r => r.json());
+Promise.all([j("data/derby.json"), j("data/looks.json").catch(() => null)]).then(([d, l]) => {
+  D = d; LOOKS = l?.parts || l; dress();
+  const qs = new URLSearchParams(location.search).get("h"), saved = store.get("dd-stall", "");
+  if (qs || saved) { $("#q").value = qs || saved; pick(qs || saved); }
+}).catch(() => {});
+</script>
+</body>
+</html>
