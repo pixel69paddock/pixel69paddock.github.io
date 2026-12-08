@@ -194,9 +194,10 @@ export function shedDecode(code) {
   return { saddle: v & 3, acc: ACC_IDS.filter((_, i) => v >> 2 & 1 << i), wall: v >> 6 & 7, plate: v >> 9 & 3, stickers: ST_IDS.filter((_, i) => v >> 11 & 1 << i) };
 }
 // what a style needs: palette for colours 5-20; one unlock per stall part beyond the free defaults
-export function needs(st, grand) {
+const lookFor = h => { let x = 0; for (const c of h) x = (x * 31 + c.charCodeAt(0)) >>> 0; let o = ""; for (let i = 0; i < 4; i++) { o += (x % 4) + 1; x = Math.floor(x / 4); } return o; };
+export function needs(st, grand, handle, free) {
   const g = grand ? shedDecode(grand) : null, out = [];
-  if ((st.idx || []).some(n => n > 4)) out.push("palette");
+  if ((st.idx || []).some(n => n > 4) || (handle && !free && (st.idx || []).join("") !== lookFor(handle))) out.push("palette");
   if (![0, 1].includes(st.saddle) && !(g && g.saddle === st.saddle)) out.push("unlock-saddle");
   if ((st.acc || []).some(a => !(g && g.acc.includes(a)))) out.push("unlock-acc");
   if (st.wall && !(g && g.wall === st.wall)) out.push("unlock-paint");
@@ -235,7 +236,7 @@ async function saveStyle(req, env, cors, json) {
   const owned = ((await env.DERBY.get("shop:skins", "json")) || {})[handle] || [];
   const ids = new Set(owned.map(o => o.id));
   if (ids.has("unlock-all")) ["unlock-saddle", "unlock-acc", "unlock-paint", "unlock-plate", "unlock-stickers"].forEach(i => ids.add(i));
-  const missing = needs(st, (cat.grandfathered || {})[handle]).filter(n => !ids.has(n));
+  const missing = needs(st, (cat.grandfathered || {})[handle], handle, (cat.customFree || []).includes(handle)).filter(n => !ids.has(n));
   if (missing.length) return json({ error: "Not unlocked yet: " + missing.join(", "), missing }, cors, 0, 402);
   const styles = (await env.DERBY.get("shop:styles", "json")) || {};
   styles[handle] = { ...st, at: new Date().toISOString() };
