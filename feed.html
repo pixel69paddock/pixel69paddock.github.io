@@ -74,6 +74,7 @@
     </div>
     <p class="note">Drag or use ← → to move. Golden carrots are worth 3, rocks cost 2.</p>
   </section>
+  <p class="note"><a href="jump.html">🏇 New: Jump Course →</a></p>
 </main>
 <script>
 (() => {
@@ -135,7 +136,8 @@
     if (!found) { $("#findMsg").innerHTML = `No horse for @${h.replace(/[<>&"]/g, "")} yet. <a href="https://www.instagram.com/dailyderby_horse/" target="_blank" rel="noopener">Follow @dailyderby_horse</a> to get one.`; $("#stall").hidden = true; return; }
     ME = { handle: found.handle, look: /^[1-4]{4}$/.test(found.look || "") ? found.look : lookFor(found.handle), name: found.name };
     store.set("dd-stall", h); $("#findMsg").textContent = ""; $("#stall").hidden = false;
-    $("#whoName").textContent = (ME.name ? ME.name.toUpperCase() + " · " : "") + "@" + ME.handle;
+    const jb = store.get("dd-jump-best-" + h, 0), ros = store.get("dd-jump-rosette-" + h, false);
+    $("#whoName").textContent = (ME.name ? ME.name.toUpperCase() + " · " : "") + "@" + ME.handle + (jb ? " · 🏇 " + jb + "m" : "") + (ros ? " 🏵️" : "");
     drawStall(); drawGame();
   }
   $("#findF").onsubmit = e => { e.preventDefault(); pick($("#q").value); };

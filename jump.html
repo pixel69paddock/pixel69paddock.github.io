@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jump Course · Daily Derby</title>
+<meta name="description" content="Gallop your Daily Derby horse over fences, hay bales and water. How far can you go?">
+<meta property="og:title" content="Jump Course · Daily Derby">
+<meta property="og:description" content="Your horse. One tap to jump. How many metres can you go?">
+<meta property="og:image" content="https://pixel69paddock.github.io/assets/og-card.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#160f22;--panel:#241a36;--line:#3a2d52;--ink:#fff6e0;--muted:#b7a9c9;--neon:#ff3d6e;--gold:#f5c242;--green:#7be07b;--px:"Press Start 2P",monospace}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.5}
+  a{color:var(--gold)}
+  .wrap{max-width:560px;margin:0 auto;padding:16px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+  header a.home{font-family:var(--px);font-size:11px;color:var(--ink);text-decoration:none}
+  h1{font-family:var(--px);font-size:20px;line-height:1.4;margin:18px 0 6px}
+  h2{font-family:var(--px);font-size:13px;margin:0 0 10px}
+  .lede{color:var(--muted);margin:0 0 16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+  .find{display:flex;gap:8px}
+  .find input{flex:1;min-width:0;background:#120b1c;border:2px solid var(--line);border-radius:8px;color:var(--ink);font:inherit;font-size:16px;padding:10px 12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:2px solid #000;border-radius:8px;padding:11px 16px;font:700 15px "Space Grotesk",sans-serif;cursor:pointer;box-shadow:3px 3px 0 #000;text-decoration:none}
+  .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
+  .gold{background:var(--gold);color:#2a1d05}.neon{background:var(--neon);color:#fff}
+  canvas{display:block;width:100%;image-rendering:pixelated;border-radius:8px;border:3px solid #000;background:#7ec8f0;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+  .note{color:var(--muted);font-size:14px;margin:10px 0 0}
+  .score{display:flex;justify-content:space-between;font-family:var(--px);font-size:11px;margin:0 0 8px}
+  #gameWrap{position:relative}
+  #over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(18,11,28,.8);border-radius:8px;text-align:center;padding:16px}
+  #over[hidden]{display:none}
+  #over p{font-family:var(--px);font-size:12px;line-height:1.7;margin:0}
+  .rosette{font-family:var(--px);font-size:10px;color:var(--gold);margin-top:10px}
+</style>
+</head>
+<body>
+<header><a class="home" href="./">← DAILY DERBY</a><a class="btn neon" style="padding:7px 12px;font-size:13px" href="https://www.instagram.com/dailyderby_horse/" target="_blank" rel="noopener">Follow</a></header>
+<main class="wrap">
+  <h1>JUMP COURSE 🏇</h1>
+  <p class="lede">Your horse gallops. You tap to jump. Fences, hay bales, water. One knock and you're off. How far can you go?</p>
+
+  <section class="card">
+    <h2>1 · YOUR HORSE</h2>
+    <form class="find" id="findF"><input id="q" placeholder="@yourhandle" autocapitalize="none" spellcheck="false" aria-label="Your Instagram handle"><button class="btn gold" type="submit">Find</button></form>
+    <div id="findMsg" class="note">No horse yet? You can still ride a guest horse.</div>
+  </section>
+
+  <section class="card">
+    <h2>2 · RIDE</h2>
+    <div class="score"><span id="who">GUEST</span><span><b id="dist">0</b>m</span><span>BEST <b id="best">0</b>m</span></div>
+    <div id="gameWrap">
+      <canvas id="c" width="200" height="120" aria-label="Jump Course game"></canvas>
+      <div id="over"><p id="ovTxt">Tap to jump.<br>Clear everything.</p><button class="btn gold" id="go" type="button">Ride</button></div>
+    </div>
+    <p class="note">Tap the course, or press space / ↑. Hold for a bigger jump. Reach 1,000m to earn the gold rosette 🏵️ (just for looks, no race boost).</p>
+    <div class="rosette" id="ros"></div>
+  </section>
+  <p class="note"><a href="feed.html">🥕 Feeding Barn & Carrot Catch →</a></p>
+</main>
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  const norm = h => String(h || "").trim().replace(/^@+/, "").toLowerCase();
+  const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+  // same 17x13 horse and palette rules as the homepage; rows 8-11 are legs (two gallop frames)
+  const BODY = [".............BB..","...........MBBBB.","..........MBBBBB.","..M.......MBBK...",".MM.BCCCCCBBBB...","MM.BBCCCCCBBBB...","M..BBCCCCCBBB....","...BBBBBBBBBB...."];
+  const LEGS = [["...LL.....LL.....","...L.L...L.L.....","..L...L.L...L....","..H...H.H...H...."],
+                ["...LL.....LL.....","....L.L...LL.....","....L.L....L.L...","....H.H....H.H..."],
+                ["...LL.....LL.....","..LL.......LL....",".L...........L...","H.............H.."]];
+  const hex = c => "#" + c.map(v => v.toString(16).padStart(2, "0")).join("");
+  const lookFor = h => { let x = 0; for (const c of norm(h)) x = (x * 31 + c.charCodeAt(0)) >>> 0; let o = ""; for (let i = 0; i < 4; i++) { o += (x % 4) + 1; x = Math.floor(x / 4); } return o; };
+  let LOOKS = null, D = null, ME = { handle: "", look: "1111" };
+  function pal(code) {
+    const d = [...code].map(n => +n - 1);
+    if (!LOOKS) return { B: "#7a4a2a", L: "#4e3422", M: "#3b2414", C: "#ff3d6e" };
+    const o = i => LOOKS[i].options[d[i]];
+    return { B: hex(o(0).rgb[1]), L: hex(o(0).rgb[2]), M: hex(o(1).rgb[0]), C: hex(o(2).rgb[0]) };
+  }
+  const C = $("#c"), cx = C.getContext("2d"); cx.imageSmoothingEnabled = false;
+  const W = 200, H = 120, GROUND = 96, S = 2;          // horse drawn at 2x: 34x26
+  const px = (c, x, y, w, h) => { cx.fillStyle = c; cx.fillRect(Math.round(x), Math.round(y), w, h); };
+  let P = pal("1111");
+  function drawHorse(x, y, frame, rosette) {
+    const col = { B: P.B, L: P.L, M: P.M, C: P.C, K: "#120b06", H: "#2a1a0e" };
+    [...BODY, ...LEGS[frame]].forEach((row, r) => [...row].forEach((ch, k) => { if (col[ch]) px(col[ch], x + k * S, y + r * S, S, S); }));
+    if (rosette) { px("#f5c242", x + 13 * S, y + 9 * S, 4, 4); px("#ff3d6e", x + 13 * S + 1, y + 9 * S + 1, 2, 2); px("#f5c242", x + 13 * S + 1, y + 11 * S, 1, 3); }
+  }
+  const OB = {   // w,h in px; water is low and long
+    fence: { w: 8, h: 16, draw(o) { px("#fff6e0", o.x, GROUND - 16, 2, 16); px("#fff6e0", o.x + 6, GROUND - 16, 2, 16); px("#ff3d6e", o.x - 1, GROUND - 15, 10, 3); px("#fff6e0", o.x - 1, GROUND - 9, 10, 3); } },
+    hay:   { w: 14, h: 11, draw(o) { px("#e8c25a", o.x, GROUND - 11, 14, 11); px("#c99a32", o.x, GROUND - 7, 14, 2); px("#c99a32", o.x + 4, GROUND - 11, 2, 11); } },
+    water: { w: 26, h: 3, draw(o) { px("#2f7fd6", o.x, GROUND, 26, 5); px("#9fd8ff", o.x + 3, GROUND + 1, 6, 1); px("#9fd8ff", o.x + 15, GROUND + 2, 5, 1); px("#fff6e0", o.x - 2, GROUND - 6, 2, 6); } },
+    double:{ w: 22, h: 16, draw(o) { OB.fence.draw(o); OB.fence.draw({ x: o.x + 14 }); } },
+  };
+  let G = null, best = 0;
+  const bestKey = () => "dd-jump-best-" + (ME.handle ? norm(ME.handle) : "guest");
+  const rosKey = () => "dd-jump-rosette-" + (ME.handle ? norm(ME.handle) : "guest");
+  function hud() {
+    best = store.get(bestKey(), 0); $("#best").textContent = best;
+    $("#who").textContent = ME.handle ? "@" + ME.handle.slice(0, 14).toUpperCase() : "GUEST";
+    $("#ros").textContent = store.get(rosKey(), false) ? "🏵️ GOLD ROSETTE EARNED" : "";
+  }
+  function scene(off) {
+    px("#7ec8f0", 0, 0, W, GROUND); px("#a9dcf5", 0, 0, W, 24);
+    for (let i = 0; i < 4; i++) { const x = ((i * 70 - off * 0.15) % 280 + 280) % 280 - 40; px("#ffffff", x, 12 + i * 6 % 14, 22, 5); px("#ffffff", x + 5, 9 + i * 6 % 14, 12, 3); }
+    for (let i = 0; i < 5; i++) { const x = ((i * 55 - off * 0.4) % 275 + 275) % 275 - 40; px("#5fae5a", x, GROUND - 22, 40, 22); px("#5fae5a", x + 8, GROUND - 30, 24, 8); }
+    px("#4f9a3f", 0, GROUND, W, H - GROUND); px("#c9a24a", 0, GROUND + 6, W, 2);
+    for (let i = 0; i < 14; i++) px("#3f7f33", ((i * 17 - off) % W + W) % W, GROUND + 12 + (i % 3) * 4, 3, 1);
+  }
+  function draw() {
+    const off = G ? G.dist : 0; scene(off);
+    if (G) G.obs.forEach(o => OB[o.k].draw(o));
+    const y = G ? G.y : GROUND - 26, frame = !G ? 0 : G.y < GROUND - 26 ? 2 : (Math.floor(G.dist / 10) % 2);
+    drawHorse(20, y, frame, store.get(rosKey(), false));
+    if (G && G.fall) { px("#fff6e0", 54, y - 8, 2, 2); px("#fff6e0", 58, y - 12, 2, 2); }
+  }
+  function start() {
+    G = { dist: 0, speed: 2.4, y: GROUND - 26, vy: 0, obs: [], next: 120, last: performance.now(), hold: false, fall: false };
+    $("#over").hidden = true; requestAnimationFrame(tick);
+  }
+  function spawn() {
+    const m = G.dist / 10, r = Math.random();
+    const k = m > 300 && r < 0.2 ? "double" : r < 0.45 ? "fence" : r < 0.75 ? "hay" : "water";
+    G.obs.push({ k, x: W + 4 });
+    G.next = 110 + Math.random() * 90 + G.speed * 20;
+  }
+  function tick(t) {
+    const f = Math.max(0, Math.min(3, (t - G.last) / 16.7)); G.last = t;
+    if (G.fall) return;
+    G.speed = Math.min(4.6, 2.4 + G.dist / 3000);
+    const dx = G.speed * f; G.dist += dx;
+    G.obs.forEach(o => o.x -= dx); G.obs = G.obs.filter(o => o.x > -30);
+    if ((G.next -= dx) <= 0) spawn();
+    const onGround = G.y >= GROUND - 26;
+    G.vy += (G.hold && G.vy < 0 ? 0.28 : 0.34) * f; G.y = Math.min(GROUND - 26, G.y + G.vy * f);
+    if (G.y >= GROUND - 26) G.vy = 0;
+    // hitbox: body + legs (x 26-50), feet at y+26
+    const hx0 = 26, hx1 = 50, feet = G.y + 26;
+    for (const o of G.obs) {
+      const ow = OB[o.k].w, oh = OB[o.k].h;
+      if (o.x < hx1 && o.x + ow > hx0 && feet > GROUND - oh + 1) { G.fall = true; break; }
+    }
+    $("#dist").textContent = Math.floor(G.dist / 10);
+    draw();
+    if (!G.fall) return requestAnimationFrame(tick);
+    const m = Math.floor(G.dist / 10), isBest = m > best;
+    if (isBest) store.set(bestKey(), m);
+    const newRos = m >= 1000 && !store.get(rosKey(), false); if (m >= 1000) store.set(rosKey(), true);
+    hud();
+    setTimeout(() => {
+      $("#ovTxt").innerHTML = `KNOCKED IT!<br>${m}m${isBest ? " · NEW BEST" : ""}${newRos ? "<br>🏵️ GOLD ROSETTE!" : ""}`;
+      $("#go").textContent = "Ride again"; $("#over").hidden = false; G = null;
+    }, 500);
+  }
+  function jump() { if (G && !G.fall && G.y >= GROUND - 26) { G.vy = -5.6; } if (G) G.hold = true; }
+  const release = () => { if (G) G.hold = false; };
+  C.addEventListener("pointerdown", e => { e.preventDefault(); jump(); });
+  addEventListener("pointerup", release);
+  addEventListener("keydown", e => { if (e.key === " " || e.key === "ArrowUp") { e.preventDefault(); if (!G && !e.repeat) { if (!$("#over").hidden) start(); } else if (!e.repeat) jump(); } });
+  addEventListener("keyup", e => { if (e.key === " " || e.key === "ArrowUp") release(); });
+  $("#go").onclick = start;
+
+  function pick(handle) {
+    const h = norm(handle); if (!h) return;
+    const found = (D?.horses || []).find(x => norm(x.handle) === h && x.status !== "removed");
+    if (!found) { $("#findMsg").innerHTML = `No horse for @${h.replace(/[<>&"]/g, "")} yet. <a href="https://www.instagram.com/dailyderby_horse/" target="_blank" rel="noopener">Follow @dailyderby_horse</a> to get one. Riding a guest horse for now.`; return; }
+    ME = { handle: found.handle, look: /^[1-4]{4}$/.test(found.look || "") ? found.look : lookFor(found.handle) };
+    P = pal(ME.look); store.set("dd-stall", h); $("#findMsg").textContent = "Riding @" + found.handle + (found.name ? " · " + found.name : "");
+    hud(); if (!G) draw();
+  }
+  $("#findF").onsubmit = e => { e.preventDefault(); pick($("#q").value); };
+  hud(); draw();
+  const j = u => fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(r => r.json());
+  Promise.all([j("data/derby.json"), j("data/looks.json").catch(() => null)]).then(([d, l]) => {
+    D = d; LOOKS = l?.parts || l; P = pal(ME.look);
+    const qs = new URLSearchParams(location.search).get("h"), saved = store.get("dd-stall", "");
+    if (qs || saved) { $("#q").value = qs || saved; pick(qs || saved); } else draw();
+  }).catch(() => {});
+})();
+</script>
+</body>
+</html>
