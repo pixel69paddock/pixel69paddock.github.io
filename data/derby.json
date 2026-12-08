@@ -7,6 +7,7 @@
     "date": "2026-12-08",
     "status": "open",
     "entrants": [
+      "xphoebe26",
       "lydiascharlau",
       "emmet_otter_",
       "korrddd",
@@ -146120,6 +146121,14 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "xphoebe26",
+      "joined": "2026-12-08",
+      "races": 0,
+      "medals": [],
+      "rank": 2709,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -146274,7 +146283,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-07T23:11:29Z",
+  "lastSync": "2026-12-08T04:11:35Z",
   "claims": [
     {
       "handle": "olav.goa",
