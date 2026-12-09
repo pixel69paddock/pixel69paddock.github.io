@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "account": "dailyderby_horse",
   "latestReel": "https://www.instagram.com/reel/DgrzZptJ4j2/",
   "nextRace": {
@@ -7,6 +7,13 @@
     "date": "2026-12-09",
     "status": "open",
     "entrants": [
+      "lieben.lachen.livi",
+      "zany_privatekkk",
+      "sabsfarmiga",
+      "prvt_sarah2011",
+      "ffs.miggie",
+      "joelenejonker",
+      "planet.otter",
       "cukier_eq",
       "zuziajaszowska",
       "ryuzaki3911",
@@ -150247,6 +150254,62 @@
       "medals": [],
       "rank": 2736,
       "badge": "silver"
+    },
+    {
+      "handle": "planet.otter",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2737,
+      "badge": "silver"
+    },
+    {
+      "handle": "joelenejonker",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2738,
+      "badge": "silver"
+    },
+    {
+      "handle": "ffs.miggie",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2739,
+      "badge": "silver"
+    },
+    {
+      "handle": "prvt_sarah2011",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2740,
+      "badge": "silver"
+    },
+    {
+      "handle": "sabsfarmiga",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2741,
+      "badge": "silver"
+    },
+    {
+      "handle": "zany_privatekkk",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2742,
+      "badge": "silver"
+    },
+    {
+      "handle": "lieben.lachen.livi",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2743,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -150401,7 +150464,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-09T09:13:47Z",
+  "lastSync": "2026-12-09T13:10:41Z",
   "claims": [
     {
       "handle": "olav.goa",
