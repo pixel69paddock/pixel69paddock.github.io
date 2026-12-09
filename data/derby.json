@@ -7,6 +7,7 @@
     "date": "2026-12-09",
     "status": "open",
     "entrants": [
+      "cukier_eq",
       "zuziajaszowska",
       "ryuzaki3911",
       "malia_herss",
@@ -150238,6 +150239,14 @@
       "medals": [],
       "rank": 2735,
       "badge": "silver"
+    },
+    {
+      "handle": "cukier_eq",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2736,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -150392,7 +150401,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-09T07:52:57Z",
+  "lastSync": "2026-12-09T09:13:47Z",
   "claims": [
     {
       "handle": "olav.goa",
