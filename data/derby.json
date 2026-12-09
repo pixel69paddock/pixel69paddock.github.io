@@ -7,6 +7,10 @@
     "date": "2026-12-09",
     "status": "open",
     "entrants": [
+      "cleangirl_erax",
+      "cy.noldea",
+      "jessdoolaa",
+      "jcy_gl1ttrx",
       "lieben.lachen.livi",
       "zany_privatekkk",
       "sabsfarmiga",
@@ -3182,7 +3186,8 @@
       "kfir_gershbein1017",
       "schreks_sukulent_swamp",
       "zzz.van1ty",
-      "johann_seyffert0528"
+      "johann_seyffert0528",
+      "kyleighhatesppl"
     ],
     "track": "To be announced in the Day 19 reel"
   },
@@ -150310,6 +150315,45 @@
       "medals": [],
       "rank": 2743,
       "badge": "silver"
+    },
+    {
+      "handle": "jcy_gl1ttrx",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2744,
+      "badge": "silver"
+    },
+    {
+      "handle": "jessdoolaa",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2745,
+      "badge": "silver"
+    },
+    {
+      "handle": "cy.noldea",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2746,
+      "badge": "silver"
+    },
+    {
+      "handle": "cleangirl_erax",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2747,
+      "badge": "silver"
+    },
+    {
+      "handle": "kyleighhatesppl",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -150464,7 +150508,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-09T13:10:41Z",
+  "lastSync": "2026-12-09T18:11:07Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -156560,6 +156604,10 @@
       "reel": "DgrzZptJ4j2"
     },
     "wilfred_2.0": {
+      "day": 19,
+      "reel": "DgrzZptJ4j2"
+    },
+    "kyleighhatesppl": {
       "day": 19,
       "reel": "DgrzZptJ4j2"
     }
