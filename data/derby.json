@@ -7,6 +7,12 @@
     "date": "2026-12-09",
     "status": "open",
     "entrants": [
+      "zuziajaszowska",
+      "ryuzaki3911",
+      "malia_herss",
+      "lani_mic0",
+      "the_besh_skibidi_king",
+      "fothermuckinghero__",
       "hazalates554",
       "315.kaylee",
       "rawr_kylo",
@@ -150184,6 +150190,54 @@
       "medals": [],
       "rank": 2729,
       "badge": "silver"
+    },
+    {
+      "handle": "fothermuckinghero__",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2730,
+      "badge": "silver"
+    },
+    {
+      "handle": "the_besh_skibidi_king",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2731,
+      "badge": "silver"
+    },
+    {
+      "handle": "lani_mic0",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2732,
+      "badge": "silver"
+    },
+    {
+      "handle": "malia_herss",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2733,
+      "badge": "silver"
+    },
+    {
+      "handle": "ryuzaki3911",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2734,
+      "badge": "silver"
+    },
+    {
+      "handle": "zuziajaszowska",
+      "joined": "2026-12-09",
+      "races": 0,
+      "medals": [],
+      "rank": 2735,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -150338,7 +150392,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-08T23:14:05Z",
+  "lastSync": "2026-12-09T07:52:57Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -154374,8 +154428,8 @@
       "reel": "DgPhj5QpEFy"
     },
     "bipolityt": {
-      "day": 7,
-      "reel": "DgJexEsp3Ck"
+      "day": 19,
+      "reel": "DgrzZptJ4j2"
     },
     "lizzy_020609": {
       "day": 7,
@@ -156102,8 +156156,8 @@
       "reel": "DghkboqpfLK"
     },
     "olav.goa": {
-      "day": 17,
-      "reel": "DgkYMM7pRZk"
+      "day": 19,
+      "reel": "DgpcdeUpXQN"
     },
     "plabogil": {
       "day": 17,
@@ -156428,6 +156482,14 @@
     "equi.anca17": {
       "day": 19,
       "reel": "DgpcdeUpXQN"
+    },
+    "ijustwannadresscute": {
+      "day": 19,
+      "reel": "DgrzZptJ4j2"
+    },
+    "wilfred_2.0": {
+      "day": 19,
+      "reel": "DgrzZptJ4j2"
     }
   },
   "sponsorInfo": {
