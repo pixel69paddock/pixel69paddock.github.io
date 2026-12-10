@@ -7,6 +7,8 @@
     "date": "2026-12-10",
     "status": "open",
     "entrants": [
+      "tinol4ng_manok",
+      "ronja_forss_",
       "elitolit13",
       "icen_shane",
       "severiantonella25",
@@ -157049,6 +157051,22 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "ronja_forss_",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2754,
+      "badge": "silver"
+    },
+    {
+      "handle": "tinol4ng_manok",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2755,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -157203,7 +157221,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-10T04:12:49Z",
+  "lastSync": "2026-12-10T09:11:21Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -162199,8 +162217,8 @@
       "reel": "DgSQPvcpbBr"
     },
     "lgustavzon": {
-      "day": 19,
-      "reel": "DgpcdeUpXQN"
+      "day": 20,
+      "reel": "DgvfBidJW8y"
     },
     "mex.cathol.1929": {
       "day": 10,
@@ -162467,8 +162485,8 @@
       "reel": "DgVEwvHJskl"
     },
     "yunajawhy": {
-      "day": 19,
-      "reel": "DgpcdeUpXQN"
+      "day": 20,
+      "reel": "DgvfBidJW8y"
     },
     "andysenpa1": {
       "day": 12,
