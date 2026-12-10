@@ -7,6 +7,11 @@
     "date": "2026-12-11",
     "status": "open",
     "entrants": [
+      "hailee_1.2",
+      "emily_isthebest13",
+      "hayden_lilly3",
+      "evelxnam",
+      "ancsi_gr",
       "x.brookex0",
       "evelyncahill.f20",
       "nelly_12062016",
@@ -3227,7 +3232,8 @@
       "xoxokennedyyy",
       "your3_fav_rat",
       "glunkbbg",
-      "linda.goldgale"
+      "linda.goldgale",
+      "dustbnnii"
     ],
     "track": "To be announced in the Day 21 reel"
   },
@@ -163009,6 +163015,53 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "ancsi_gr",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2763,
+      "badge": "silver"
+    },
+    {
+      "handle": "evelxnam",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2764,
+      "badge": "silver"
+    },
+    {
+      "handle": "hayden_lilly3",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2765,
+      "badge": "silver"
+    },
+    {
+      "handle": "emily_isthebest13",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2766,
+      "badge": "silver"
+    },
+    {
+      "handle": "hailee_1.2",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "rank": 2767,
+      "badge": "silver"
+    },
+    {
+      "handle": "dustbnnii",
+      "joined": "2026-12-10",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
     }
   ],
   "sponsorSpots": [
@@ -163163,7 +163216,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-10T18:08:17Z",
+  "lastSync": "2026-12-10T23:11:42Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -164239,8 +164292,8 @@
       "reel": "DgOhtAep6Bn"
     },
     "just_a_grl_who_loves_horses": {
-      "day": 18,
-      "reel": "Dgm6Zq_poy6"
+      "day": 21,
+      "reel": "DgxKj02JA9-"
     },
     "arnav_equine": {
       "day": 5,
@@ -169379,6 +169432,14 @@
       "reel": "DgxKj02JA9-"
     },
     "whoevenknows_001": {
+      "day": 21,
+      "reel": "DgxKj02JA9-"
+    },
+    "dustbnnii": {
+      "day": 21,
+      "reel": "DgxKj02JA9-"
+    },
+    "ancsi_gr": {
       "day": 21,
       "reel": "DgxKj02JA9-"
     }
