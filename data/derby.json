@@ -7,6 +7,9 @@
     "date": "2026-12-11",
     "status": "open",
     "entrants": [
+      "mimmi6625",
+      "eiliseeei",
+      "_011theo",
       "wildstride.equine.imagery",
       "bruv.eee",
       "senkiu27",
@@ -163134,6 +163137,30 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "_011theo",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "rank": 2774,
+      "badge": "silver"
+    },
+    {
+      "handle": "eiliseeei",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "rank": 2775,
+      "badge": "silver"
+    },
+    {
+      "handle": "mimmi6625",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "rank": 2776,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -163288,7 +163315,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-11T13:11:59Z",
+  "lastSync": "2026-12-11T23:11:29Z",
   "claims": [
     {
       "handle": "olav.goa",
