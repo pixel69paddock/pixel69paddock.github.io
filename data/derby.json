@@ -7,6 +7,10 @@
     "date": "2026-12-11",
     "status": "open",
     "entrants": [
+      "senkiu27",
+      "emmaskauge26",
+      "emmaloooo_",
+      "gii0413",
       "hailee_1.2",
       "emily_isthebest13",
       "hayden_lilly3",
@@ -3233,7 +3237,9 @@
       "your3_fav_rat",
       "glunkbbg",
       "linda.goldgale",
-      "dustbnnii"
+      "dustbnnii",
+      "crimmys3n",
+      "oxyhodone_"
     ],
     "track": "To be announced in the Day 21 reel"
   },
@@ -163062,6 +163068,45 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "gii0413",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "rank": 2768,
+      "badge": "silver"
+    },
+    {
+      "handle": "emmaloooo_",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "rank": 2769,
+      "badge": "silver"
+    },
+    {
+      "handle": "emmaskauge26",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "rank": 2770,
+      "badge": "silver"
+    },
+    {
+      "handle": "senkiu27",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "rank": 2771,
+      "badge": "silver"
+    },
+    {
+      "handle": "oxyhodone_",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
     }
   ],
   "sponsorSpots": [
@@ -163216,7 +163261,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-10T23:11:42Z",
+  "lastSync": "2026-12-11T04:10:53Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -167288,8 +167333,8 @@
       "reel": "DgJexEsp3Ck"
     },
     "v1no_1906": {
-      "day": 19,
-      "reel": "DgpcdeUpXQN"
+      "day": 21,
+      "reel": "DgxKj02JA9-"
     },
     "radzbeta": {
       "day": 7,
@@ -168404,8 +168449,8 @@
       "reel": "DgRANACJ3AX"
     },
     "crimmys3n": {
-      "day": 16,
-      "reel": "DghkboqpfLK"
+      "day": 21,
+      "reel": "DgxKj02JA9-"
     },
     "jenthehen7": {
       "day": 12,
@@ -169440,6 +169485,14 @@
       "reel": "DgxKj02JA9-"
     },
     "ancsi_gr": {
+      "day": 21,
+      "reel": "DgxKj02JA9-"
+    },
+    "oxyhodone_": {
+      "day": 21,
+      "reel": "DgxKj02JA9-"
+    },
+    "senkiu27": {
       "day": 21,
       "reel": "DgxKj02JA9-"
     }
