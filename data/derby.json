@@ -7,6 +7,8 @@
     "date": "2026-12-11",
     "status": "open",
     "entrants": [
+      "wildstride.equine.imagery",
+      "bruv.eee",
       "senkiu27",
       "emmaskauge26",
       "emmaloooo_",
@@ -3239,7 +3241,8 @@
       "linda.goldgale",
       "dustbnnii",
       "crimmys3n",
-      "oxyhodone_"
+      "oxyhodone_",
+      "elnxv._"
     ],
     "track": "To be announced in the Day 21 reel"
   },
@@ -163107,6 +163110,29 @@
       "races": 0,
       "medals": [],
       "via": "comment"
+    },
+    {
+      "handle": "bruv.eee",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "rank": 2772,
+      "badge": "silver"
+    },
+    {
+      "handle": "wildstride.equine.imagery",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "rank": 2773,
+      "badge": "silver"
+    },
+    {
+      "handle": "elnxv._",
+      "joined": "2026-12-11",
+      "races": 0,
+      "medals": [],
+      "via": "comment"
     }
   ],
   "sponsorSpots": [
@@ -163261,7 +163287,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-11T04:10:53Z",
+  "lastSync": "2026-12-11T10:20:25Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -166557,8 +166583,8 @@
       "reel": "DgHvMispbq5"
     },
     "keiraa.white_7": {
-      "day": 16,
-      "reel": "DghkboqpfLK"
+      "day": 21,
+      "reel": "DgxKj02JA9-"
     },
     "6luehr": {
       "day": 7,
@@ -167661,8 +167687,8 @@
       "reel": "DgJexEsp3Ck"
     },
     "captain_muncher_21319": {
-      "day": 15,
-      "reel": "DgfBFGuJvW5"
+      "day": 21,
+      "reel": "DgxKj02JA9-"
     },
     "umair.arief": {
       "day": 8,
@@ -167749,8 +167775,8 @@
       "reel": "DgM1MMUJOla"
     },
     "marchelorrainedaily": {
-      "day": 20,
-      "reel": "DgrzZptJ4j2"
+      "day": 21,
+      "reel": "DgxKj02JA9-"
     },
     "x0.bloop_doop.0x": {
       "day": 8,
@@ -169493,6 +169519,10 @@
       "reel": "DgxKj02JA9-"
     },
     "senkiu27": {
+      "day": 21,
+      "reel": "DgxKj02JA9-"
+    },
+    "elnxv._": {
       "day": 21,
       "reel": "DgxKj02JA9-"
     }
