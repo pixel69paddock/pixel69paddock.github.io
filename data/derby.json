@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "account": "dailyderby_horse",
   "latestReel": "https://www.instagram.com/reel/DgxKj02JA9-/",
   "nextRace": {
@@ -7,6 +7,7 @@
     "date": "2026-12-11",
     "status": "open",
     "entrants": [
+      "leni_536_",
       "daktylka_eq",
       "seaisnotredoshi",
       "mimmi6625",
@@ -163179,6 +163180,14 @@
       "medals": [],
       "rank": 2778,
       "badge": "silver"
+    },
+    {
+      "handle": "leni_536_",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "rank": 2779,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -163333,7 +163342,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-12T09:11:38Z",
+  "lastSync": "2026-12-12T13:11:57Z",
   "claims": [
     {
       "handle": "olav.goa",
