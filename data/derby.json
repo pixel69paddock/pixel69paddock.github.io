@@ -7,6 +7,8 @@
     "date": "2026-12-13",
     "status": "open",
     "entrants": [
+      "__molly_wa_xx",
+      "dodge_th1s",
       "colmillo_art",
       "rotom0479",
       "curren_chan_glazer",
@@ -3298,7 +3300,9 @@
       "vodkathehorse",
       "vonnie_jay7",
       "vxmpire04",
-      "will_epico"
+      "will_epico",
+      "jrodri.eq",
+      "maliaha95"
     ],
     "track": "To be announced in the Day 22 reel"
   },
@@ -155067,7 +155071,8 @@
       "joined": "2026-11-23",
       "races": 2,
       "medals": [],
-      "via": "comment"
+      "rank": 2799,
+      "badge": "silver"
     },
     {
       "handle": "_m0r0s1s_",
@@ -170528,6 +170533,28 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "dodge_th1s",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "rank": 2798,
+      "badge": "silver"
+    },
+    {
+      "handle": "jrodri.eq",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "maliaha95",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -170682,7 +170709,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-12T18:15:43Z",
+  "lastSync": "2026-12-12T23:15:29Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -175082,8 +175109,8 @@
       "reel": "DgJexEsp3Ck"
     },
     "captain_muncher_21319": {
-      "day": 21,
-      "reel": "DgxKj02JA9-"
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
     },
     "umair.arief": {
       "day": 8,
@@ -176494,8 +176521,8 @@
       "reel": "Dgm6Zq_poy6"
     },
     "thenightjay_": {
-      "day": 19,
-      "reel": "DgpcdeUpXQN"
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
     },
     "ice15464": {
       "day": 21,
@@ -177094,6 +177121,14 @@
       "reel": "Dg2YWH6p6MO"
     },
     "ninen_iin": {
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
+    },
+    "maliaha95": {
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
+    },
+    "jrodri.eq": {
       "day": 22,
       "reel": "Dg2YWH6p6MO"
     }
