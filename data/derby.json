@@ -7,6 +7,7 @@
     "date": "2026-12-11",
     "status": "open",
     "entrants": [
+      "seaisnotredoshi",
       "mimmi6625",
       "eiliseeei",
       "_011theo",
@@ -163161,6 +163162,14 @@
       "medals": [],
       "rank": 2776,
       "badge": "silver"
+    },
+    {
+      "handle": "seaisnotredoshi",
+      "joined": "2026-12-12",
+      "races": 0,
+      "medals": [],
+      "rank": 2777,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -163315,7 +163324,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-11T23:11:29Z",
+  "lastSync": "2026-12-12T04:10:35Z",
   "claims": [
     {
       "handle": "olav.goa",
