@@ -7,6 +7,8 @@
     "date": "2026-12-14",
     "status": "open",
     "entrants": [
+      "avery_rose_stroh",
+      "s4sha_thegreat",
       "noodlehead1129",
       "hamish2890",
       "pochadzam_zlesa",
@@ -3245,7 +3247,6 @@
       "johann_seyffert0528",
       "kyleighhatesppl",
       "jellyfish.2152411",
-      "meowtrescu",
       "ally_tulips",
       "dabi12121",
       "deylaygaybay",
@@ -3268,13 +3269,6 @@
       "wan_mm_w",
       "xoxokennedyyy",
       "your3_fav_rat",
-      "glunkbbg",
-      "linda.goldgale",
-      "dustbnnii",
-      "crimmys3n",
-      "oxyhodone_",
-      "elnxv._",
-      "papaber0811",
       "143lyynnn",
       "26_03.cw",
       "arthurds07",
@@ -3312,7 +3306,8 @@
       "madelyns.life",
       "jaynie_photography",
       "pom_pom_palms",
-      "shokun.mlyz"
+      "shokun.mlyz",
+      "dam_davan"
     ],
     "track": "To be announced in the Day 23 reel"
   },
@@ -177636,6 +177631,29 @@
       "races": 1,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "s4sha_thegreat",
+      "joined": "2026-12-14",
+      "races": 0,
+      "medals": [],
+      "rank": 2806,
+      "badge": "silver"
+    },
+    {
+      "handle": "avery_rose_stroh",
+      "joined": "2026-12-14",
+      "races": 0,
+      "medals": [],
+      "rank": 2807,
+      "badge": "silver"
+    },
+    {
+      "handle": "dam_davan",
+      "joined": "2026-12-14",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -177790,7 +177808,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-13T10:55:00Z",
+  "lastSync": "2026-12-13T13:11:05Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -184234,6 +184252,10 @@
       "reel": "Dg2YWH6p6MO"
     },
     "shokun.mlyz": {
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
+    },
+    "dam_davan": {
       "day": 22,
       "reel": "Dg2YWH6p6MO"
     }
