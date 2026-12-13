@@ -7,6 +7,10 @@
     "date": "2026-12-14",
     "status": "open",
     "entrants": [
+      "bails43ver",
+      "kenzie_cooper_59",
+      "rowangaskill",
+      "hanna.cine7",
       "avery_rose_stroh",
       "s4sha_thegreat",
       "noodlehead1129",
@@ -177654,6 +177658,38 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "hanna.cine7",
+      "joined": "2026-12-14",
+      "races": 0,
+      "medals": [],
+      "rank": 2808,
+      "badge": "silver"
+    },
+    {
+      "handle": "rowangaskill",
+      "joined": "2026-12-14",
+      "races": 0,
+      "medals": [],
+      "rank": 2809,
+      "badge": "silver"
+    },
+    {
+      "handle": "kenzie_cooper_59",
+      "joined": "2026-12-14",
+      "races": 0,
+      "medals": [],
+      "rank": 2810,
+      "badge": "silver"
+    },
+    {
+      "handle": "bails43ver",
+      "joined": "2026-12-14",
+      "races": 0,
+      "medals": [],
+      "rank": 2811,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -177808,7 +177844,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-13T13:11:05Z",
+  "lastSync": "2026-12-13T18:14:59Z",
   "claims": [
     {
       "handle": "olav.goa",
