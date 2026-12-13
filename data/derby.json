@@ -7,6 +7,9 @@
     "date": "2026-12-13",
     "status": "open",
     "entrants": [
+      "samimacknight",
+      "lala_daponies",
+      "evelina.the.fame",
       "__molly_wa_xx",
       "dodge_th1s",
       "colmillo_art",
@@ -3302,7 +3305,9 @@
       "vxmpire04",
       "will_epico",
       "jrodri.eq",
-      "maliaha95"
+      "maliaha95",
+      "hamster.livet",
+      "madelyns.life"
     ],
     "track": "To be announced in the Day 22 reel"
   },
@@ -170555,6 +170560,44 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "evelina.the.fame",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "rank": 2800,
+      "badge": "silver"
+    },
+    {
+      "handle": "lala_daponies",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "rank": 2801,
+      "badge": "silver"
+    },
+    {
+      "handle": "samimacknight",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "rank": 2802,
+      "badge": "silver"
+    },
+    {
+      "handle": "hamster.livet",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "madelyns.life",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -170709,7 +170752,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-12T23:15:29Z",
+  "lastSync": "2026-12-13T04:11:38Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -175869,8 +175912,8 @@
       "reel": "DgVEwvHJskl"
     },
     "joseggutierrez8.jgg1": {
-      "day": 21,
-      "reel": "DgvfBidJW8y"
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
     },
     "screen.names.suck": {
       "day": 11,
@@ -177129,6 +177172,14 @@
       "reel": "Dg2YWH6p6MO"
     },
     "jrodri.eq": {
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
+    },
+    "madelyns.life": {
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
+    },
+    "hamster.livet": {
       "day": 22,
       "reel": "Dg2YWH6p6MO"
     }
