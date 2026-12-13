@@ -7,6 +7,7 @@
     "date": "2026-12-14",
     "status": "open",
     "entrants": [
+      "da1sybloom",
       "bails43ver",
       "kenzie_cooper_59",
       "rowangaskill",
@@ -177690,6 +177691,14 @@
       "medals": [],
       "rank": 2811,
       "badge": "silver"
+    },
+    {
+      "handle": "da1sybloom",
+      "joined": "2026-12-14",
+      "races": 0,
+      "medals": [],
+      "rank": 2812,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -177844,7 +177853,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-13T18:14:59Z",
+  "lastSync": "2026-12-13T23:11:33Z",
   "claims": [
     {
       "handle": "olav.goa",
