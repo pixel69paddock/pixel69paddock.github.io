@@ -7,6 +7,9 @@
     "date": "2026-12-13",
     "status": "open",
     "entrants": [
+      "noodlehead1129",
+      "hamish2890",
+      "pochadzam_zlesa",
       "samimacknight",
       "lala_daponies",
       "evelina.the.fame",
@@ -2968,7 +2971,6 @@
       "_isabellav_43",
       "firetiger409",
       "loxi_475",
-      "hamish2890",
       "sophiam.rosario",
       "brody_caffee",
       "emme.eq.dressage",
@@ -3307,7 +3309,8 @@
       "jrodri.eq",
       "maliaha95",
       "hamster.livet",
-      "madelyns.life"
+      "madelyns.life",
+      "jaynie_photography"
     ],
     "track": "To be announced in the Day 22 reel"
   },
@@ -147586,7 +147589,8 @@
       "joined": "2026-11-23",
       "races": 9,
       "medals": [],
-      "via": "like"
+      "rank": 2804,
+      "badge": "silver"
     },
     {
       "handle": "sophiam.rosario",
@@ -170598,6 +170602,29 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "pochadzam_zlesa",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "rank": 2803,
+      "badge": "silver"
+    },
+    {
+      "handle": "noodlehead1129",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "rank": 2805,
+      "badge": "silver"
+    },
+    {
+      "handle": "jaynie_photography",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -170752,7 +170779,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-13T04:11:38Z",
+  "lastSync": "2026-12-13T09:10:52Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -177180,6 +177207,10 @@
       "reel": "Dg2YWH6p6MO"
     },
     "hamster.livet": {
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
+    },
+    "jaynie_photography": {
       "day": 22,
       "reel": "Dg2YWH6p6MO"
     }
