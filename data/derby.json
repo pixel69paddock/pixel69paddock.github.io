@@ -3310,7 +3310,9 @@
       "maliaha95",
       "hamster.livet",
       "madelyns.life",
-      "jaynie_photography"
+      "jaynie_photography",
+      "pom_pom_palms",
+      "shokun.mlyz"
     ],
     "track": "To be announced in the Day 22 reel"
   },
@@ -170625,6 +170627,20 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "pom_pom_palms",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "shokun.mlyz",
+      "joined": "2026-12-13",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -170779,7 +170795,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-13T09:10:52Z",
+  "lastSync": "2026-12-13T10:55:00Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -175391,8 +175407,8 @@
       "reel": "DgpcdeUpXQN"
     },
     "ellaisntsmella": {
-      "day": 21,
-      "reel": "DgvfBidJW8y"
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
     },
     "aarron_thompson": {
       "day": 8,
@@ -175907,8 +175923,8 @@
       "reel": "DgSQPvcpbBr"
     },
     "claesux": {
-      "day": 11,
-      "reel": "DgVEwvHJskl"
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
     },
     "anthony_hufflepuff06": {
       "day": 10,
@@ -177211,6 +177227,18 @@
       "reel": "Dg2YWH6p6MO"
     },
     "jaynie_photography": {
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
+    },
+    "hamish2890": {
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
+    },
+    "pom_pom_palms": {
+      "day": 22,
+      "reel": "Dg2YWH6p6MO"
+    },
+    "shokun.mlyz": {
       "day": 22,
       "reel": "Dg2YWH6p6MO"
     }
