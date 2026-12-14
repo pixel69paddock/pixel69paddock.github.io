@@ -7,6 +7,9 @@
     "date": "2026-12-14",
     "status": "open",
     "entrants": [
+      "kaidengraham33",
+      "aria_e_b",
+      "kaylab2030",
       "decendeathh",
       "tays.delulu",
       "kingbima_",
@@ -177828,6 +177831,30 @@
       "medals": [],
       "rank": 2828,
       "badge": "silver"
+    },
+    {
+      "handle": "kaylab2030",
+      "joined": "2026-12-15",
+      "races": 0,
+      "medals": [],
+      "rank": 2829,
+      "badge": "silver"
+    },
+    {
+      "handle": "aria_e_b",
+      "joined": "2026-12-15",
+      "races": 0,
+      "medals": [],
+      "rank": 2830,
+      "badge": "silver"
+    },
+    {
+      "handle": "kaidengraham33",
+      "joined": "2026-12-15",
+      "races": 0,
+      "medals": [],
+      "rank": 2831,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -177982,7 +178009,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-14T18:12:29Z",
+  "lastSync": "2026-12-14T23:12:38Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -184598,6 +184625,10 @@
       "reel": "Dg6GIt5JCnF"
     },
     "thsevra_____": {
+      "day": 23,
+      "reel": "Dg6GIt5JCnF"
+    },
+    "kaidengraham33": {
       "day": 23,
       "reel": "Dg6GIt5JCnF"
     }
