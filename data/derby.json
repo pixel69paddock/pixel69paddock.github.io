@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "account": "dailyderby_horse",
   "latestReel": "https://www.instagram.com/reel/Dg6GIt5JCnF/",
   "nextRace": {
@@ -7,6 +7,8 @@
     "date": "2026-12-14",
     "status": "open",
     "entrants": [
+      "kingbima_",
+      "ezrii_lizzyy",
       "petreynora",
       "turtle_lover90000",
       "anxious.fridge",
@@ -3356,7 +3358,8 @@
       "t1or__",
       "theonly_bige",
       "i.cant.stop.gambling",
-      "kayms3_3"
+      "kayms3_3",
+      "thsevra_____"
     ],
     "track": "To be announced in the Day 23 reel"
   },
@@ -177784,6 +177787,29 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "ezrii_lizzyy",
+      "joined": "2026-12-15",
+      "races": 0,
+      "medals": [],
+      "rank": 2825,
+      "badge": "silver"
+    },
+    {
+      "handle": "kingbima_",
+      "joined": "2026-12-15",
+      "races": 0,
+      "medals": [],
+      "rank": 2826,
+      "badge": "silver"
+    },
+    {
+      "handle": "thsevra_____",
+      "joined": "2026-12-15",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -177938,7 +177964,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-14T09:12:48Z",
+  "lastSync": "2026-12-14T13:11:37Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -181026,8 +181052,8 @@
       "reel": "DgM1MMUJOla"
     },
     "star.xjuls": {
-      "day": 21,
-      "reel": "DgvfBidJW8y"
+      "day": 23,
+      "reel": "Dg6GIt5JCnF"
     },
     "whiteleyjordyn": {
       "day": 6,
@@ -184546,6 +184572,14 @@
       "reel": "Dg6GIt5JCnF"
     },
     "i.cant.stop.gambling": {
+      "day": 23,
+      "reel": "Dg6GIt5JCnF"
+    },
+    "kingbima_": {
+      "day": 23,
+      "reel": "Dg6GIt5JCnF"
+    },
+    "thsevra_____": {
       "day": 23,
       "reel": "Dg6GIt5JCnF"
     }
