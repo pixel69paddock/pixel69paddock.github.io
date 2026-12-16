@@ -7,6 +7,7 @@
     "date": "2026-12-16",
     "status": "open",
     "entrants": [
+      "redwingedbirb",
       "augustdillaboughxo",
       "jayden_mullan19",
       "benhiggins224",
@@ -187262,6 +187263,14 @@
       "medals": [],
       "rank": 2847,
       "badge": "silver"
+    },
+    {
+      "handle": "redwingedbirb",
+      "joined": "2026-12-16",
+      "races": 0,
+      "medals": [],
+      "rank": 2848,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -187416,7 +187425,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-16T04:05:28Z",
+  "lastSync": "2026-12-16T09:05:04Z",
   "claims": [
     {
       "handle": "olav.goa",
