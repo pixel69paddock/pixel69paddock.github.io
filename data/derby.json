@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "account": "dailyderby_horse",
   "latestReel": "https://www.instagram.com/reel/Dg98Z1lJbGl/",
   "nextRace": {
@@ -7,6 +7,8 @@
     "date": "2026-12-16",
     "status": "open",
     "entrants": [
+      "karthik.reddy.23",
+      "honza_novotnyyyyyyy",
       "redwingedbirb",
       "augustdillaboughxo",
       "jayden_mullan19",
@@ -187271,6 +187273,22 @@
       "medals": [],
       "rank": 2848,
       "badge": "silver"
+    },
+    {
+      "handle": "honza_novotnyyyyyyy",
+      "joined": "2026-12-17",
+      "races": 0,
+      "medals": [],
+      "rank": 2849,
+      "badge": "silver"
+    },
+    {
+      "handle": "karthik.reddy.23",
+      "joined": "2026-12-17",
+      "races": 0,
+      "medals": [],
+      "rank": 2850,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -187425,7 +187443,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-16T09:05:04Z",
+  "lastSync": "2026-12-16T13:05:49Z",
   "claims": [
     {
       "handle": "olav.goa",
