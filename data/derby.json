@@ -7,6 +7,8 @@
     "date": "2026-12-16",
     "status": "open",
     "entrants": [
+      "augustdillaboughxo",
+      "jayden_mullan19",
       "benhiggins224",
       "madelineoliviaeq",
       "your_local_elotero",
@@ -187244,6 +187246,22 @@
       "medals": [],
       "rank": 2845,
       "badge": "silver"
+    },
+    {
+      "handle": "jayden_mullan19",
+      "joined": "2026-12-16",
+      "races": 0,
+      "medals": [],
+      "rank": 2846,
+      "badge": "silver"
+    },
+    {
+      "handle": "augustdillaboughxo",
+      "joined": "2026-12-16",
+      "races": 0,
+      "medals": [],
+      "rank": 2847,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -187398,7 +187416,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-15T23:06:03Z",
+  "lastSync": "2026-12-16T04:05:28Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -188978,8 +188996,8 @@
       "reel": "DgB079spXvZ"
     },
     "himc__": {
-      "day": 23,
-      "reel": "Dg6GIt5JCnF"
+      "day": 24,
+      "reel": "Dg98Z1lJbGl"
     },
     "austlexian_coolio20": {
       "day": 4,
@@ -194070,6 +194088,10 @@
       "reel": "Dg98Z1lJbGl"
     },
     "jdm.m.m.l.l": {
+      "day": 24,
+      "reel": "Dg98Z1lJbGl"
+    },
+    "cat_concentrating": {
       "day": 24,
       "reel": "Dg98Z1lJbGl"
     }
