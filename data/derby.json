@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "account": "dailyderby_horse",
   "latestReel": "https://www.instagram.com/reel/Dg98Z1lJbGl/",
   "nextRace": {
@@ -7,6 +7,7 @@
     "date": "2026-12-16",
     "status": "open",
     "entrants": [
+      "smulanhast",
       "cassiispokes",
       "ljelicich",
       "szerelmedd_",
@@ -187316,6 +187317,14 @@
       "medals": [],
       "rank": 2853,
       "badge": "silver"
+    },
+    {
+      "handle": "smulanhast",
+      "joined": "2026-12-18",
+      "races": 0,
+      "medals": [],
+      "rank": 2854,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -187470,7 +187479,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-17T09:05:05Z",
+  "lastSync": "2026-12-17T13:05:22Z",
   "claims": [
     {
       "handle": "olav.goa",
