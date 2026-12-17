@@ -7,6 +7,7 @@
     "date": "2026-12-16",
     "status": "open",
     "entrants": [
+      "cassiispokes",
       "ljelicich",
       "szerelmedd_",
       "karthik.reddy.23",
@@ -187307,6 +187308,14 @@
       "medals": [],
       "rank": 2852,
       "badge": "silver"
+    },
+    {
+      "handle": "cassiispokes",
+      "joined": "2026-12-17",
+      "races": 0,
+      "medals": [],
+      "rank": 2853,
+      "badge": "silver"
     }
   ],
   "sponsorSpots": [
@@ -187461,7 +187470,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-16T23:05:27Z",
+  "lastSync": "2026-12-17T04:05:12Z",
   "claims": [
     {
       "handle": "olav.goa",
