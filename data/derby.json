@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "account": "dailyderby_horse",
   "latestReel": "https://www.instagram.com/reel/DhFQk2hJKhX/",
   "nextRace": {
@@ -7,6 +7,8 @@
     "date": "2026-12-19",
     "status": "open",
     "entrants": [
+      "wxlzq_o",
+      "maartiin_jm10",
       "smulanhast",
       "cassiispokes",
       "ljelicich",
@@ -3397,7 +3399,14 @@
       "chevytuffacc",
       "waylonjzeller",
       "verufocus07",
-      "pearbey"
+      "pearbey",
+      "8love.bug8",
+      "_prathmeshpardeshi",
+      "emilylima1214",
+      "fly.himm",
+      "jake.laneee",
+      "jimuelpc",
+      "nathan.oliveira77"
     ],
     "track": "To be announced in the Day 25 reel"
   },
@@ -195425,6 +195434,71 @@
       "races": 0,
       "medals": [],
       "via": "like"
+    },
+    {
+      "handle": "maartiin_jm10",
+      "joined": "2026-12-19",
+      "races": 0,
+      "medals": [],
+      "rank": 2855,
+      "badge": "silver"
+    },
+    {
+      "handle": "wxlzq_o",
+      "joined": "2026-12-19",
+      "races": 0,
+      "medals": [],
+      "rank": 2856,
+      "badge": "silver"
+    },
+    {
+      "handle": "8love.bug8",
+      "joined": "2026-12-19",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "_prathmeshpardeshi",
+      "joined": "2026-12-19",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "emilylima1214",
+      "joined": "2026-12-19",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "fly.himm",
+      "joined": "2026-12-19",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "jake.laneee",
+      "joined": "2026-12-19",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "jimuelpc",
+      "joined": "2026-12-19",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "nathan.oliveira77",
+      "joined": "2026-12-19",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -195579,7 +195653,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-18T09:06:03Z",
+  "lastSync": "2026-12-18T13:08:51Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -196667,8 +196741,8 @@
       "reel": "DgEj46qJi0L"
     },
     "iblamerodrix": {
-      "day": 24,
-      "reel": "Dg98Z1lJbGl"
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
     },
     "yanniss_wk": {
       "day": 24,
@@ -198427,8 +198501,8 @@
       "reel": "DgB079spXvZ"
     },
     "aliyaemiller": {
-      "day": 24,
-      "reel": "Dg98Z1lJbGl"
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
     },
     "amaliemalosova": {
       "day": 5,
@@ -202279,6 +202353,46 @@
       "reel": "DhFQk2hJKhX"
     },
     "abdullatifalwohaib": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "wxlzq_o": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "jake.laneee": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "_prathmeshpardeshi": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "nathan.oliveira77": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "8love.bug8": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "maartiin_jm10": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "xm_.uzer": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "jimuelpc": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "emilylima1214": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "fly.himm": {
       "day": 25,
       "reel": "DhFQk2hJKhX"
     }
