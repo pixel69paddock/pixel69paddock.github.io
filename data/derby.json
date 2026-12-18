@@ -3361,8 +3361,6 @@
       "arabella_beulah2",
       "autism_lord88",
       "blakeh_yyc",
-      "colubridenjoyer",
-      "conge_hank",
       "decoy240987",
       "dticherry",
       "eveshtein",
@@ -3382,7 +3380,6 @@
       "s.e.e.t.h.e",
       "snak3b0i101",
       "suzei_yy",
-      "t1or__",
       "theonly_bige",
       "i.cant.stop.gambling",
       "kayms3_3",
@@ -3395,7 +3392,12 @@
       "leo826759",
       "localissue____",
       "nightsky_meh",
-      "waylonutt"
+      "waylonutt",
+      "stx_ramirezzzz",
+      "chevytuffacc",
+      "waylonjzeller",
+      "verufocus07",
+      "pearbey"
     ],
     "track": "To be announced in the Day 25 reel"
   },
@@ -195388,6 +195390,41 @@
       "medals": [],
       "rank": 2854,
       "badge": "silver"
+    },
+    {
+      "handle": "chevytuffacc",
+      "joined": "2026-12-18",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "pearbey",
+      "joined": "2026-12-18",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "stx_ramirezzzz",
+      "joined": "2026-12-18",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "verufocus07",
+      "joined": "2026-12-18",
+      "races": 0,
+      "medals": [],
+      "via": "like"
+    },
+    {
+      "handle": "waylonjzeller",
+      "joined": "2026-12-18",
+      "races": 0,
+      "medals": [],
+      "via": "like"
     }
   ],
   "sponsorSpots": [
@@ -195542,7 +195579,7 @@
     }
   ],
   "syncEveryMin": 60,
-  "lastSync": "2026-12-18T04:05:30Z",
+  "lastSync": "2026-12-18T09:06:03Z",
   "claims": [
     {
       "handle": "olav.goa",
@@ -197122,8 +197159,8 @@
       "reel": "DgB079spXvZ"
     },
     "himc__": {
-      "day": 24,
-      "reel": "Dg98Z1lJbGl"
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
     },
     "austlexian_coolio20": {
       "day": 4,
@@ -197846,8 +197883,8 @@
       "reel": "DgCpWRkJ0J5"
     },
     "_dorothy_0907": {
-      "day": 21,
-      "reel": "DgxKj02JA9-"
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
     },
     "josie_barrett1": {
       "day": 5,
@@ -198034,8 +198071,8 @@
       "reel": "DgEj46qJi0L"
     },
     "balci_17l": {
-      "day": 20,
-      "reel": "DgrzZptJ4j2"
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
     },
     "rkid.sophie": {
       "day": 5,
@@ -199002,8 +199039,8 @@
       "reel": "DgHvMispbq5"
     },
     "dylanfromm08": {
-      "day": 23,
-      "reel": "Dg6GIt5JCnF"
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
     },
     "elo.barnabas": {
       "day": 7,
@@ -199318,8 +199355,8 @@
       "reel": "DgHvMispbq5"
     },
     "ae_apples": {
-      "day": 24,
-      "reel": "Dg98Z1lJbGl"
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
     },
     "laner_sullivan": {
       "day": 7,
@@ -200702,8 +200739,8 @@
       "reel": "DgVEwvHJskl"
     },
     "joseggutierrez8.jgg1": {
-      "day": 24,
-      "reel": "Dg98Z1lJbGl"
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
     },
     "screen.names.suck": {
       "day": 11,
@@ -202102,8 +202139,8 @@
       "reel": "Dg6GIt5JCnF"
     },
     "emily_isthebest13": {
-      "day": 23,
-      "reel": "Dg6GIt5JCnF"
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
     },
     "iamthehert": {
       "day": 23,
@@ -202220,6 +202257,30 @@
     "cat_concentrating": {
       "day": 24,
       "reel": "Dg98Z1lJbGl"
+    },
+    "waylonjzeller": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "verufocus07": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "stx_ramirezzzz": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "chevytuffacc": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "pearbey": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
+    },
+    "abdullatifalwohaib": {
+      "day": 25,
+      "reel": "DhFQk2hJKhX"
     }
   },
   "sponsorInfo": {
