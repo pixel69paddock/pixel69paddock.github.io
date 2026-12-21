@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Daily Derby · The Pixel Paddock</title>
-<meta name="description" content="A pixel horse race every day on Instagram. Like the latest reel or follow, and a horse runs with your @name on it. Find your horse, see the rankings and the Hall of Fame.">
+<meta name="description" content="A pixel horse race every day on Instagram. Follow, and a horse runs with your @name on it. Find your horse, see the rankings and the Hall of Fame.">
 <meta property="og:title" content="Daily Derby · The Pixel Paddock">
 <meta property="og:description" content="Your name. Your horse. A race every day.">
 <meta property="og:type" content="website">
@@ -773,7 +773,7 @@
 <footer>
   <div class="wrap">
     <p><b style="color:var(--ink)">Daily Derby · The Pixel Paddock</b> · a fan-made game on Instagram. Free to play and not a betting service: nothing can be wagered, and shop items are cosmetic only. <a href="terms.html">Shop terms &amp; refunds</a>.</p>
-    <p>Liking a reel or following means your @handle can appear on a horse. Want it removed? DM <a href="https://ig.me/m/dailyderby_horse" target="_blank" rel="noopener">@dailyderby_horse</a> and it's gone.</p>
+    <p>Following means your @handle can appear on a horse. Want it removed? DM <a href="https://ig.me/m/dailyderby_horse" target="_blank" rel="noopener">@dailyderby_horse</a> and it's gone.</p>
     <p id="updated"></p>
   </div>
 </footer>
@@ -944,10 +944,10 @@
     let look = h && validLook(h.look) ? h.look : null, msg;
     if (look && (!want || want === look)) msg = `<b style="color:#7dff9c">Locked in: @${esc(me)} wears HORSE ${esc(look)}.</b> It runs in this look from the next race.`;
     else if (saved.done && saved.handle === me && want === saved.code) { look = want; msg = `<b style="color:var(--gold)">Done! You're wearing HORSE ${esc(want)} (pending).</b> It shows on this device now; everyone else sees it once we confirm your comment, next check ${when}.`; }
-    else if (claim && claim.look === want && claim.status === "waiting") { look = want; msg = `<b style="color:var(--gold)">We saw your HORSE ${esc(want)} comment.</b> Like any of our reels or follow to lock it in.`; }
+    else if (claim && claim.look === want && claim.status === "waiting") { look = want; msg = `<b style="color:var(--gold)">We saw your HORSE ${esc(want)} comment.</b> Follow @dailyderby_horse to lock it in.`; }
     else if (want) { look = want; msg = LIVE.live ? `<b style="color:var(--gold)">We haven't seen HORSE ${esc(want)} from @${esc(me)} yet.</b> Comment it on any of our reels, then tap Check my horse.` : `<b style="color:var(--gold)">Not synced yet: HORSE ${esc(want)}.</b> Comment it on any of our reels if you haven't. It locks in at the next sync.`; }
     else if (h) msg = `@${esc(me)} hasn't claimed a look yet. Build one above, then comment its code.`;
-    else msg = `No horse for @${esc(me)} yet. Like a reel or follow to join, then claim a look.`;
+    else msg = `No horse for @${esc(me)} yet. Follow to join, then claim a look.`;
     box.innerHTML = `${spriteTag(look || (h ? lookFor(h.handle) : "1111"), 84)}<div class="txt">${msg}<small>${synced}</small></div>`;
     box.classList.add("show");
   }
@@ -1280,7 +1280,7 @@
       if (!h) {
         out.innerHTML = isIn
           ? `<div class="empty"><strong>@${esc(q)} is locked in for Day ${D.nextRace.day}.</strong> Your horse makes its debut in the next race. Good luck!</div>`
-          : `<div class="empty"><strong>No horse for @${esc(q)} yet.</strong> <a href="${esc(D.latestReel || "https://www.instagram.com/" + IG + "/")}" target="_blank" rel="noopener">Like the latest reel</a> or <a href="https://www.instagram.com/${IG}/" target="_blank" rel="noopener">follow @${IG}</a> to get your horse in the next race. New horses are added every few hours, so check back later if you've just joined.</div>`;
+          : `<div class="empty"><strong>No horse for @${esc(q)} yet.</strong> <a href="https://www.instagram.com/${IG}/" target="_blank" rel="noopener">Follow @${IG}</a> to get your horse in the next race. New horses are added every few hours, so check back later if you've just joined.</div>`;
         return;
       }
       const s = stats(h);
@@ -1331,7 +1331,7 @@
       const mb = $("#boardMoreBtn");
       if (mb) mb.addEventListener("click", () => { boardLimit += 100; board(mode); });
       if (q && !rows.length) {
-        $("#board").innerHTML = `<div class="empty"><strong>No horse matches "${esc(q)}".</strong> New horses join after their first race. Like a reel or follow to get one.</div>`;
+        $("#board").innerHTML = `<div class="empty"><strong>No horse matches "${esc(q)}".</strong> New horses join after their first race. Follow to get one.</div>`;
         return;
       }
       if (!rows.length) {
