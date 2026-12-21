@@ -886,7 +886,7 @@
     return { gold: m.filter(x => x.place === 1).length, silver: m.filter(x => x.place === 2).length, bronze: m.filter(x => x.place === 3).length, races: h.races || 0, points: POINTS[norm(h.handle)] || 0 };
   }
 
-  const getJSON = u => fetch(u + (u.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const getJSON = u => fetch(u + (u.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(x => (x && Array.isArray(x.horses) ? (x.horses = x.horses.filter(h => !h.hidden), x) : x));   // hide horses of people not following right now
   let OWNER = {}, LIVE = null, redrawBuilder = () => {};
   const ownersOf = D => {
     const o = {};

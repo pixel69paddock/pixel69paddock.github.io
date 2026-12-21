@@ -234,7 +234,7 @@
   const lookFor = h => { let x = 0; for (const c of norm(h)) x = (x * 31 + c.charCodeAt(0)) >>> 0; let o = ""; for (let i = 0; i < 4; i++) { o += (x % 4) + 1; x = Math.floor(x / 4); } return o; };
   const toast = m => { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), 3400); };
   const P = new URLSearchParams(location.search);
-  const getJSON = u => fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const getJSON = u => fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(x => (x && Array.isArray(x.horses) ? (x.horses = x.horses.filter(h => !h.hidden), x) : x));
   const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 
   const [D, L] = await Promise.all([getJSON("data/derby.json"), getJSON("data/looks.json").catch(() => null)]);
