@@ -688,6 +688,15 @@ export function mount(el, opts = {}) {
     const sign = !!(st && (st.premium || []).includes("neon-sign"));
     s.neon.visible = sign;
     if (sign && s.neonFor !== st.handle) { paintNeon(s.neonC, "@" + st.handle); s.neonT.needsUpdate = true; s.neonFor = st.handle; }
+    // Christmas Special star floats over the horse (top 3 only)
+    if (st && st.xmas && !s.xstar) {
+      const c = document.createElement("canvas"); c.width = c.height = 11; const x = c.getContext("2d");
+      [".....y.....", ".....y.....", "....yyy....", "....ywy....", "yyyywwwyyyy", ".yyywwwyyy.", "..yyywyyy..", "..yyyyyyy..", "..yyy.yyy..", ".yyy...yyy.", ".y.......y."].forEach((r, j) => [...r].forEach((ch, i) => { if (ch !== ".") { x.fillStyle = ch === "w" ? "#fff3b0" : "#ffd23f"; x.fillRect(i, j, 1, 1); } }));
+      const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.NearestFilter;
+      s.xstar = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, toneMapped: false, transparent: true, alphaTest: 0.5 }));
+      s.xstar.scale.set(1.1, 1.1, 1); s.xstar.position.set(0, 6.1, 0.6); s.g.add(s.xstar);
+    }
+    if (s.xstar) s.xstar.visible = !!(st && st.xmas);
     s.next = !st && opts.getStall && opts.getStall(k - 1) && !opts.getStall(k);
     if (paint) { paintPlate(s.plateC, k, st, tier, { next: s.next }); s.plateT.needsUpdate = true; plateBusy.delete(s); }
     else plateBusy.add(s);

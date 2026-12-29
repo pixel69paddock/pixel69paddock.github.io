@@ -405,6 +405,13 @@
   tr.me td{background:rgba(58,214,255,.12)}
   .who .nm{display:flex;flex-direction:column;min-width:0;line-height:1.25}
   .bdg{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 4px 0 -2px;border:1px solid #000}.bdg.gold{background:var(--gold)}.bdg.silver{background:var(--silver)}.bdg.bronze{background:var(--bronze)}
+  /* Christmas Special star: worn by the top 3 of the special race (data/specials.json), never part of the standings */
+  .xstar{display:inline-block;flex:none;width:16px;height:16px;margin:0 4px 0 0;vertical-align:-3px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 11 11' shape-rendering='crispEdges'%3E%3Cpath fill='%23120b1e' d='M4 0h3v3h4v3h-1v1h-1v1h1v3h-4v-1h-1v1h-4v-3h1v-1h-1v-1h-1v-3h4z'/%3E%3Cpath fill='%23ffd23f' d='M5 1h1v3h4v1h-1v1h-1v1h1v3h-2v-1h-3v1h-2v-3h1v-1h-1v-1h-1v-1h4z'/%3E%3Cpath fill='%23fff3b0' d='M5 3h1v2h1v1h-3v-1h1z'/%3E%3C/svg%3E") center/contain no-repeat}
+  .xwrap{position:relative;display:inline-block;line-height:0}.xwrap .xstar{position:absolute;left:31%;top:33%;width:26%;height:auto;aspect-ratio:1;margin:0}
+  .sb .xwrap{display:block;width:40px;margin:6px auto 0}.sb .xwrap svg{margin:0}
+  .race.special{border-color:#8a6510;background:linear-gradient(120deg,rgba(47,122,67,.22),rgba(190,40,60,.18)),var(--panel)}
+  .race.special .day{border-color:var(--gold);color:var(--gold)}
+  .chip.xmas{color:var(--gold);border-color:#8a6510}
   .who .nm b{font-family:var(--px);font-size:11px;color:var(--gold);letter-spacing:.02em}
   .who .nm small{color:var(--muted);font-size:13px}
   .name-field{margin-top:10px}
@@ -859,7 +866,12 @@
   // Horse names (owner 2026-11-22): comment "HORSE 3233 Slow Dancer"; the hourly sync copies the name to horses[].name
   const cleanName = s => String(s || "").replace(/[^\p{L}\p{N} '.\-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 18);
   const horseName = h => { const sv = savedHorse(); return (sv.done && sv.handle === norm(h.handle) && sv.name) ? sv.name : (h.name || ""); };
-  const badge = h => h.badge ? `<i class="bdg ${h.badge}" title="${h.badge} member"></i>` : "";
+  // special races (Christmas): kept out of derby.json so they can never reach points, medals, race counts or the Hall of Fame
+  let SPECIALS = [], XSTAR = {};
+  const setSpecials = J => { SPECIALS = (J && J.specials) || []; XSTAR = {}; SPECIALS.forEach(s => (s.results || []).forEach(r => { if (r.place && r.place <= 3) XSTAR[norm(r.handle)] = r.place; })); };
+  const xstar = h => { const p = XSTAR[norm(h.handle)]; return p ? `<i class="xstar" role="img" aria-label="Christmas Special star" title="Christmas Special 2026 · ${["", "1st", "2nd", "3rd"][p]}"></i>` : ""; };
+  const starred = (h, svg) => { const s = xstar(h); return s ? `<span class="xwrap">${svg}${s}</span>` : svg; };
+  const badge = h => (h.badge ? `<i class="bdg ${h.badge}" title="${h.badge} member"></i>` : "") + xstar(h);
   // paid cosmetic skins (assets/shop.js fills window.DD_SKINS from the shop server)
   const skinOf = h => ((window.DD_SKINS || {})[norm(h.handle)] || [])[0] || null;
   const skinWrap = (h, svg) => { const k = skinOf(h); return k ? `<span class="skin-${esc(k.id)}" style="display:inline-flex">${svg}</span><i class="skin-chip" title="Limited skin #${k.n}">#${k.n}</i>` : svg; };
@@ -982,8 +994,9 @@
     box.scrollIntoView({ behavior: "smooth", block: "center" });
     box.classList.remove("flash"); void box.offsetWidth; box.classList.add("flash");
   });
-  Promise.all([getJSON("data/derby.json"), getJSON("data/looks.json").catch(() => null)])
-    .then(async ([D, L]) => {
+  Promise.all([getJSON("data/derby.json"), getJSON("data/looks.json").catch(() => null), getJSON("data/specials.json").catch(() => null)])
+    .then(async ([D, L, X]) => {
+      setSpecials(X);
       LOOKS = L && L.parts; API = D.claimsApi || null;
       const D1 = await loadLive(D);
       render(D1); liveUpdate(D1); myStatus();
@@ -1034,7 +1047,7 @@
     let ME = ""; try { ME = norm(localStorage.getItem("dd-stall") || savedHorse().handle || ""); } catch {}
     function stallCards() {
       const cards = STALLS.map((e, i) => ({ e, n: i + 1 })).reverse().map(({ e, n }) =>
-        `<div class="sb ${n <= GOLD_N ? "tg" : "ts"}${norm(e) === ME ? " me" : ""}" data-n="${n}"><div class="plate">#${n}</div>${spriteTag(horseLook(byH[norm(e)]), 40)}${horseName(byH[norm(e)]) ? `<div class="hn">${esc(horseName(byH[norm(e)]).toUpperCase())}</div>` : ""}<div class="nm" title="@${esc(e)}">@${esc(shortH(e))}</div></div>`);
+        `<div class="sb ${n <= GOLD_N ? "tg" : "ts"}${norm(e) === ME ? " me" : ""}" data-n="${n}"><div class="plate">#${n}</div>${starred(byH[norm(e)], spriteTag(horseLook(byH[norm(e)]), 40))}${horseName(byH[norm(e)]) ? `<div class="hn">${esc(horseName(byH[norm(e)]).toUpperCase())}</div>` : ""}<div class="nm" title="@${esc(e)}">@${esc(shortH(e))}</div></div>`);
       $("#sbStalls").innerHTML = `<a class="sb open" href="${IGP}" target="_blank" rel="noopener"><div class="plate">#${filled + 1}</div><div class="q">?</div><div class="nm">Follow = yours</div></a>` + cards.join("");
     }
     // ---- the stable map: zoom (wheel, pinch, +/-), drag to pan; close up each stall shows horse, badge, name
@@ -1054,7 +1067,7 @@
         const h = byH[norm(who)] || { handle: who }, look = horseLook(h), nm = horseName(h), st = stats(h);
         const orig = validLook(h.look) && OWNER[h.look] === norm(who);
         box.innerHTML = `<div class="sc-top"><span class="sc-no">STALL #${n.toLocaleString()}</span><span class="sc-tier ${tier[0]}">${tier[1]}</span></div>
-          <div class="sc-pen" style="--sc-rim:${n <= GOLD_N ? "#f5c242" : "#cfd6e3"}">${spriteTag(look, 300)}</div>
+          <div class="sc-pen" style="--sc-rim:${n <= GOLD_N ? "#f5c242" : "#cfd6e3"}">${starred(h, spriteTag(look, 300))}</div>
           <p class="sc-name">${nm ? esc(nm.toUpperCase()) : "UNNAMED HORSE"}</p>
           <a class="sc-handle" href="https://www.instagram.com/${encodeURIComponent(who)}/" target="_blank" rel="noopener">@${esc(who)}</a>
           <div class="sc-facts"><span>Look <b>HORSE ${esc(validLook(h.look) ? h.look : look)}</b>${validLook(h.look) ? "" : " (default)"}</span>${orig ? `<span class="orig">✦ Original</span>` : ""}
@@ -1083,6 +1096,8 @@
       cx.fillStyle = gold ? "#5a3d06" : "#3e4350"; cx.font = `bold ${Math.round(r * 1.2)}px sans-serif`; cx.textAlign = "center"; cx.textBaseline = "middle";
       cx.fillText("★", x, y + r * 0.05);
     }
+    const starImg = new Image(); starImg.onload = () => drawBarn();
+    if (Object.keys(XSTAR).length) starImg.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 11 11' shape-rendering='crispEdges'%3E%3Cpath fill='%23120b1e' d='M4 0h3v3h4v3h-1v1h-1v1h1v3h-4v-1h-1v1h-4v-3h1v-1h-1v-1h-1v-3h4z'/%3E%3Cpath fill='%23ffd23f' d='M5 1h1v3h4v1h-1v1h-1v1h1v3h-2v-1h-3v1h-2v-3h1v-1h-1v-1h-1v-1h4z'/%3E%3Cpath fill='%23fff3b0' d='M5 3h1v2h1v1h-3v-1h1z'/%3E%3C/svg%3E";
     function drawBarn() {
       cx.imageSmoothingEnabled = false;
       cx.fillStyle = "#120b07"; cx.fillRect(0, 0, W0, W0);
@@ -1109,6 +1124,7 @@
           const h = byH[norm(who)] || { handle: who }, im = horseCanvas(horseLook(h)), hw = s * 0.62, hh = hw * 13 / 17;
           cx.drawImage(im, x + (s - hw) / 2, y + s * 0.3, hw, hh);
           badge(x + s * 0.16, y + s * 0.84, Math.max(4, s * 0.1), gold);
+          if (XSTAR[norm(who)] && starImg.complete && starImg.naturalWidth) cx.drawImage(starImg, x + s * 0.383, y + s * 0.457, s * 0.16, s * 0.16);
           if (s >= 60) {
             const nm = horseName(h), fs = Math.max(8, s * 0.11);
             cx.fillStyle = "#f4e4bc"; cx.fillRect(x + p * 2, y + p * 2, s - p * 4, fs * (nm ? 2.3 : 1.35));
@@ -1236,6 +1252,7 @@
       const spr = horseCanvas(look), S = 44, sw = 17 * S, sh = 13 * S, sx = 540 - sw / 2, sy = 540;
       g.fillStyle = "rgba(0,0,0,.25)"; g.fillRect(sx + 60, sy + sh - 40, sw - 160, 30);
       g.imageSmoothingEnabled = false; g.drawImage(spr, sx, sy, sw, sh);
+      if (XSTAR[norm(h.handle)] && starImg.naturalWidth) g.drawImage(starImg, sx + 242, sy + 198, 176, 176);
       const title = nm ? nm.toUpperCase() : "UNNAMED HORSE";
       g.fillStyle = "#f5c242"; fit(title, PXF, 860, 60); g.fillText(title, 540, 1170);
       g.fillStyle = "#f4ecdf"; fit("@" + h.handle, s => SANS(s), 860, 56); g.fillText("@" + h.handle, 540, 1260);
@@ -1286,7 +1303,7 @@
       const s = stats(h);
       const last = (h.medals || []).length ? `Best: ${["", "1st", "2nd", "3rd"][Math.min(...h.medals.map(m => m.place))]}` : "No medal yet";
       out.innerHTML = `<div class="card horse-card">
-        ${spriteTag(horseLook(h), 102)}
+        ${starred(h, spriteTag(horseLook(h), 102))}
         <div>
           <h3>@${esc(h.handle)}</h3>
           <div style="color:var(--muted)"><b style="color:var(--gold)">${s.points} pts</b> · ${s.races} race${s.races === 1 ? "" : "s"} · ${last}</div>
@@ -1296,6 +1313,7 @@
             ${s.silver ? `<span class="chip"><span class="m s"></span>${s.silver} silver</span>` : ""}
             ${s.bronze ? `<span class="chip"><span class="m b"></span>${s.bronze} bronze</span>` : ""}
             ${s.races === 0 ? `<span class="chip debut">DEBUT</span>` : ""}
+            ${SPECIALS.map(sp => { const x = (sp.results || []).find(y => norm(y.handle) === q); return x ? `<span class="chip xmas">🎄 Christmas Special: ${x.place ? ord(x.place) : x.out === "tree" ? "flattened by the tree" : "bowled over by a bauble"}</span>` : ""; }).join("")}
             ${stallOf[q] ? `<span class="chip stallc">Stall #${stallOf[q]}</span>` : ""}
           </div>
           ${shareRow(h.handle)}
@@ -1364,7 +1382,23 @@
     </table></div>` : `<div class="empty"><strong>No medals yet.</strong> The first podium fills this table.</div>`;
 
     // history
-    $("#races").innerHTML = races.map(r => {
+    const specialCards = SPECIALS.map((s, i) => `<div class="card race special">
+        <div class="day">XMAS<br> 🎄</div>
+        <div>
+          <h3>${esc(s.title)}</h3>
+          <p>${fmtDate(s.date)} · ${s.runners.toLocaleString()} runners · <b style="color:var(--gold)">Just for fun: no points or medals</b></p>
+          <p>${esc(s.note)}</p>
+          <div class="podium">${s.results.filter(x => x.place && x.place <= 3).map(p => `<span><i class="xstar" aria-hidden="true"></i>${ord(p.place)} @${esc(p.handle)}</span>`).join("")}</div>
+          <details class="full-res"><summary>Full results (${s.results.length.toLocaleString()})</summary>
+            <label class="qsearch" style="margin:10px 0"><span>@</span><input type="search" class="res-q" placeholder="find a horse in this race" autocapitalize="none" spellcheck="false" aria-label="Search this race's results"></label>
+            <div class="table-wrap"><table>
+            <thead><tr><th>Finish</th><th>Horse</th></tr></thead>
+            <tbody data-special="${i}"></tbody>
+          </table></div></details>
+        </div>
+        ${s.reel ? `<a class="btn btn-ghost go" href="${esc(s.reel)}" target="_blank" rel="noopener">Watch</a>` : ""}
+      </div>`).join("");
+    $("#races").innerHTML = specialCards + races.map(r => {
       const pod = (r.results || []).filter(x => x.place && x.place <= 3).sort((a, b) => a.place - b.place);
       return `<div class="card race">
         <div class="day">DAY<br> ${r.day}</div>
@@ -1387,6 +1421,8 @@
     const HM = {}; horses.forEach(y => HM[norm(y.handle)] = y);
     document.querySelectorAll(".full-res").forEach(det => det.addEventListener("toggle", () => {
       const tb = det.querySelector("tbody"); if (!det.open || tb.dataset.done) return; tb.dataset.done = 1;
+      const sp = tb.dataset.special != null ? SPECIALS[+tb.dataset.special] : null;
+      if (sp) { tb.innerHTML = sp.results.map(x => { const hh = HM[norm(x.handle)] || { handle: x.handle }; return `<tr data-h="${esc(norm(x.handle) + " " + horseName(hh).toLowerCase())}"><td>${x.place ? ord(x.place) : x.out === "tree" ? "OUT 🎄" : "OUT 🔴"}</td><td>${whoCell(hh, 24)}</td></tr>`; }).join(""); return; }
       const r = races.find(x => String(x.day) === tb.dataset.day);
       tb.innerHTML = r.results.slice().sort((a, b) => (a.place || 1e9) - (b.place || 1e9)).map(x => { const hh = HM[norm(x.handle)] || { handle: x.handle }; return `<tr data-h="${esc(norm(x.handle) + " " + horseName(hh).toLowerCase())}"><td>${placeCell(x)}</td><td>${whoCell(hh, 24)}</td><td class="num">${x.odds != null ? x.odds + "%" : "—"}</td><td class="num pts">${racePts(x)}</td></tr>`; }).join("");
     }));

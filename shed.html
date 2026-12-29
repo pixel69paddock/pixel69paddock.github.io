@@ -224,7 +224,7 @@
 <div id="toast" role="status"></div>
 
 <script type="module">
-  import { mount, tierOf, ACC, SADDLES, POSES, PAINTS, PLATES, STICKERS, stickerIcon, PREMIUM, patternIcon } from "./assets/shed3d.js?v=fix3";
+  import { mount, tierOf, ACC, SADDLES, POSES, PAINTS, PLATES, STICKERS, stickerIcon, PREMIUM, patternIcon } from "./assets/shed3d.js?v=xmas1";
   const IG = "dailyderby_horse", IGP = "https://www.instagram.com/" + IG + "/";
   const $ = (s, r = document) => r.querySelector(s);
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -237,7 +237,9 @@
   const getJSON = u => fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(x => (x && Array.isArray(x.horses) ? (x.horses = x.horses.filter(h => !h.hidden), x) : x));
   const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 
-  const [D, L] = await Promise.all([getJSON("data/derby.json"), getJSON("data/looks.json").catch(() => null)]);
+  const [D, L, SPX] = await Promise.all([getJSON("data/derby.json"), getJSON("data/looks.json").catch(() => null), getJSON("data/specials.json").catch(() => null)]);
+  // Christmas Special top 3 wear a star (special races never touch the standings)
+  const XSTAR = {}; ((SPX && SPX.specials) || []).forEach(s => s.results.forEach(r => { if (r.place && r.place <= 3) XSTAR[norm(r.handle)] = r.place; }));
   const PALX = await getJSON("data/palette.json").catch(() => null), PKEYS = ["coat", "mane", "silks", "pattern"];
   const LOOKS = L && L.parts.map((p, i) => ({ ...p, options: p.options.concat((PALX && PALX.parts[PKEYS[i]]) || []) }));
   const horses = (D.horses || []).filter(h => h.status !== "removed");
@@ -330,7 +332,7 @@
     const idx = (d.idx || (d.look ? [...d.look].map(Number) : null)) || (paid ? paid.idx.slice() : [...officialLook(h)].map(Number));
     const dec = {}; ["saddle", "acc", "wall", "plate", "stickers"].forEach(f => { if (d[f] !== undefined) dec[f] = d[f]; });
     const x = { saddle: 1, acc: [], wall: 0, plate: 0, stickers: [], ...pub, ...dec };
-    return { idx, paid: !!paid, premium: premiumOf(h.handle), handle: h.handle, name: (paid && paid.name) || h.name || "", look: idx.every(n => n <= 4) ? idx.join("") : null, saddle: x.saddle, acc: x.acc, wall: x.wall, plate: x.plate, stickers: x.stickers, original: !!h.original, saved: !!h.shed, h };
+    return { idx, paid: !!paid, premium: premiumOf(h.handle), handle: h.handle, name: (paid && paid.name) || h.name || "", look: idx.every(n => n <= 4) ? idx.join("") : null, saddle: x.saddle, acc: x.acc, wall: x.wall, plate: x.plate, stickers: x.stickers, original: !!h.original, saved: !!h.shed, xmas: XSTAR[norm(h.handle)] || 0, h };
   }
 
   // ------- reel mode: 1080x1920 move-in film -------
@@ -561,7 +563,7 @@
     const medals = (h.medals || []).length;
     pb.innerHTML = `<div class="who">
         ${h.name ? `<h2>${esc(h.name.toUpperCase())}</h2>` : ""}
-        <div class="h">@${esc(h.handle)} ${h.original ? `<span class="orig" title="First to claim this look">✦ Original</span>` : ""}</div>
+        <div class="h">@${esc(h.handle)} ${h.original ? `<span class="orig" title="First to claim this look">✦ Original</span>` : ""}${st.xmas ? ` <span class="orig" title="Christmas Special 2026">⭐ Christmas Special ${["", "1st", "2nd", "3rd"][st.xmas]}</span>` : ""}</div>
         <div class="meta"><span><b>${h.races || 0}</b> races</span><span><b>${medals}</b> medal${medals === 1 ? "" : "s"}</span>${h.joined ? `<span>since <b>${new Date(h.joined + "T12:00").toLocaleDateString(undefined, { day: "numeric", month: "short" })}</b></span>` : ""}${mine ? `<span style="color:var(--cyan);font-weight:700">● your stall</span>` : ""}</div>
         <button class="btn btn-neon peek-cta" type="button" id="styleIt">🎨 Style this horse · free</button>
       </div>
