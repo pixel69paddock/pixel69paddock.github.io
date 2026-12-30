@@ -731,13 +731,13 @@
       <div class="steps">
         <div class="card step"><div class="n">01</div><h3>Follow</h3><p><b>Follow</b> @dailyderby_horse and you race every day, automatically. Your @name goes on your horse's tag.</p></div>
         <div class="card step"><div class="n">02</div><h3>Comment</h3><p>Comment anything on the latest reel. The earlier you comment, the better your place in a tie.</p></div>
-        <div class="card step"><div class="n">03</div><h3>Get likes</h3><p>Likes on your comment raise your odds. Even the favourite usually loses, so anyone can win.</p></div>
+        <div class="card step"><div class="n">03</div><h3>Boost your odds</h3><p>Commenting, and getting likes on your comment, raises your odds. Even the favourite usually loses, so anyone can win.</p></div>
         <div class="card step"><div class="n">04</div><h3>Claim a look</h3><p>Style your horse in <a href="shed.html">the shed</a> and comment its code. Custom horses get <b>+6% speed on the final lap</b> of every race: the skin sprint.</p></div>
       </div>
       <div class="odds">
-        <div class="card"><div class="v">~1.5%</div><p>The favourite's chance in a 170+ horse race. It almost always loses.</p></div>
-        <div class="card"><div class="v">FREE</div><p>Follow = your @name on a horse. No betting, no entry fee.</p></div>
-        <div class="card"><div class="v">0.4%</div><p>The longest shot. On Day 4 one took bronze.</p></div>
+        <div class="card"><div class="v" id="oddsField">1 in 2,715</div><p>An average horse's chance of winning. Likes and comments improve yours.</p></div>
+        <div class="card"><div class="v">FREE</div><p>Follow = your @name on a horse.</p></div>
+        <div class="card"><div class="v" id="oddsWinners">25 winners</div><p>Different horses that have won so far, in <span id="oddsRaces">26</span> races. Anyone can win.</p></div>
       </div>
       <div class="card soon"><b>Founding members:</b> the first 800 followers wear <b>gold</b> (closed 23 Nov). Everyone after, up to 5,000, wears <b>silver</b>; then bronze. <b>Coming soon:</b> feeding your horse here on the site. Got a track idea? Comment it on our latest reel: the most-liked idea gets built.</div>
       </details>
@@ -1025,6 +1025,10 @@
       $("#seasonLine").hidden = false;
     }
     $("#sEntered").textContent = entrants.size;
+    // odds cards: kept current from the race data
+    if (entrants.size) $("#oddsField").textContent = "1 in " + entrants.size.toLocaleString("en-US");
+    const wonRaces = races.filter(r => r.day > 0).map(r => (r.results || []).find(x => x.place === 1)).filter(Boolean);
+    if (wonRaces.length) { $("#oddsWinners").textContent = new Set(wonRaces.map(x => norm(x.handle))).size + " winners"; $("#oddsRaces").textContent = wonRaces.length; }
 
     // the stable: one stall per follower, numbered in follow order (entrants list followers newest first)
     const ST = D.stable || { stalls: 10000 };
